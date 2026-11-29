@@ -2,48 +2,48 @@
   "dataList": [
     {
       "id": "BlackCloudBladeEnemy",
-      "name": "黒雲刀",
-      "desc": "- 最大値: 1\n- 斬撃威力が1増加\n- 斬撃スキルの攻撃的中時、出血1を付与",
+      "name": "黑云刀",
+      "desc": "- 最大値：1\n- 使<color=#ffffff>自身</color>的<color=#ffffff>斬撃</color>威力+1\n- <color=#ffffff>斬撃</color>技能命中時，使<color=#ffffff>目標</color>増加1級流血 強度",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "EngageToBattleEnemy",
-      "name": "臨戦",
-      "desc": "- 最大値: 1\n- 自分のスキル・コイン効果で出血威力・回数を付与するとき、付与する数値 +1\n- 今回の戦闘の間、斬撃威力増加1、斬撃ダメージ量増加3を得る",
+      "name": "臨戦准備",
+      "desc": "- 最大値：1\n- 令<color=#ffffff>自身</color>通過技能或<color=#ffffff>硬幣效果</color>増加的流血 強度与施加的流血 層数額外+1\n- 本場戦斗中，使<color=#ffffff>自身</color>獲得1層<color=#ffffff>斬撃</color>威力提升 与3層<color=#ffffff>斬撃</color>傷害強化 ",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "SharpSensibility",
-      "name": "斬る楽しみ",
-      "desc": "- 最大値: 100\n- スキルスロットに「抜刀姿勢」を装着している状態で自分のスキルのコイン的中時、10を得る (スキルにつき1回)\n- 特定のスキルで消耗する",
+      "name": "揮斬之樂",
+      "desc": "- 最大値：100\n- <color=#ffffff>行動槽</color>装備了“拔刀姿態”且<color=#ffffff>自身</color>技能的硬幣命中時，使<color=#ffffff>自身</color>獲得10層本效果(每个技能最多1次)\n- 特定技能使用時消耗",
       "summary": "",
-      "flavor": "「刀に集中し、刀を抜き、誰かが倒れる。こうして生と死が交錯する刀遊びが、一番楽しいってわけさ。」",
+      "flavor": "“沈浸于刀，拔出刀后，便有人倒下。像這様交錯于生死之間的刀之游戯，是最有趣的。”",
       "undefined": "-"
     },
     {
       "id": "InkwashShadow_LowMorale",
-      "name": "傍若無人",
-      "desc": "- 士気低下\n- ターン開始時、ダメージ量増加1、脆弱1を得る",
+      "name": "目中无人",
+      "desc": "- 士气低落\n- <color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得1層傷害強化 并対<color=#ffffff>自身</color>施加1層<color=#ffffff>易損</color>",
       "summary": ""
     },
     {
       "id": "InkwashShadow_Panic",
-      "name": "傍若無人",
-      "desc": "- パニック\n- ターン開始時、ダメージ量増加2、脆弱2を得る",
+      "name": "目中无人",
+      "desc": "- 陷入恐慌\n- <color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得2層傷害強化 并対<color=#ffffff>自身</color>施加2層<color=#ffffff>易損</color>",
       "summary": ""
     },
     {
       "id": "ElectricPolePower",
       "name": "高圧放電",
-      "desc": "- 最大値: 10\n- 振動爆発で被撃時、5減少 (スキルにつき1回)\n- 怠惰属性のスキルで被撃時、1減少 (スキルにつき1回)\n- 怠惰属性以外のスキルによる被ダメージ量 -100%\n- 混乱状態にならない",
+      "desc": "- 最大値：10\n- 受到震顫引爆時，使本效果層数減少5層(每个技能最多1次)\n- 受到<color=#FED233>怠惰</color>技能攻撃時，使本效果層数減少1層(每个技能最多1次)\n- 受到非<color=#FED233>怠惰</color>技能的<color=#ffffff>傷害</color>-100%\n- 不会陷入混乱",
       "summary": ""
     },
     {
       "id": "SweeperSchema",
-      "name": "掃除の時間",
-      "desc": "あと{0}ターンで掃除終了",
+      "name": "清掃時間",
+      "desc": "{0}回合后結束清掃",
       "summary": ""
     }
   ]
