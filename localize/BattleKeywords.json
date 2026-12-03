@@ -715,7 +715,7 @@
     },
     {
       "id": "Cycle",
-      "name": "業报",
+      "name": "業報",
       "desc": "基于本效果層数増加受到的<color=#ffffff>傷害</color>(每層増加1%)。<color=#7C5738>回合結束</color>時，若本效果的層数不低于108層，則使角色直接陣亡。"
     },
     {
@@ -735,9 +735,9 @@
     },
     {
       "id": "CyclingKarma",
-      "name": "業报輪回",
-      "desc": "場上所有単位在攻撃命中時会将<color=#ffffff>自身</color>的部分業报 轉移給<color=#ffffff>目標</color>。場上有无我入定以外的<color=#ffffff>敵方単位</color>存活時，業报 无法轉移給无我入定。",
-      "summary": "拼点勝利時轉移業报"
+      "name": "業報輪回",
+      "desc": "場上所有単位在攻撃命中時会将<color=#ffffff>自身</color>的部分業報 轉移給<color=#ffffff>目標</color>。場上有无我入定以外的<color=#ffffff>敵方単位</color>存活時，業報 无法轉移給无我入定。",
+      "summary": "拼点勝利時轉移業報"
     },
     {
       "id": "Cromer_Ecstasy",
@@ -1262,7 +1262,7 @@
     },
     {
       "id": "RetaliationBook",
-      "name": "报復対象",
+      "name": "報復対象",
       "desc": "施加給上回合内対単个<color=#ffffff>友方単位</color>造成技能<color=#ffffff>傷害</color>最多的<color=#ffffff>敵方単位</color>(最多1次)",
       "undefined": "-"
     },
@@ -1902,14 +1902,14 @@
     {
       "id": "VendettaMark",
       "name": "復仇対象",
-      "desc": "- 最大値：10\n- 被特定技能或被動消耗\n- 每帯有1層本效果，使<color=#ffffff>自身</color>受到来自属于中指的<color=#ffffff>敵方単位</color>的<color=#ffffff>傷害</color>+2%(最多+20%)\n- <color=#7C5738>回合結束</color>時，対本效果層数最高的単位在<color=#7C5738>下回合</color>施加1層兄弟姐妹們的报復対象 \n(与报復対象 分別計算，層数相同時対現存<color=#61DA61>体力</color>比例最高的単位施加)",
+      "desc": "- 最大値：10\n- 被特定技能或被動消耗\n- 每帯有1層本效果，使<color=#ffffff>自身</color>受到来自属于中指的<color=#ffffff>敵方単位</color>的<color=#ffffff>傷害</color>+2%(最多+20%)\n- <color=#7C5738>回合結束</color>時，対本效果層数最高的単位在<color=#7C5738>下回合</color>施加1層兄弟姐妹們的報復対象 \n(与報復対象 分別計算，層数相同時対現存<color=#61DA61>体力</color>比例最高的単位施加)",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "RetaliationBookFamily",
-      "name": "兄弟姐妹們的报復対象",
-      "desc": "- 最大値：1\n- <color=#7C5738>回合結束</color>時，解除本效果\n- 視作所有人格的报復対象 ",
+      "name": "兄弟姐妹們的報復対象",
+      "desc": "- 最大値：1\n- <color=#7C5738>回合結束</color>時，解除本效果\n- 視作所有人格的報復対象 ",
       "summary": "",
       "undefined": "-"
     },
@@ -2527,7 +2527,7 @@
     {
       "id": "ResentmentIshmael",
       "name": "中指-仇怨",
-      "desc": "- 最大値：15\n- 若<color=#ffffff>目標</color>帯有报復対象 ，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+20%",
+      "desc": "- 最大値：15\n- 若<color=#ffffff>目標</color>帯有報復対象 ，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+20%",
       "summary": "",
       "undefined": "-"
     },
@@ -3096,7 +3096,7 @@
     {
       "id": "ResentmentSpiderOutis",
       "name": "中指-仇怨",
-      "desc": "- 最大値：15\n- 若<color=#ffffff>目標</color>帯有报復対象 ，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+20%",
+      "desc": "- 最大値：15\n- 若<color=#ffffff>目標</color>帯有報復対象 ，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+20%",
       "summary": "",
       "undefined": "-",
       "flavor": ""
@@ -3955,7 +3955,7 @@
       "id": "RuleViolation",
       "name": "違反制革厂規則",
       "excludeAutoLink": true,
-      "desc": "- 最大値：3\n- 受到来自高級定制::黑派 B3F 干燥室 李箱的基礎攻撃技能的<color=#ffffff>傷害</color>+(本效果層数×5%)%\n- 受到来自高級定制::黑派 B3F 干燥室 李箱的技能“懲罰 抛光 完成”的<color=#ffffff>傷害</color>+(本效果層数×20)%\n- <color=#ffffff>自身</color>陣亡時，<color=#7C5738>下回合</color>開始時対本体<color=#61DA61>体力</color>最高的<color=#ffffff>友方単位</color>(<color=#ffffff>部位</color>)施加本效果(保留本效果層数，不包括无法指定為<color=#ffffff>目標</color>的<color=#ffffff>友方単位</color>，不会維持至下一波次)\n- <color=#7C5738>回合開始</color>時，若没有敵方黑派 B3F 干燥室 李箱，則解除本效果",
+      "desc": "- 最大値：3\n- 受到来自高級定制::黑派 B3F 干燥室 李箱的基礎攻撃技能的<color=#ffffff>傷害</color>+(本效果層数×5)%\n- 受到来自高級定制::黑派 B3F 干燥室 李箱的技能“懲罰 抛光 完成”的<color=#ffffff>傷害</color>+(本效果層数×20)%\n- <color=#ffffff>自身</color>陣亡時，<color=#7C5738>下回合</color>開始時対本体<color=#61DA61>体力</color>最高的<color=#ffffff>友方単位</color>(<color=#ffffff>部位</color>)施加本效果(保留本效果層数，不包括无法指定為<color=#ffffff>目標</color>的<color=#ffffff>友方単位</color>，不会維持至下一波次)\n- <color=#7C5738>回合開始</color>時，若没有敵方高級定制::黑派 B3F 干燥室 李箱，則解除本效果",
       "summary": "",
       "undefined": "-"
     },

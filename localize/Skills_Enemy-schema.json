@@ -244,7 +244,7 @@
           "level": 1,
           "name": "空間斬[黑云]",
           "desc": "優先指定[Laceration]強度最高的<color=#ffffff>目標</color>\n[WhenUse]\n- <color=#ffffff>自身</color>每帯有25層[SharpSensibility]，使本技能的<color=#ffffff>攻撃容量</color>+1\n- <color=#ffffff>自身</color>每帯有50層[SharpSensibility]，使本技能的<color=#ffffff>硬幣威力</color>+1\n- 使本技能造成的<color=#ffffff>傷害</color>+(<color=#ffffff>自身</color>的[SharpSensibility]層数)%\n[WhenUse] 使本技能造成的<color=#ffffff>傷害</color>+(主要<color=#ffffff>目標</color>的[Laceration]強度与層数之和)%(最多+100%)\n[DefeatDuel] 対<color=#ffffff>自身</color>施加4層[Paralysis];使本技能造成的<color=#ffffff>傷害</color>-75%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱\n[EndSkillAll] 消耗<color=#ffffff>自身</color>所有[SharpSensibility]",
-          "flavor": "由黑云会第二組組長始創的剣術。雖然是尚不完美的<color=#ffffff>斬撃</color>，却能于一瞬間斬開空間。",
+          "flavor": "由黑云会第二組組長始創的剣術。雖然是尚不完美的<color=#ffffff>斬撃</color>，却也能将空間斬開一瞬。",
           "coinlist": [
             {
               "coindescs": [
@@ -474,6 +474,202 @@
                   "desc": "[OnSucceedAttack] 触発<color=#ffffff>目標</color>的[Laceration]1次(使其[Laceration]層数減少1層)"
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "触摸",
+          "desc": "[WhenUse] 使<color=#ffffff>自身</color>獲得5層[ChargeRouge]\n[WhenUse] 若<color=#ffffff>目標</color>的[Laceration]強度不低于5級，則使本技能的<color=#ffffff>基礎威力</color>+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得5層[ChargeRouge]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "不是這様的",
+          "desc": "[WhenUse] 使<color=#ffffff>自身</color>獲得3層[ChargeRouge]\n[WhenUse] 若<color=#ffffff>目標</color>的[Laceration]強度不低于5級，則使本技能的<color=#ffffff>硬幣威力</color>+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "反饋",
+          "desc": "[WhenUse] <color=#ffffff>目標</color>每帯有3層[Laceration]，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)\n[WhenUse] 若<color=#ffffff>自身</color>的[ChargeRouge]層数不低于10層，則消耗10層[ChargeRouge]，使本技能的<color=#ffffff>硬幣威力</color>+1并使本技能的所有硬幣轉化為[SuperCoin]\n[WhenUse] 使<color=#ffffff>自身</color>獲得5層[ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加3級[Laceration]強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加3級[Laceration]強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#7C5738>下回合</color>対<color=#ffffff>目標</color>施加2層[AttackDown]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "監制",
+          "desc": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>每有1个未被破坏的紅派簽名款袖擺部位</u></b></mark></color>，使本技能的最終威力+2(最多+10)，造成的傷害+10%(最多+50%)\n[WinDuel] 消耗自身所有[ChargeRouge]層数，每消耗1層[ChargeRouge]，使本技能造成的傷害+5%(最多+100%)\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不会使目標陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 触発<color=#ffffff>目標</color>的[Laceration]1次，并使其[Laceration]層数減少1層"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "有力反饋",
+          "desc": "[WhenUse] <color=#ffffff>目標</color>每帯有3層[Laceration]，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)\n[WhenUse] 若<color=#ffffff>自身</color>的[ChargeRouge]層数不低于10層，則消耗10層[ChargeRouge]，使本技能的<color=#ffffff>硬幣威力</color>+1并使本技能的所有硬幣轉化為[SuperCoin]\n[WhenUse] 使<color=#ffffff>自身</color>獲得5層[ChargeRouge]\n[WinDuel] 使<color=#ffffff>自身</color>獲得5層[ChargeRouge]",
+          "flavor": "誰把工作稿成這様？",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#7C5738>下回合</color>対<color=#ffffff>目標</color>施加2層[Binding]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的[ChargeRouge]層数不低于10層，則消耗10層[ChargeRouge]并<color=#ffffff>重復使用</color>本硬幣(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "啊，紅派的諸位！我将宣布品牌的方向性。",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] 使除<color=#ffffff>自身</color>以外的<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得10層[ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "品牌再造",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] <color=#7C5738>本回合</color>結束時，<color=#7C5738>撃殺</color><color=#ffffff>全体</color>紅派 高級工作人員，每<color=#7C5738>撃殺</color>1名工作人員，使<color=#ffffff>自身</color>獲得1層[RougeManagerInterior]\n- 該工作人員每剩余25%的<color=#61DA61>体力</color>，使<color=#ffffff>自身</color>額外獲得1層[RougeManagerInterior]\n[EndBattle] <color=#7C5738>下回合</color>召喚3名紅派 高級工作人員",
+          "coinlist": [
+            {
+              "coindescs": []
             }
           ]
         }
