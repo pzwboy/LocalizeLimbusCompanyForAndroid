@@ -6,6 +6,70 @@
       "desc": "最大値：3\n- 每帯有1層本效果，使<color=#ffffff>自身</color><color=#ffffff>硬幣威力</color>+1，基礎技能対<color=#ffffff>敵方単位</color>造成的<color=#ffffff>傷害</color>+15%\n- 狂猟 希斯克利夫撤退或陣亡時，解除本效果",
       "summary": "",
       "undefined": "-"
+    },
+    {
+      "id": "YesDragonGift",
+      "name": "埋花櫼",
+      "excludeAutoLink": true,
+      "desc": "- 最大値: 1\n- 自分の操作パネルの最左端の基本攻撃スキルが破壊不能コインになる\n- ターン開始時、攻撃レベル増加6、防御レベル減少6を得る\n- 死亡・退却時に除去",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesDragonHostility",
+      "name": "逆鱗",
+      "excludeAutoLink": true,
+      "desc": "- 最大値: 1\n- 最終威力 +1\n- この効果を保有しているとき、保護1を得る",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RailWayTwoGift",
+      "name": "循環",
+      "excludeAutoLink": true,
+      "desc": "最大値: 15\n現在適用中の効果\n{0}",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "AlriuneGift",
+      "name": "桃色の花の残香",
+      "excludeAutoLink": true,
+      "desc": "- 最大値: 1\n- 沈潜ダメージと振動爆発による被ダメージ量・混乱区間前進量 +10%",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "FlowerLaurelWreathMirror",
+      "name": "贖罪の月桂冠",
+      "excludeAutoLink": true,
+      "desc": "- 自分の混乱区間を全て除去\n- マッチ威力 +2\n- 沈潜による精神力ダメージ -50%(小数点切り捨て)\n- ターン終了時、精神力を10回復し、次のターンにクイック5を得る\n- <color=#ff6000><mark color=#ff000040><b><u>マッチ勝利時、自分と助力者を含む全味方の精神力を5回復</color></mark></b></u>\n- ウェーブ変更時に除去",
+      "summary": "",
+      "flavor": "罪を告げるその姿、花の香りの下で咲き誇れ"
+    },
+    {
+      "id": "AlriuneSillageMirror",
+      "name": "残香",
+      "excludeAutoLink": true,
+      "desc": "- 最大値：30\n- ターン終了時、数値だけ精神力ダメージ\n- 沈潜によるダメージを受けると、数値1増加\n- 振動爆発時、自分以外のランダムな味方3名に残香1～2を付与\n- 数値が最大なら振動2を得て振動爆発。自分の沈潜だけ憂鬱ダメージを受け、残香が消滅。このターン中は残香を得られない\n- 死亡時、自分の残香の数値の半分をランダムに分配して味方に付与(小数点切り捨て)\n- ウェーブ変更時に除去",
+      "summary": "",
+      "flavor": "香りは懐かしさを。懐かしさは胸に迫る想いを。"
+    },
+    {
+      "id": "BlackYarnEX_LowMorale",
+      "name": "子を失ったもの",
+      "excludeAutoLink": true,
+      "desc": "- 士気低下\n- 被撃時、攻撃者に絡まり1を付与 (スキルにつき3回)\n- スキル使用時、メインターゲットの編成順が最も早ければ、マッチ威力 +1",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "BlackYarnEX_Panic",
+      "name": "子を失ったもの",
+      "excludeAutoLink": true,
+      "desc": "- パニック\n- 全ての攻撃の対象を編成順が最も早い人格に指定\n- スキル使用時、メインターゲットが編成順の最も早い人格なら、マッチ威力 +3\n- 戦闘開始時、スキルの全コインが破壊不能コインに変更される\n- 被撃時、攻撃者に絡まり1を付与 (スキルにつき6回)",
+      "summary": "",
+      "flavor": ""
     }
   ]
 }

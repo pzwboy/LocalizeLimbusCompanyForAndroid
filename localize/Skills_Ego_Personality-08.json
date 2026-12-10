@@ -1085,6 +1085,286 @@
           ]
         }
       ]
+    },
+    {
+      "id": 2081111,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "汚血泣涙",
+          "abName": "応龍",
+          "desc": "戦闘で初めて使用時、精神力消耗量が10減少し、必要なE.G.O資源が暴食2, 憂鬱2, 嫉妬2減少\n[BeforeAttack] [Breath]5を得る\n[BeforeAttack] 自分の[Breath]回数が3増加\n[BeforeAttack] 自分に[YesdragonHarpoon]があるなら、最終威力 +2\n[EndSkill] [YesdragonHarpoon]1を得る\n[EndSkill] 3ターンの間、ターン終了時に精神力が10減少",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が3増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] 自分に[YesdragonHarpoon]があるなら、このコインの最終威力 +3"
+                },
+                {
+                  "desc": "[OnStartCoin] 自分の体力最大値の10%を消耗してダメージ量 +30% (バリアダメージを含む。この効果によって混乱・死亡しない)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "汚血泣涙",
+          "abName": "応龍",
+          "desc": "戦闘で初めて使用時、精神力消耗量が10減少し、必要なE.G.O資源が暴食2, 憂鬱2, 嫉妬2減少\n[BeforeAttack] [Breath]5を得る\n[BeforeAttack] 自分の[Breath]回数が3増加\n[BeforeAttack] 自分に[YesdragonHarpoon]があるなら、最終威力 +2\n<style=\"highlight\">[BeforeAttack] このスキルの攻撃加重値に対して攻撃対象数が1少ないごとに、ダメージ量 +10% (集中戦闘の場合、部位で判定)</style>\n[EndSkill] [YesdragonHarpoon]1を得る\n[EndSkill] 3ターンの間、ターン終了時に精神力が10減少",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が3増加<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 次のターンに[ShamrockTakeDamageUp]1, [AttackDmgDown]1を付与</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 自分に[YesdragonHarpoon]があるなら、このコインの最終威力 +3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 自分の体力最大値の10%を消耗してダメージ量 +30% (バリアダメージを含む。この効果によって混乱・死亡しない)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] [YesdragonBlood]5を付与</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "汚血泣涙",
+          "abName": "応龍",
+          "desc": "戦闘で初めて使用時、精神力消耗量が10減少し、必要なE.G.O資源が暴食2, 憂鬱2, 嫉妬2減少\n[BeforeAttack] [Breath]5を得る\n[BeforeAttack] 自分の[Breath]回数が3増加\n[BeforeAttack] 自分に[YesdragonHarpoon]があるなら、最終威力 +2\n[BeforeAttack] このスキルの攻撃加重値に対して攻撃対象数が1少ないごとに、ダメージ量 +<style=\"highlight\">15</style>% (集中戦闘の場合、部位で判定)\n[EndSkill] [YesdragonHarpoon]1を得る\n[EndSkill] 3ターンの間、ターン終了時に精神力が10減少",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が3増加<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[ShamrockTakeDamageUp]1, [AttackDmgDown]1を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">クリティカルダメージ量 +50%</style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 自分に[YesdragonHarpoon]があるなら、このコインの最終威力 +3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 自分の体力最大値の10%を消耗してダメージ量 +<style=\"highlight\">50</style>% (バリアダメージを含む。この効果によって混乱・死亡しない)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [YesdragonBlood]5を付与<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2081121,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "汚血泣涙",
+          "abName": "応龍",
+          "desc": "[CantIdentify]\nランダムな対象を攻撃\n[WinDuel] 全対象の[Burst]回数が1増加\n[BeforeAttack] [Breath]5を得る\n[BeforeAttack] 自分の[Breath]回数が3増加\n[BeforeAttack] 自分に[YesdragonHarpoon]があるなら、このスキルの攻撃加重値 +3, 最終威力 +2\n[BeforeAttack] 破壊されたコイン数につき基本威力 -3 (最大-9)\n[EndSkill] [YesdragonHarpoon]1を得る",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "このコインの最終威力 +5"
+                },
+                {
+                  "desc": "[OnStartCoin] 自分の現体力の51%を消耗 (バリアダメージを含む。この効果によって混乱・死亡しない)\n- [OnSucceedAttack] このコインの最終ダメージ量の(消耗した体力 ÷ 10)%だけ暴食ダメージ (最大20%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が3増加"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "汚血泣涙",
+          "abName": "応龍",
+          "desc": "[CantIdentify]\nランダムな対象を攻撃\n[WinDuel] 全対象の[Burst]回数が1増加\n[BeforeAttack] [Breath]5を得る\n[BeforeAttack] 自分の[Breath]回数が3増加\n[BeforeAttack] 自分に[YesdragonHarpoon]があるなら、このスキルの攻撃加重値 +3, 最終威力 +2\n[BeforeAttack] 破壊されたコイン数につき基本威力 -3 (最大-9)\n<style=\"highlight\">[BeforeAttack] このスキルの攻撃加重値に対して攻撃対象数が1少ないごとに、ダメージ量 +10% (集中戦闘の場合、部位で判定)</style>\n[EndSkill] [YesdragonHarpoon]1を得る",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 次のターンに[ShamrockTakeDamageUp]1, [AttackDmgDown]1を付与</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "このコインの最終威力 +5<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 自分の現体力の51%を消耗 (バリアダメージを含む。この効果によって混乱・死亡しない)\n- [OnSucceedAttack] このコインの最終ダメージ量の(消耗した体力 ÷ 10)%だけ暴食ダメージ (最大20%)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が3増加<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 次のターンに[AttackUp]1を得る (1ターンにつき1回)</style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] [YesdragonBlood]5を付与</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "汚血泣涙",
+          "abName": "応龍",
+          "desc": "[CantIdentify]\nランダムな対象を攻撃\n[WinDuel] 全対象の[Burst]回数が1増加\n[BeforeAttack] [Breath]5を得る\n[BeforeAttack] 自分の[Breath]回数が3増加\n[BeforeAttack] 自分に[YesdragonHarpoon]があるなら、このスキルの攻撃加重値 +3, 最終威力 +2\n[BeforeAttack] 破壊されたコイン数につき基本威力 -3 (最大-9)\n[BeforeAttack] このスキルの攻撃加重値に対して攻撃対象数が1少ないごとに、ダメージ量 +<style=\"highlight\">15</style>% (集中戦闘の場合、部位で判定)\n[EndSkill] [YesdragonHarpoon]1を得る",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[ShamrockTakeDamageUp]1, [AttackDmgDown]1を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "このコインの最終威力 +5<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">クリティカルダメージ量 +50%</style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 自分の現体力の51%を消耗 (バリアダメージを含む。この効果によって混乱・死亡しない)\n- [OnSucceedAttack] このコインの最終ダメージ量の(消耗した体力 ÷ 10)%だけ暴食ダメージ (最大20%)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が3増加<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[AttackUp]1を得る (1ターンにつき1回)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [YesdragonBlood]5を付与<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

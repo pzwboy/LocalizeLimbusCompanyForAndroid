@@ -3599,6 +3599,41 @@
       "id": 1121721,
       "name": "層層縫紉",
       "desc": "<color=#ffffff>戦斗開始</color>時，使現存<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>獲得1層[RougeGregAutoHeal]"
+    },
+    {
+      "id": 1051601,
+      "name": "黒獣化【巳】/ 巳 筆頭",
+      "desc": "自分を含む味方が対象の[BurstPoison]を減少させた分だけ[SnakeHeatMeursault]を得る\n戦闘終了時、自分の[Breath]回数だけ[SnakeHeatMeursault]を得る (最大3)\n\n自分の[SnakeStance]につき、ダメージ量 +5% (最大15%)\n対象に[BurstPoison]があるなら、ダメージ量 +5%"
+    },
+    {
+      "id": 1051602,
+      "name": "暗林出牙",
+      "desc": "鴻園の君主 ホンルと[HeishouCombo]発動時、鴻園の君主 ホンルが[HeishouComboCountHonglu]によって下記効果を得る\n- 基本スキルの最終威力 +2\n- <H社>所属の味方人格へ[HeishouCombo]を命令したなら、当該人格に[AttackDmgUp]2を付与\n- <H社>所属の味方人格が待機解除または復帰したなら、当該人格に[AttackDmgUp]2を付与\n\n待機解除または復帰で出場したターンに[SnakeStance]3, [Breath]回数3を得る"
+    },
+    {
+      "id": 1051621,
+      "name": "擒賊擒王",
+      "desc": "戦闘開始時、編成順が最も早い味方人格1名の[Breath]回数が2増加"
+    },
+    {
+      "id": 1101801,
+      "name": "酔手の教え",
+      "desc": "戦闘開始時、自分と、自分を除く編成順が最も早い<H社>所属の味方人格(最大共鳴数)名へ[SamjaeGeombeop]を付与 (最大8名)\n\n戦闘開始時、全ての敵へ[Paju]を付与 (集中戦闘の場合、部位で判定)"
+    },
+    {
+      "id": 1101802,
+      "name": "古うてきつい濁酒に…澄んだ真髄が浮かぶんじゃろう。",
+      "desc": "ターン開始時、自分に[DrunkAwakeningAlly]がなく、自分の[SipOfAlcoholAlly]が8以上なら、[SipOfAlcoholAlly]を8消耗して[DrunkAwakeningAlly]を得る\n\n待機解除または復帰で出場したターンに[SipOfAlcoholAlly]4を得る\n\n鴻園の君主 ホンルの「黒獣君主」パッシブで一方攻撃命令を受けるとき、<黒獣>または<ジア家>とみなす"
+    },
+    {
+      "id": 1101811,
+      "name": "酔手の教え",
+      "desc": "戦闘開始時、自分と、自分を除く編成順が最も早い<H社>所属の味方人格(1 + 最大共鳴数)名へ[SamjaeGeombeop]を付与 (最大8名)\n\n戦闘開始時、全ての敵へ[Paju]を付与 (集中戦闘の場合、部位で判定)"
+    },
+    {
+      "id": 1101821,
+      "name": "泥酔修行",
+      "desc": "編成順が最も早い味方人格1名の、[Burst]威力または[Burst]回数を付与する基本攻撃スキルによるダメージ量 +(当該味方の失った体力の比率÷2)% (最大20%、小数点切り捨て)"
     }
   ]
 }

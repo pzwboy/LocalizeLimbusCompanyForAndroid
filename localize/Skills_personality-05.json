@@ -2673,6 +2673,522 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1051601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "巳募",
+          "desc": "[WhenUse] 自分の[Breath]回数が2増加\n[WhenUse] 自分を除く編成順が最も早い<黒獣 - 巳>所属の味方人格2名の[Breath]回数が2増加 (1ターンにつき2回)\n[WinDuel] [Burst]回数が1増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "巳募",
+          "desc": "<style=\"highlight\">[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計が6以上なら、コイン威力 +1</style>\n[WhenUse] 自分の[Breath]回数が2増加\n[WhenUse] 自分を除く編成順が最も早い<黒獣 - 巳>所属の味方人格2名の[Breath]回数が2増加 (1ターンにつき2回)\n[WinDuel] [Burst]回数が1増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] [SnakePoison]1を付与</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "巳募",
+          "desc": "<style=\"highlight\">[WhenUse] 自分に[SnakeStance]があるなら、最終威力 +1\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、コイン威力 +1 (最大2)</style>\n[WhenUse] 自分の[Breath]回数が2増加\n[WhenUse] 自分を除く編成順が最も早い<黒獣 - 巳>所属の味方人格2名の[Breath]回数が2増加 (1ターンにつき2回)\n[WinDuel] [Burst]回数が1増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [SnakePoison]1を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 次のターンに[ParryingResultDown]1を付与</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "巳の牙",
+          "desc": "[WhenUse] 自分の[Breath]回数が2増加\n[WinDuel] [Burst]回数が1増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [SnakeStance]1を得る"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "巳の牙",
+          "desc": "<style=\"highlight\">[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計が6以上なら、コイン威力 +1</style>\n[WhenUse] 自分の[Breath]回数が2増加\n[WinDuel] [Burst]回数が1増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 自分の[Breath]威力が30以上なら、[Breath]威力を10消耗してコインを1回再使用 (スキルにつき1回)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [SnakeStance]1を得る<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "巳の牙",
+          "desc": "<style=\"highlight\">[WhenUse] 自分に[SnakeStance]があるなら、最終威力 +1\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、コイン威力 +1 (最大2)</style>\n[WhenUse] 自分の[Breath]回数が<style=\"highlight\">3</style>増加\n[WinDuel] [Burst]回数が1増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 次のターンに[DefenseDown]1を付与</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 自分の[Breath]威力が30以上なら、[Breath]威力を10消耗してコインを1回再使用 (スキルにつき1回)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [SnakeStance]1を得る<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の10%だけ貫通ダメージ</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "絶巳絞殺",
+          "desc": "[BeforeUse] [SnakeHeatMeursault]が15以上なら、「伯巳絶命巳乱」として発動\n[WhenUse] 自分に[SnakeStance]があるなら、最終威力 +1\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計が6以上なら、コイン威力 +1\n[WhenUse] 自分の[Breath]回数が3増加\n[WhenUse] [SnakeStance]3を得る\n[WhenUse] 対象に[BurstPoison]があるなら、最終威力 +1\n[WinDuel] [Burst]回数が1増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Breath]2を得る"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が1増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Breath]2を得る"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [SnakePoison]2を付与"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象の[BurstPoison]が1減少"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "絶巳絞殺",
+          "desc": "[BeforeUse] [SnakeHeatMeursault]が15以上なら、「伯巳絶命巳乱」として発動\n[WhenUse] 自分に[SnakeStance]があるなら、最終威力 +<style=\"highlight\">2</style>\n<style=\"highlight\">[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、コイン威力 +1 (最大2)</style>\n<style=\"highlight\">[WhenUse] ダメージ量 +(自分の[Breath]威力)% (最大30%)</style>\n[WhenUse] 自分の[Breath]回数が3増加\n[WhenUse] [SnakeStance]3を得る\n[WhenUse] 対象に[BurstPoison]があるなら、最終威力 +1\n[WinDuel] [Burst]回数が1増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Breath]2を得る<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が1増加<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Breath]2を得る<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [SnakePoison]2を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の10%だけ貫通ダメージ</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の20%だけ貫通ダメージ</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "反蹴",
+          "desc": "[CanDuelGuard]\n[StartBattle] 次のターンに[SnakeStance]3を得る\n[StartBattle] 自分の[Breath]回数が2増加 (1ターンにつき2回)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "反蹴",
+          "desc": "[CanDuelGuard]\n[StartBattle] 次のターンに[SnakeStance]3を得る\n[StartBattle] 自分の[Breath]回数が2増加 (1ターンにつき2回)\n<style=\"highlight\">[StartBattle] [Breath]4を得る (1ターンにつき2回)\n[WhenUse] 自分の[Breath]威力が10以上なら、コイン威力 +1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051605,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "伯巳絶命巳乱",
+          "desc": "[WideAreaRampage]\n[WhenUse] 自分に[SnakeStance]があるなら、ダメージ量 +15%\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計が6以上なら、コイン威力 +1\n[WhenUse] 自分の[Breath]回数が3増加\n[WhenUse] [SnakeStance]3を得る\n[WinDuel] 全対象の[Burst]回数が1増加\n[EndSkill] [SnakeHeatMeursault]を15消耗\n[EndSkill] 攻撃が的中した全対象へ[SnakePoison]2を付与",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Breath]2を得る"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]4を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象の[BurstPoison]が1減少"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が1増加"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が1増加"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "伯巳絶命巳乱",
+          "desc": "[WideAreaRampage]\n[WhenUse] 自分に[SnakeStance]があるなら、ダメージ量 +<style=\"highlight\">30%</style>\n<style=\"highlight\">[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、コイン威力 +1 (最大2)</style>\n<style=\"highlight\">[WhenUse] ダメージ量 +(自分の[Breath]威力)% (最大30%)</style>\n[WhenUse] 自分の[Breath]回数が3増加\n[WhenUse] [SnakeStance]3を得る\n[WinDuel] 全対象の[Burst]回数が1増加\n[EndSkill] [SnakeHeatMeursault]を15消耗\n[EndSkill] 攻撃が的中した全対象へ[SnakePoison]2を付与",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Breath]2を得る<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が2増加<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]4を付与<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の10%だけ貫通ダメージ</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が1増加<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の20%だけ貫通ダメージ</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が1増加<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の30%だけ貫通ダメージ</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -667,6 +667,24 @@
       "name": "第四根火柴之焰",
       "desc": "(3)第四根火柴之焰E.G.O技能攻撃后，対命中的<color=#ffffff>全体</color><color=#ffffff>目標</color>施加1層[BurningMatch]并随机使命中的<color=#ffffff>全体</color><color=#ffffff>目標</color>増加共計25級[BurningMatch]強度(每个E.G.O<color=#7C5738>每回合</color>最多1次)",
       "summary": "(3)第四根火柴之焰E.G.O技能攻撃后，対命中的<color=#ffffff>目標</color>施加[BurningMatch]"
+    },
+    {
+      "id": 2081111,
+      "name": "泣涙",
+      "desc": "[AlwaysUseEGOPassive2081131]\n基本スキル使用時、[Breath]威力2, [Breath]回数2を得る\n自分が待機解除または復帰するとき、精神力を15回復、[Breath]威力4, [Breath]回数2を得る\n自分が戦闘に初めて登場するとき、精神力が最も低い<H社>所属の味方人格3名の精神力を15回復\n\n[WhenUseEGOPassive]\n自分が[PersonalityBreath]なら、ターン開始時に自分の[Breath]回数が1増加\n自分を除く味方が待機解除または復帰するとき、対象へ[Breath]威力4, [Breath]回数2を付与\n- 対象が<H社>所属なら、[ParryingResultUp]2を付与\n\n[Burst]を保有する対象に基本スキル的中時、[Breath]回数1を得る (スキルにつき1回)",
+      "summary": "[Breath]を得る"
+    },
+    {
+      "id": 50009,
+      "name": "龍涙成濤",
+      "desc": "「<noparse>汚血泣涙</noparse>」E.G.Oを装着した人員が一定数以上なら、以下の効果が発動 (戦闘に参加していない人格を含む)\n\n(2) <統治する者>、<輔弼する者>人格の基本スキルのマッチ威力 +1\n戦闘中、<統治する者>または<輔弼する者>人格の体力が混乱区間以下になると、混乱せずに[YesdragonEnhance]1を得た後、自分の現体力よりも高い混乱区間を除去 (戦闘につき1回、強制混乱を除く)",
+      "summary": ""
+    },
+    {
+      "id": 50010,
+      "name": "龍涙成濤",
+      "desc": "(3) <統治する者>、<輔弼する者>人格の基本スキルの最終威力 +1\n\nシナジー(2)による混乱解除効果の戦闘ごとの回数制限 +1\n\nシナジー(2)の効果で混乱を防いだ回数と、戦闘中に混乱した回数を、<統治する者>または<輔弼する者>の人格全員で合算し、合計3回につき、全ての<統治する者>、<輔弼する者>人格が[YesdragonEnhance]1を得る (強制混乱を除く。待機人員を含む)\n\n自分が<東部>人格なら、自分が使用する「<noparse>汚血泣涙</noparse>」E.G.Oスキルの攻撃開始前に[YesdragonEnhanceHead]1を得る",
+      "summary": ""
     }
   ]
 }
