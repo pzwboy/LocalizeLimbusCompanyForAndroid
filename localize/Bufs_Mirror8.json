@@ -3,15 +3,16 @@
     {
       "id": "SoundOfStorm",
       "name": "雷鳴",
-      "desc": "最大値：3\n- 每帯有1層本效果，使<color=#ffffff>自身</color><color=#ffffff>硬幣威力</color>+1，基礎技能対<color=#ffffff>敵方単位</color>造成的<color=#ffffff>傷害</color>+15%\n- 狂猟 希斯克利夫撤退或陣亡時，解除本效果",
+      "excludeAutoLink": true,
+      "desc": "- 最大値：3\n- 每帯有1層本效果，使<color=#ffffff>自身</color><color=#ffffff>硬幣威力</color>+1，基礎技能対<color=#ffffff>敵方単位</color>造成的<color=#ffffff>傷害</color>+15%\n- 狂猟 希斯克利夫撤退或陣亡時，解除本效果",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "YesDragonGift",
-      "name": "埋花櫼",
+      "name": "葬花楔",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 1\n- 自分の操作パネルの最左端の基本攻撃スキルが破壊不能コインになる\n- ターン開始時、攻撃レベル増加6、防御レベル減少6を得る\n- 死亡・退却時に除去",
+      "desc": "- 最大値：1\n- 儀表盤上<color=#ffffff>自身</color>位于最左側的基礎攻撃技能的所有硬幣轉化為不可摧毀的硬幣 \n- <color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得6層攻撃等級提升 并対<color=#ffffff>自身</color>施加6層防御等級降低 \n- 陣亡或撤退時解除本效果",
       "summary": "",
       "undefined": "-"
     },
@@ -19,7 +20,7 @@
       "id": "YesDragonHostility",
       "name": "逆鱗",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 1\n- 最終威力 +1\n- この効果を保有しているとき、保護1を得る",
+      "desc": "- 最大値：1\n- <color=#ffffff>最終威力</color>+1\n- 帯有本效果時，使<color=#ffffff>自身</color>獲得1層守護 ",
       "summary": "",
       "undefined": "-"
     },
@@ -27,47 +28,47 @@
       "id": "RailWayTwoGift",
       "name": "循環",
       "excludeAutoLink": true,
-      "desc": "最大値: 15\n現在適用中の効果\n{0}",
+      "desc": "最大値：15\n当前效果：\n{0}",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "AlriuneGift",
-      "name": "桃色の花の残香",
+      "name": "粉紅之花的余香",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 1\n- 沈潜ダメージと振動爆発による被ダメージ量・混乱区間前進量 +10%",
+      "desc": "- 最大値：1\n- 受到的沈淪 <color=#ffffff>傷害</color>与震顫引爆 的<color=#ffffff>傷害</color>、<color=#ffffff>混乱閾値</color>前移量+10%",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "FlowerLaurelWreathMirror",
-      "name": "贖罪の月桂冠",
+      "name": "贖罪的月桂冠",
       "excludeAutoLink": true,
-      "desc": "- 自分の混乱区間を全て除去\n- マッチ威力 +2\n- 沈潜による精神力ダメージ -50%(小数点切り捨て)\n- ターン終了時、精神力を10回復し、次のターンにクイック5を得る\n- <color=#ff6000><mark color=#ff000040><b><u>マッチ勝利時、自分と助力者を含む全味方の精神力を5回復</color></mark></b></u>\n- ウェーブ変更時に除去",
+      "desc": "- 移除自身所有混乱閾値\n- 拼点威力+2\n- 受到来自沈淪 的理智傷害-50%(向下取整)\n- 回合結束時，使自身恢復10点理智値，下回合使自身獲得5層迅捷 \n- <color=#ff6000><mark color=#ff000040><b><u>拼点勝利時，使包括自身和援助単位在内的全体友方単位恢復5点理智値</u></b></mark></color>\n- 波次変更時解除本效果",
       "summary": "",
-      "flavor": "罪を告げるその姿、花の香りの下で咲き誇れ"
+      "flavor": "那告悔罪惡的身姿，綻放于花香之下"
     },
     {
       "id": "AlriuneSillageMirror",
-      "name": "残香",
+      "name": "余香",
       "excludeAutoLink": true,
-      "desc": "- 最大値：30\n- ターン終了時、数値だけ精神力ダメージ\n- 沈潜によるダメージを受けると、数値1増加\n- 振動爆発時、自分以外のランダムな味方3名に残香1～2を付与\n- 数値が最大なら振動2を得て振動爆発。自分の沈潜だけ憂鬱ダメージを受け、残香が消滅。このターン中は残香を得られない\n- 死亡時、自分の残香の数値の半分をランダムに分配して味方に付与(小数点切り捨て)\n- ウェーブ変更時に除去",
+      "desc": "- 最大値：30\n- <color=#7C5738>回合結束</color>時，受到相当于本效果層数的理智<color=#ffffff>傷害</color>\n- 若<color=#ffffff>自身</color>受到沈淪 <color=#ffffff>傷害</color>，則対<color=#ffffff>自身</color>施加1層本效果\n- 受到震顫引爆 時，随机対除<color=#ffffff>自身</color>以外的3名<color=#ffffff>友方単位</color>施加1~2層余香 \n- 若本效果層数為最大値，則使<color=#ffffff>自身</color>増加2級震顫 強度，使<color=#ffffff>自身</color>震顫引爆 ，受到相当于<color=#ffffff>自身</color>沈淪 強度的<color=#1BC7F0>憂郁</color><color=#ffffff>傷害</color>并解除<color=#ffffff>自身</color>的余香 。<color=#7C5738>本回合</color>内<color=#ffffff>自身</color>不会被施加余香 \n- <color=#ffffff>自身</color>陣亡時，将<color=#ffffff>自身</color>余香 層数的一半随机施加給<color=#ffffff>全体</color><color=#ffffff>友方単位</color>(向下取整)\n- 波次変更時解除本效果",
       "summary": "",
-      "flavor": "香りは懐かしさを。懐かしさは胸に迫る想いを。"
+      "flavor": "那香气即為懐念。懐念即為涌上心頭的思念。"
     },
     {
       "id": "BlackYarnEX_LowMorale",
-      "name": "子を失ったもの",
+      "name": "喪子之物",
       "excludeAutoLink": true,
-      "desc": "- 士気低下\n- 被撃時、攻撃者に絡まり1を付与 (スキルにつき3回)\n- スキル使用時、メインターゲットの編成順が最も早ければ、マッチ威力 +1",
+      "desc": "- 士气低落\n- 受到攻撃時，対攻撃者施加1層纏結 (每个技能最多3次)\n- 使用技能時，若主要<color=#ffffff>目標</color>為最先編入的人格，則使該技能的<color=#ffffff>拼点威力</color>+1",
       "summary": "",
       "flavor": ""
     },
     {
       "id": "BlackYarnEX_Panic",
-      "name": "子を失ったもの",
+      "name": "喪子之物",
       "excludeAutoLink": true,
-      "desc": "- パニック\n- 全ての攻撃の対象を編成順が最も早い人格に指定\n- スキル使用時、メインターゲットが編成順の最も早い人格なら、マッチ威力 +3\n- 戦闘開始時、スキルの全コインが破壊不能コインに変更される\n- 被撃時、攻撃者に絡まり1を付与 (スキルにつき6回)",
+      "desc": "- 陷入恐慌\n- 所有攻撃的<color=#ffffff>目標</color>指定最先編入的人格\n- 使用技能時，若主要<color=#ffffff>目標</color>為最先編入的人格，則使該技能的<color=#ffffff>拼点威力</color>+3\n- <color=#ffffff>戦斗開始</color>時，使<color=#ffffff>自身</color>技能的所有硬幣轉化為[不可摧毀的硬幣]\n- 受到攻撃時，対攻撃者施加1層纏結 (每个技能最多6次)",
       "summary": "",
       "flavor": ""
     }

@@ -13,13 +13,13 @@
     {
       "id": 133102,
       "name": "以人体為中心的藝術",
-      "desc": "登場時，使<color=#ffffff>自身</color>恢復30点<color=#81BBE8>理智値</color>\n\n若攻撃技能命中時対<color=#ffffff>目標</color>施加負面状態并使<color=#ffffff>自身</color>獲得正面状態，則攻撃結束后使<color=#ffffff>自身</color>恢復4点<color=#81BBE8>理智値</color>\n- 通過該效果恢復<color=#81BBE8>理智値</color>時，若<color=#ffffff>自身</color><color=#81BBE8>理智値</color>為最大値，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[ResultEnhancement](<color=#7C5738>每回合</color>最多1次)",
+      "desc": "登場時，使<color=#ffffff>自身</color>恢復30点<color=#81BBE8>理智値</color>\n\n若攻撃技能命中時対<color=#ffffff>目標</color>施加負面状態并使<color=#ffffff>自身</color>獲得正面状態，則硬幣結束后使<color=#ffffff>自身</color>恢復4点<color=#81BBE8>理智値</color>\n- 通過該效果恢復<color=#81BBE8>理智値</color>時，若<color=#ffffff>自身</color><color=#81BBE8>理智値</color>為最大値，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[ResultEnhancement](<color=#7C5738>每回合</color>最多2次)",
       "flavor": "現場以対手的骨骼与肌肉作為材料来塑形的戦斗，是随着那過程的持續，連細小的骨片都会変成精巧的武器的藝術。"
     },
     {
       "id": 133103,
       "name": "在現場獲取并加工材料的美学",
-      "desc": "技能結束時，該技能每対1名<color=#ffffff>目標</color>造成<color=#ffffff>傷害</color>，使<color=#ffffff>自身</color>獲得30層[HumanBoneTheRings]与1層[HumanBloodTheRings]"
+      "desc": "技能結束時，該技能每対1名<color=#ffffff>目標</color>造成<color=#ffffff>傷害</color>，使<color=#ffffff>自身</color>獲得30層[HumanBoneTheRings]与1層[HumanBloodTheRings]\n- 若攻撃<color=#ffffff>目標</color>陣亡，則无関<color=#ffffff>目標</color>数，使<color=#ffffff>自身</color>獲得30層[HumanBoneTheRings]与1層[HumanBloodTheRings]"
     },
     {
       "id": 133104,
@@ -60,12 +60,12 @@
     {
       "id": 133203,
       "name": "从藝術中生還",
-      "desc": "若人体観劇被除環指 父輩以外的単位<color=#7C5738>撃殺</color>，則触発以下效果\n- <color=#7C5738>下回合</color>使与人体観劇相連的単位重返戦斗，若該単位<color=#81BBE8>理智値</color>低于10点，則使該単位<color=#81BBE8>理智値</color>恢復為10点\n- 使環指 父輩与環指 子輩失去10点<color=#81BBE8>理智値</color>\n- 獲得所有属性的E.G.O資源各2个"
+      "desc": "若人体観劇被除環指 父輩以外的単位<color=#7C5738>撃殺</color>，則触発以下效果\n- <color=#7C5738>下回合</color>使与人体観劇相連的単位重返戦斗，若該単位<color=#81BBE8>理智値</color>低于10点，則使該単位<color=#81BBE8>理智値</color>恢復為10点\n- 獲得所有属性的E.G.O資源各2个"
     },
     {
       "id": 133204,
       "name": "可燃性素材",
-      "desc": "受到的[Combustion]<color=#ffffff>傷害</color>変為2倍"
+      "desc": "受到的[Combustion]<color=#ffffff>傷害</color>変為3倍"
     },
     {
       "id": 133601,
@@ -76,7 +76,7 @@
     {
       "id": 133602,
       "name": "人体派",
-      "desc": "若攻撃技能命中時対<color=#ffffff>目標</color>施加負面状態并使<color=#ffffff>自身</color>獲得正面状態，則使<color=#ffffff>自身</color>恢復4点<color=#81BBE8>理智値</color>\n- 通過該效果恢復<color=#81BBE8>理智値</color>時，若<color=#ffffff>自身</color><color=#81BBE8>理智値</color>為最大値，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility](<color=#7C5738>每回合</color>最多2次)"
+      "desc": "若攻撃技能命中時対<color=#ffffff>目標</color>施加負面状態并使<color=#ffffff>自身</color>獲得正面状態，則硬幣結束后使<color=#ffffff>自身</color>恢復4点<color=#81BBE8>理智値</color>\n- 通過該效果恢復<color=#81BBE8>理智値</color>時，若<color=#ffffff>自身</color><color=#81BBE8>理智値</color>為最大値，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility](<color=#7C5738>每回合</color>最多2次)"
     },
     {
       "id": 133603,
@@ -286,7 +286,7 @@
     {
       "id": 134502,
       "name": "人体派",
-      "desc": "若攻撃技能命中時対<color=#ffffff>目標</color>施加負面状態并使<color=#ffffff>自身</color>獲得正面状態，則攻撃結束后使<color=#ffffff>自身</color>恢復4点<color=#81BBE8>理智値</color>\n- 通過該效果恢復<color=#81BBE8>理智値</color>時，若<color=#ffffff>自身</color><color=#81BBE8>理智値</color>為最大値，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[ResultEnhancement](<color=#7C5738>每回合</color>最多1次)"
+      "desc": "若攻撃技能命中時対<color=#ffffff>目標</color>施加負面状態并使<color=#ffffff>自身</color>獲得正面状態，則硬幣結束后使<color=#ffffff>自身</color>恢復4点<color=#81BBE8>理智値</color>\n- 通過該效果恢復<color=#81BBE8>理智値</color>時，若<color=#ffffff>自身</color><color=#81BBE8>理智値</color>為最大値，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[ResultEnhancement](<color=#7C5738>每回合</color>最多1次)"
     },
     {
       "id": 134506,

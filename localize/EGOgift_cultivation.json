@@ -33,7 +33,7 @@
     {
       "id": 9821,
       "name": "蒙蔽心扉的紅布",
-      "desc": "[第1順位人格専属]\n\n其他<color=#ffffff>友方単位</color>単方面攻撃命中<color=#ffffff>敵方単位</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp](<color=#7C5738>每回合</color>每名人格最多1次，<color=#7C5738>每回合</color>最多6次)\n\n其他<color=#ffffff>友方単位</color>進行[RetreatForCommon]時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[SlashResultUp]与1層[SlashDamageUp](<color=#7C5738>每回合</color>最多1次)\n\n符合所有条件時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[ResultEnhancement](<color=#7C5738>每回合</color>最多1次)",
+      "desc": "[第1順位人格専属]\n\n其他<color=#ffffff>友方単位</color>単方面攻撃命中<color=#ffffff>敵方単位</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp](<color=#7C5738>每回合</color>每名人格最多1次，<color=#7C5738>每回合</color>最多6次)\n\n其他<color=#ffffff>友方単位</color>進行[RetreatForCommon]時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[SlashResultUp]与1層[SlashDamageUp](<color=#7C5738>每回合</color>最多1次)\n\n符合所有条件時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[ResultEnhancement](<color=#7C5738>每回合</color>最多1次)\n\n[鴻园的君主 鴻璐専属]\n基礎技能的<color=#ffffff>硬幣威力</color>+1，<color=#ffffff>基礎威力</color>+2\n\n<color=#ffffff>自身</color>每帯有3層[HeishouSynergy]，使<color=#ffffff>自身</color>基礎技能的<color=#ffffff>最終威力</color>+1(最多+3)\n\n<color=#7C5738>本回合</color>属于黑獣的人格每使用1个技能，<color=#7C5738>下回合</color>開始時使<color=#ffffff>自身</color>増加1級<noparse>攻撃等級</noparse>(最多7級)",
       "simpleDesc": [
         {
           "abilityID": 9821,
@@ -85,11 +85,19 @@
     {
       "id": 9825,
       "name": "切磋琢磨",
-      "desc": "[第6順位人格専属]\n\n使用増加[Burst]強度或施加[Burst]層数的攻撃技能(包括E.G.O技能)拼点勝利時，使<color=#ffffff>自身</color>恢復20点<color=#61DA61>体力</color>并在<color=#7C5738>下回合</color>獲得3層[AttackUp]与3層[DefenseUp](<color=#7C5738>每回合</color>最多1次)\n- 若<color=#ffffff>自身</color>属于家主候選人，則<color=#7C5738>下回合</color>額外使包括<color=#ffffff>自身</color>在内的<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得1層[Agility]，1層[Protection]与3層[AttackUp]",
+      "desc": "[第6順位人格専属]\n\n使用増加[Burst]強度或施加[Burst]層数的攻撃技能(包括E.G.O技能)拼点勝利時，使<color=#ffffff>自身</color>恢復20点<color=#61DA61>体力</color>并在<color=#7C5738>下回合</color>獲得3層[AttackUp]与3層[DefenseUp](<color=#7C5738>每回合</color>最多1次)\n- 若<color=#ffffff>自身</color>属于家主候選人，則<color=#7C5738>下回合</color>額外使包括<color=#ffffff>自身</color>在内的<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得1層[Agility]，1層[Protection]与3層[AttackUp]\n\n[家主候選人 以實瑪利人格専属]\n基礎技能的硬幣命中時，対<color=#ffffff>目標</color>施加2層某種随机效果，該效果可能為[Combustion]、[Laceration]、[Vibration]或[Sinking](<color=#7C5738>每回合</color>每个技能最多2次)\n\n対<color=#ffffff>敵方単位</color>使用“赤撃-始”時，対其施加1層[HitResistDown]与2層[SlashResistDown]",
       "simpleDesc": [
         {
           "abilityID": 9825,
           "simpleDesc": "獲得攻撃等級提升与防御等級提升并恢復<color=#61DA61>体力</color>，若<color=#ffffff>自身</color>属于家主候選人，則<color=#7C5738>下回合</color>額外使包括<color=#ffffff>自身</color>在内的<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得迅捷 ，守護 与攻撃等級提升 "
+        },
+        {
+          "abilityID": 98251,
+          "simpleDesc": "施加某種随机效果的層数，該效果可能為[Combustion]、[Laceration]、[Vibration]或[Sinking]"
+        },
+        {
+          "abilityID": 98252,
+          "simpleDesc": "施加[HitResistDown]与[SlashResistDown]"
         }
       ]
     },

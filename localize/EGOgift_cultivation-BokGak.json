@@ -2,135 +2,135 @@
   "dataList": [
     {
       "id": 9308,
-      "name": "龍模様の遊戯牌",
-      "desc": "自分の速度がスキルのメインターゲットより高ければ、速度の差1につき該当スキルのダメージ量 +10% (最大30%)\n\n[H社所属人格専用効果]\nH社所属人格が5名以上なら、今回の戦闘のあいだ発動 (待機人員を除く)\n\nスキル3のダメージ量 +(50÷コイン数)% (強化スキルを含む)\n- 傲慢属性なら追加でダメージ量 +20%\n\n[黒獣所属人格専用効果]\n筆頭所属人格の基本スキルのコイン威力 +1\n\n自分の[HeishouComboCount]だけ基本スキルの基本威力が増加\n- 暴食属性またはスキル3の場合、代わりに[HeishouComboCount]につき基本威力 +2を適用",
+      "name": "龍紋游戯牌",
+      "desc": "若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>自身</color>技能的主要<color=#ffffff>目標</color>，則<color=#7C5737>速度値</color>每<color=#7C5738>相差</color>1点，使該技能造成的<color=#ffffff>傷害</color>+10%(最多+30%)\n\n[属于H公司的人格専属]\n若属于H公司的人格数不低于5名，則在本場戦斗中触発該效果(不包括待命人員)\n\n使3技能造成的<color=#ffffff>傷害</color>+(50/硬幣数)%(包括強化技能)\n- 使<color=#044ED6>傲慢</color>技能造成的<color=#ffffff>傷害</color>額外+20%\n\n[属于黑獣的人格専属]\n使属于魁首的人格基礎技能的<color=#ffffff>硬幣威力</color>+1\n\n<color=#ffffff>自身</color>每帯有1層[HeishouComboCount]，使<color=#ffffff>自身</color>基礎技能的<color=#ffffff>基礎威力</color>+1\n- <color=#A6FE00>暴食</color>技能与3技能改為每帯有1層[HeishouComboCount]，使該技能的<color=#ffffff>基礎威力</color>+2",
       "simpleDesc": [
         {
           "abilityID": 9308,
-          "simpleDesc": "速度差だけダメージ量が増加"
+          "simpleDesc": "根据<color=#7C5737>速度値</color>之差，相應使<noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         },
         {
           "abilityID": 93081,
-          "simpleDesc": "スキル3のダメージ量、基本スキルの威力が増加"
+          "simpleDesc": "3技能造成的<color=#ffffff>傷害</color>与<noparse><color=#ffffff>基礎威力</color>増加</noparse>"
         },
         {
           "abilityID": 93082,
-          "simpleDesc": "[HeishouComboCount]だけ基本威力が増加"
+          "simpleDesc": "根据[HeishouComboCount]層数，相應使<noparse><color=#ffffff>基礎威力</color>増加</noparse>"
         }
       ]
     },
     {
       "id": 9309,
-      "name": "赤い扇",
-      "desc": "マイナス効果を6種以上保有する敵に使用するスキルのダメージ量 +20% (集中戦闘の場合は部位で判定)\n\n[家主候補 イシュメール専用効果]\nマイナス効果を6種以上保有する敵に使用する基本スキルの最終威力 +(8÷コイン数) (最小1、小数点切り捨て、集中戦闘の場合は部位で判定)\n\n「赤春」スキルの攻撃開始前、メインターゲットの[Burst]が20以上なら、最後のコイン的中時、最終ダメージ量の100%だけメインターゲットに嫉妬ダメージ\n\n[StartXichun]効果で得る[StartXichun]が2倍になる\n\n他の味方人格のスキルが一方攻撃で敵に的中時、[WaitingXichun]1を得る (スキルにつき1回)\n\n戦闘開始時、[WaitingXichun]が3なら、スキル順で最初に「赤撃 - 始」をランダムな対象に使用する (自分が待機解除または復帰したターンには発動しない)\n\nターン終了時、自分が混乱状態なら混乱状態を解除し、次のターン開始時に全味方へ[AttackUp]1を付与 (戦闘につき1回、強制混乱を除く)",
+      "name": "紅扇",
+      "desc": "対帯有的負面状態数不少于6種的<color=#ffffff>敵方単位</color>使用的技能造成的<color=#ffffff>傷害</color>+20%(若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n\n[家主候選人 以實瑪利専属]\n対帯有的負面状態数不少于6種的<color=#ffffff>敵方単位</color>使用的基礎技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，向下取整;若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n\n技能“赤春”攻撃前，若主要<color=#ffffff>目標</color>的[Burst]強度不低于20級，則該技能的最后一枚硬幣命中時，対主要<color=#ffffff>目標</color>造成該硬幣最終<color=#ffffff>傷害</color>量100%的<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color>\n\n令<color=#ffffff>自身</color>通過[StartXichun]效果獲得的[StartXichun]層数変為2倍\n\n其他友方人格的技能単方面攻撃并命中<color=#ffffff>敵方単位</color>時，使<color=#ffffff>自身</color>獲得1層[WaitingXichun](每个技能最多1次)\n\n<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>的[WaitingXichun]層数為3層，則作為技能順序中最優先的技能，随机対<color=#ffffff>目標</color>使用“赤撃-始”(<color=#ffffff>自身</color>解除待命或重返戦斗的回合不会触発)\n\n<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入混乱，則解除<color=#ffffff>自身</color>的混乱，<color=#7C5738>下回合</color>開始時使<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得1層[AttackUp](每場戦斗最多1次，不包括強制混乱)",
       "simpleDesc": [
         {
           "abilityID": 9309,
-          "simpleDesc": "マイナス効果の多い敵へのダメージ量が増加"
+          "simpleDesc": "対帯有多種負面状態的<color=#ffffff>敵方単位</color><noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         },
         {
           "abilityID": 93091,
-          "simpleDesc": "基本スキルの最終威力が増加"
+          "simpleDesc": "基礎技能的<noparse><color=#ffffff>最終威力</color>増加</noparse>"
         },
         {
           "abilityID": 93092,
-          "simpleDesc": "「赤春」的中時、嫉妬ダメージ"
+          "simpleDesc": "“赤春”命中時，造成<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color>"
         },
         {
           "abilityID": 93093,
-          "simpleDesc": "[StartXichun]を2倍得る"
+          "simpleDesc": "獲得的[StartXichun]層数変為2倍"
         },
         {
           "abilityID": 93094,
-          "simpleDesc": "[WaitingXichun]を得る"
+          "simpleDesc": "獲得[WaitingXichun]"
         },
         {
           "abilityID": 93095,
-          "simpleDesc": "混乱を解除、全味方に[AttackUp]を付与"
+          "simpleDesc": "解除混乱，使<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得[AttackUp]"
         }
       ]
     },
     {
       "id": 9310,
-      "name": "黒い面甲",
-      "desc": "囚人が混乱したとき、混乱状態の間は物理耐性を0.5で適用 (戦闘につき1回、強制混乱を除く)\n- H社人格なら、体力を最大値の50%だけ回復\n- 混乱状態を即座に解除する場合、この効果の発動回数を差し引かない\n\n[黒獣 - 午 筆頭 イサン専用効果]\nターン開始時、[BreakthroughHorse]3を得る\n\n自分の速度がスキルで指定した対象より高ければ、「先鋒走破」と「黒風馬脚月斬」のコイン威力 +2",
+      "name": "黑色面甲",
+      "desc": "罪人陷入混乱時，使其処于混乱状態時的物理抗性変為0.5(每場戦斗最多1次，不包括強制混乱)\n- 若該人格属于H公司，則使其恢復<color=#61DA61>体力</color>上限50%的<color=#61DA61>体力</color>\n- 立即解除混乱時，不会扣除該效果的触発次数\n\n[黑獣-午 魁首 李箱専属]\n<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得3層[BreakthroughHorse]\n\n若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>自身</color>技能指定的<color=#ffffff>目標</color>，則使“破陣先鋒”与“黑風馬蹄月斬”的<color=#ffffff>硬幣威力</color>+2",
       "simpleDesc": [
         {
           "abilityID": 9310,
-          "simpleDesc": "混乱状態の間、物理耐性を0.5で適用"
+          "simpleDesc": "処于混乱状態時，物理抗性変為0.5"
         },
         {
           "abilityID": 93101,
-          "simpleDesc": "[BreakthroughHorse]を得て、コイン威力が増加"
+          "simpleDesc": "獲得[BreakthroughHorse]，硬幣<noparse>威力増加</noparse>"
         }
       ]
     },
     {
       "id": 9311,
-      "name": "蛇鱗のマフラー",
-      "desc": "攻撃終了時、敵に呪殺系効果が付与されていれば、下記の効果を適用 (1ターンにつき2回)\n- 対象の[Burst]回数が3増加\n- 自分の[Breath]威力5を得て、[Breath]回数が2増加\n\n[BurstPoison]によって敵に[Burst]ダメージが発動すると、当該ダメージだけ嫉妬ダメージを追加で与える\n\n[黒獣 - 巳所属専用効果]\nターン開始時、自分の[SnakeStance]につき[CriticalDamageUp]1を得る\n\n黒獣 - 巳 ロージャの「絶命巳乱」、黒獣 - 巳 グレゴールの「絶巳捥徹」、黒獣 - 巳 筆頭 ムルソーの「絶巳絞殺」または「伯巳絶命巳乱」使用時、メインターゲットに[BurstPoison]を付与\n\n[BurstPoison]がある対象にスキル3使用時、最終威力 +(5÷コイン数) (最小1、小数点切り捨て、強化スキルを含む)",
+      "name": "蛇鱗圍巾",
+      "desc": "攻撃后，若<color=#ffffff>敵方単位</color>帯有咒殺，則触発以下效果(<color=#7C5738>每回合</color>最多2次)\n- 対<color=#ffffff>目標</color>施加3層[Burst]\n- 使<color=#ffffff>自身</color>増加5級[Breath]強度并使<color=#ffffff>自身</color>獲得2層[Breath]\n\n[BurstPoison]触発<color=#ffffff>敵方単位</color>的[Burst]<color=#ffffff>傷害</color>時，額外造成相当于<color=#ffffff>傷害</color>量的<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color>\n\n[属于黑獣-巳的人格専属]\n<color=#7C5738>回合開始</color>時，<color=#ffffff>自身</color>每帯有1層[SnakeStance]，使<color=#ffffff>自身</color>獲得1層[CriticalDamageUp]\n\n黑獣-巳 羅佳使用“絶命巳乱”，黑獣-巳 格里高尓使用“絶巳臂刺”，黑獣-巳 魁首 默尓索使用“絶巳絞殺”或“伯巳絶命巳乱”時，対主要<color=#ffffff>目標</color>施加[BurstPoison]\n\n対帯有[BurstPoison]的<color=#ffffff>目標</color>使用3技能時，使該技能的<color=#ffffff>最終威力</color>+(5/硬幣数)(最少+1，向下取整，包括強化技能)",
       "simpleDesc": [
         {
           "abilityID": 9311,
-          "simpleDesc": "対象の[Burst]回数が増加、[Breath]を得る"
+          "simpleDesc": "対<color=#ffffff>目標</color>施加[Burst]層数，獲得[Breath]"
         },
         {
           "abilityID": 93111,
-          "simpleDesc": "[BurstPoison]のダメージだけ嫉妬ダメージ"
+          "simpleDesc": "造成相当于[BurstPoison]<color=#ffffff>傷害</color>量的<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color>"
         },
         {
           "abilityID": 93112,
-          "simpleDesc": "[CriticalDamageUp]を得る"
+          "simpleDesc": "獲得[CriticalDamageUp]"
         },
         {
           "abilityID": 93113,
-          "simpleDesc": "[BurstPoison]を付与"
+          "simpleDesc": "施加[BurstPoison]"
         },
         {
           "abilityID": 93114,
-          "simpleDesc": "スキル3の最終威力が増加"
+          "simpleDesc": "3技能的最終<noparse>威力増加</noparse>"
         }
       ]
     },
     {
       "id": 9312,
-      "name": "澄んだ酒瓶",
-      "desc": "[Breath]威力または[Breath]回数を付与または獲得する攻撃スキルを保有する人格がクリティカル的中時、次のターンに[CriticalDamageUp]1を得る (1ターンにつき人格ごとに1回)\n- [Burst]威力または[Burst]回数を付与するスキルなら、代わりに2得る\n\n[<noparse>酔手夜客</noparse> シンクレア専用効果]\nステージに最初に登場したとき、[DrunkAwakeningAlly]1を得る (戦闘につき1回)\n\n[SipOfAlcoholAlly]が4以上なら、被ダメージ量 -20%\n\n[Burst]威力を15以上保有する敵に使用する基本攻撃スキルの最終威力 +(8÷コイン数) (最小1、小数点切り捨て)",
+      "name": "清酒酒壺",
+      "desc": "擁有使単位増加[Breath]強度或獲得[Breath]層数的攻撃技能的人格<color=#ffffff>暴撃</color>命中時，<color=#7C5738>下回合</color>使其獲得1層[CriticalDamageUp](<color=#7C5738>每回合</color>每名人格最多1次)\n- 若該技能為増加I[Burst]強度或施加[Burst]層数的技能，則改為獲得2層[CriticalDamageUp]\n\n[<noparse>醉手夜客</noparse> 辛克莱専属]\n在本場戦斗中首次登場時，使<color=#ffffff>自身</color>獲得1層[DrunkAwakeningAlly](每場戦斗最多1次)\n\n若<color=#ffffff>自身</color>的[SipOfAlcoholAlly]層数不低于4層，則使<color=#ffffff>自身</color>受到的<color=#ffffff>傷害</color>-20%\n\n対帯有的[Burst]強度不低于15級的<color=#ffffff>敵方単位</color>使用的基礎攻撃技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，向下取整)",
       "simpleDesc": [
         {
           "abilityID": 9312,
-          "simpleDesc": "次のターンに[CriticalDamageUp]を得る"
+          "simpleDesc": "<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得[CriticalDamageUp]"
         },
         {
           "abilityID": 93121,
-          "simpleDesc": "[DrunkAwakeningAlly]を得る"
+          "simpleDesc": "獲得[DrunkAwakeningAlly]"
         },
         {
           "abilityID": 93122,
-          "simpleDesc": "被ダメージ量が減少"
+          "simpleDesc": "受到的<noparse><color=#ffffff>傷害</color>減少</noparse>"
         },
         {
           "abilityID": 93123,
-          "simpleDesc": "基本スキルの最終威力が増加"
+          "simpleDesc": "基礎技能的<noparse><color=#ffffff>最終威力</color>増加</noparse>"
         }
       ]
     },
     {
       "id": 9313,
-      "name": "セブン協会のバッジ",
-      "desc": "マッチ開始時、敵の[Burst]威力が40/60/80以上なら、該当する敵のマッチ威力が1/2/3減少 (集中戦闘の場合は部位を基準に判定)\n\n[セブン協会所属人格専用効果]\n上記の効果の代わりに下記の効果を適用\n- マッチ開始時、敵の[Burst]威力が20/30/40以上なら、該当する敵のマッチ威力が3/4/5減少 (集中戦闘の場合は部位を基準に判定)\n\nセブン協会所属人格を2/3/4名以上編成しているなら、今回の戦闘の間、セブン協会所属人格の基本攻撃スキルに下記の効果が発動 (待機人員を除く)\n- 2名以上：物理耐性または罪悪耐性が脆弱な敵へのダメージ量 +70%\n- 3名以上：攻撃開始前、メインターゲットの[Burst]威力が7以上なら、該当スキルの最終威力 +2\n- 4名以上：攻撃開始前、メインターゲットの[Burst]回数が7以上なら、該当スキルのコイン威力 +2",
+      "name": "Seven協会徽章",
+      "desc": "拼点開始時，若<color=#ffffff>敵方単位</color>的[Burst]強度不低于40/60/80級，則使其<color=#ffffff>拼点威力</color>-1/2/3(若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n\n[属于Seven協会的人格専属]\n以上效果改為触発以下效果\n- 拼点開始時，若<color=#ffffff>敵方単位</color>的[Burst]強度不低于20/30/40級，則使其<color=#ffffff>拼点威力</color>-3/4/5(若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n\n若編入的属于Seven協会的人格不低于2/3/4名，則在本場戦斗中，使属于Seven協会的人格的基礎攻撃技能獲得以下效果(不包括待命人員)\n- 不低于2名：対物理抗性或罪孼抗性為致命的<color=#ffffff>敵方単位</color>造成的<color=#ffffff>傷害</color>+70%\n- 不低于3名：攻撃前，若主要<color=#ffffff>目標</color>的[Burst]強度不低于7級，則使該技能的<color=#ffffff>最終威力</color>+2\n- 不低于4名：攻撃前，若主要<color=#ffffff>目標</color>的[Burst]層数不低于7層，則使該技能的<color=#ffffff>硬幣威力</color>+2",
       "simpleDesc": [
         {
           "abilityID": 9313,
-          "simpleDesc": "敵のマッチ威力が減少"
+          "simpleDesc": "<color=#ffffff>敵方単位</color>的<noparse><color=#ffffff>拼点威力</color>減少</noparse>"
         },
         {
           "abilityID": 93131,
-          "simpleDesc": "耐性が脆弱な敵へのダメージ量が増加"
+          "simpleDesc": "対抗性為致命的<color=#ffffff>敵方単位</color><noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         },
         {
           "abilityID": 93132,
-          "simpleDesc": "最終威力、コイン威力が増加"
+          "simpleDesc": "<color=#ffffff>最終威力</color>与硬幣<noparse>威力増加</noparse>"
         }
       ]
     }

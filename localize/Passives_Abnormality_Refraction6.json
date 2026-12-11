@@ -108,7 +108,7 @@
     {
       "id": 956801,
       "name": "一楔之命",
-      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>獲得3層[YesdragonSelfRefraction]\n<color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[YesdragonSelfRefraction]\n每当被動效果“震怒”触発時，令<color=#ffffff>自身</color>通過本效果獲得的[YesdragonSelfRefraction]額外+1層"
+      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>獲得3層[YesdragonSelfRefraction]\n<color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[YesdragonSelfRefraction]\n每当被動效果“震怒”触発時，令<color=#ffffff>自身</color>通過該效果獲得的[YesdragonSelfRefraction]額外+1層"
     },
     {
       "id": 956802,
@@ -138,7 +138,7 @@
     {
       "id": 956903,
       "name": "損坏的鱗",
-      "desc": "逆鱗<color=#ffffff>部位</color>被破坏時，被動效果“震怒”不会触発\n逆鱗<color=#ffffff>部位</color>被破坏時，使所有<color=#ffffff>部位</color>獲得3層[AttackUp]并対所有<color=#ffffff>部位</color>施加6層[DefenseDown]"
+      "desc": "逆鱗<color=#ffffff>部位</color>被破坏時，被動效果“震怒”不会触発，并対所有<color=#ffffff>部位</color>施加6層[DefenseDown]\n逆鱗<color=#ffffff>部位</color>被破坏期間，<color=#7C5738>回合開始</color>時使所有<color=#ffffff>部位</color>獲得3層[AttackUp]并対所有<color=#ffffff>部位</color>施加6層[DefenseDown]"
     },
     {
       "id": 956904,
@@ -148,7 +148,7 @@
     {
       "id": 956907,
       "name": "梅花盛開",
-      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>獲得3層[YesdragonSelfRefraction]\n<color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[YesdragonSelfRefraction]\n每当被動效果“震怒”触発時，令<color=#ffffff>自身</color>通過本效果獲得的[YesdragonSelfRefraction]額外+1層\n- 逆鱗被破坏時，重置額外獲得的[YesdragonSelfRefraction]層数"
+      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>獲得3層[YesdragonSelfRefraction]\n<color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[YesdragonSelfRefraction]\n每当被動效果“震怒”触発時，令<color=#ffffff>自身</color>通過該效果獲得的[YesdragonSelfRefraction]額外+1層\n- 逆鱗<color=#ffffff>部位</color>再生時，重置額外獲得的[YesdragonSelfRefraction]層数"
     },
     {
       "id": 956908,
@@ -257,7 +257,7 @@
     {
       "id": 955601,
       "name": "鬼抓人開始咯",
-      "desc": "回合開始時，若没有[TagGameBuff]，則使除自身以外等級最低的1/2/3名友方単位在3回合内成為[TagGameBuff](根据該效果的触発次数相應増加人数)\n\n<color=#ff9000><mark=#ff000040><b><u>若[TagGameBuff]存活時解除了[TagGameBuff]</u></b></mark></color>，則触発以下效果\n- 全体罪人受到其体力上限40%的固定体力傷害\n- 随机強制使可侵蝕或陷入恐慌的1名罪人的理智値変為-45点\n\n若罪人撃殺了[TagGameBuff]，則使該罪人在本場戦斗期間獲得1層[ResultEnhancement](該效果可畳加)"
+      "desc": "回合開始時，若没有[TagGameBuff]，則使除自身以外等級最低的1/2/3名友方単位在3回合内成為[TagGameBuff](根据該效果的触発次数相應増加人数)\n\n<color=#ff9000><mark=#ff000040><b><u>若[TagGameBuff]存活時解除了[TagGameBuff]</u></b></mark></color>，則触発以下效果\n- 全体罪人受到其体力上限40%的固定体力傷害\n- 随机強制使可侵蝕或陷入恐慌的1名罪人的理智値変為-45点\n\n若罪人撃殺了[TagGameBuff]，則使該罪人在本場戦斗期間獲得1層[ResultEnhancement](每个技能最多1次;該效果可畳加)"
     },
     {
       "id": 955602,
@@ -271,7 +271,7 @@
     },
     {
       "id": 955604,
-      "name": "依恋的玩偶",
+      "name": "珍愛的玩偶",
       "desc": "<color=#ff9000><mark=#ff000040><b><u>躯干部位受到的体力傷害固定為0点</u></b></mark></color>"
     },
     {

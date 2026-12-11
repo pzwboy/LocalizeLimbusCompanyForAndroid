@@ -2680,22 +2680,22 @@
         {
           "level": 1,
           "name": "巳募",
-          "desc": "[WhenUse] 自分の[Breath]回数が2増加\n[WhenUse] 自分を除く編成順が最も早い<黒獣 - 巳>所属の味方人格2名の[Breath]回数が2増加 (1ターンにつき2回)\n[WinDuel] [Burst]回数が1増加",
+          "desc": "[WhenUse] 使<color=#ffffff>自身</color>獲得2層[Breath]\n[WhenUse] 使除<color=#ffffff>自身</color>以外属于<黑獣-巳>的友方人格中最先編入的2名友方人格獲得2層[Breath](<color=#7C5738>每回合</color>最多2次)\n[WinDuel] 対<color=#ffffff>目標</color>施加1層[Burst]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層"
                 }
               ]
             }
@@ -2704,25 +2704,25 @@
         {
           "level": 2,
           "name": "巳募",
-          "desc": "<style=\"highlight\">[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計が6以上なら、コイン威力 +1</style>\n[WhenUse] 自分の[Breath]回数が2増加\n[WhenUse] 自分を除く編成順が最も早い<黒獣 - 巳>所属の味方人格2名の[Breath]回数が2増加 (1ターンにつき2回)\n[WinDuel] [Burst]回数が1増加",
+          "desc": "<style=\"highlight\">[WhenUse] 若<color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和不低于6級，則使本技能的<color=#ffffff>硬幣威力</color>+1</style>\n[WhenUse] 使<color=#ffffff>自身</color>獲得2層[Breath]\n[WhenUse] 使除<color=#ffffff>自身</color>以外属于<黑獣-巳>的友方人格中最先編入的2名友方人格獲得2層[Breath](<color=#7C5738>每回合</color>最多2次)\n[WinDuel] 対<color=#ffffff>目標</color>施加1層[Burst]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] [SnakePoison]1を付与</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[SnakePoison]</style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -2731,28 +2731,28 @@
         {
           "level": 4,
           "name": "巳募",
-          "desc": "<style=\"highlight\">[WhenUse] 自分に[SnakeStance]があるなら、最終威力 +1\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、コイン威力 +1 (最大2)</style>\n[WhenUse] 自分の[Breath]回数が2増加\n[WhenUse] 自分を除く編成順が最も早い<黒獣 - 巳>所属の味方人格2名の[Breath]回数が2増加 (1ターンにつき2回)\n[WinDuel] [Burst]回数が1増加",
+          "desc": "<style=\"highlight\">[WhenUse] 若<color=#ffffff>自身</color>帯有[SnakeStance]，則使本技能的<color=#ffffff>最終威力</color>+1\n[WhenUse] <color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和每有6級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)</style>\n[WhenUse] 使<color=#ffffff>自身</color>獲得2層[Breath]\n[WhenUse] 使除<color=#ffffff>自身</color>以外属于<黑獣-巳>的友方人格中最先編入的2名友方人格獲得2層[Breath](<color=#7C5738>每回合</color>最多2次)\n[WinDuel] 対<color=#ffffff>目標</color>施加1層[Burst]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [SnakePoison]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[SnakePoison]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 次のターンに[ParryingResultDown]1を付与</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] <color=#7C5738>下回合</color>対<color=#ffffff>目標</color>施加1層[ParryingResultDown]</style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -2765,36 +2765,36 @@
       "levelList": [
         {
           "level": 1,
-          "name": "巳の牙",
-          "desc": "[WhenUse] 自分の[Breath]回数が2増加\n[WinDuel] [Burst]回数が1増加",
+          "name": "蛇牙",
+          "desc": "[WhenUse] 使<color=#ffffff>自身</color>獲得2層[Breath]\n[WinDuel] 対<color=#ffffff>目標</color>施加1層[Burst]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Burst]強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [SnakeStance]1を得る"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得1層[SnakeStance]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層"
                 }
               ]
             }
@@ -2802,39 +2802,39 @@
         },
         {
           "level": 2,
-          "name": "巳の牙",
-          "desc": "<style=\"highlight\">[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計が6以上なら、コイン威力 +1</style>\n[WhenUse] 自分の[Breath]回数が2増加\n[WinDuel] [Burst]回数が1増加",
+          "name": "蛇牙",
+          "desc": "<style=\"highlight\">[WhenUse] 若<color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和不低于6級，則使本技能的<color=#ffffff>硬幣威力</color>+1</style>\n[WhenUse] 使<color=#ffffff>自身</color>獲得2層[Breath]\n[WinDuel] 対<color=#ffffff>目標</color>施加1層[Burst]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]2を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Burst]強度<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 自分の[Breath]威力が30以上なら、[Breath]威力を10消耗してコインを1回再使用 (スキルにつき1回)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 若<color=#ffffff>自身</color>的[Breath]強度不低于30級，則消耗10級[Breath]強度并<color=#ffffff>重復使用</color>本硬幣1次(每个技能最多1次)</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [SnakeStance]1を得る<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得1層[SnakeStance]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -2842,45 +2842,45 @@
         },
         {
           "level": 4,
-          "name": "巳の牙",
-          "desc": "<style=\"highlight\">[WhenUse] 自分に[SnakeStance]があるなら、最終威力 +1\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、コイン威力 +1 (最大2)</style>\n[WhenUse] 自分の[Breath]回数が<style=\"highlight\">3</style>増加\n[WinDuel] [Burst]回数が1増加",
+          "name": "蛇牙",
+          "desc": "<style=\"highlight\">[WhenUse] 若<color=#ffffff>自身</color>帯有[SnakeStance]，則使本技能的<color=#ffffff>最終威力</color>+1\n[WhenUse] <color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和每有6級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)</style>\n[WhenUse] 使<color=#ffffff>自身</color>獲得<style=\"highlight\">3</style>層[Breath]\n[WinDuel] 対<color=#ffffff>目標</color>施加1層[Burst]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]2を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Burst]強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 次のターンに[DefenseDown]1を付与</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] <color=#7C5738>下回合</color>対<color=#ffffff>目標</color>施加1層[DefenseDown]</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 自分の[Breath]威力が30以上なら、[Breath]威力を10消耗してコインを1回再使用 (スキルにつき1回)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的[Breath]強度不低于30級，則消耗10級[Breath]強度并<color=#ffffff>重復使用</color>本硬幣1次(每个技能最多1次)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [SnakeStance]1を得る<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得1層[SnakeStance]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の10%だけ貫通ダメージ</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量10%的<color=#ffffff>突刺</color><color=#ffffff>傷害</color></style>"
                 }
               ]
             }
@@ -2894,48 +2894,48 @@
         {
           "level": 3,
           "name": "絶巳絞殺",
-          "desc": "[BeforeUse] [SnakeHeatMeursault]が15以上なら、「伯巳絶命巳乱」として発動\n[WhenUse] 自分に[SnakeStance]があるなら、最終威力 +1\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計が6以上なら、コイン威力 +1\n[WhenUse] 自分の[Breath]回数が3増加\n[WhenUse] [SnakeStance]3を得る\n[WhenUse] 対象に[BurstPoison]があるなら、最終威力 +1\n[WinDuel] [Burst]回数が1増加",
+          "desc": "[BeforeUse] 若<color=#ffffff>自身</color>的[SnakeHeatMeursault]層数不低于15層，則改為使用“伯巳絶命巳乱”\n[WhenUse] 若<color=#ffffff>自身</color>帯有[SnakeStance]，則使本技能的<color=#ffffff>最終威力</color>+1\n[WhenUse] 若<color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和不低于6級，則使本技能的<color=#ffffff>硬幣威力</color>+1\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層[Breath]\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層[SnakeStance]\n[WhenUse] 若<color=#ffffff>目標</color>帯有[BurstPoison]，則使本技能的<color=#ffffff>最終威力</color>+1\n[WinDuel] 対<color=#ffffff>目標</color>施加1層[Burst]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Breath]2を得る"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>増加2級[Breath]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が1増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Breath]2を得る"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>増加2級[Breath]強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [SnakePoison]2を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[SnakePoison]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 対象の[BurstPoison]が1減少"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層"
                 }
               ]
             }
@@ -2944,54 +2944,54 @@
         {
           "level": 4,
           "name": "絶巳絞殺",
-          "desc": "[BeforeUse] [SnakeHeatMeursault]が15以上なら、「伯巳絶命巳乱」として発動\n[WhenUse] 自分に[SnakeStance]があるなら、最終威力 +<style=\"highlight\">2</style>\n<style=\"highlight\">[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、コイン威力 +1 (最大2)</style>\n<style=\"highlight\">[WhenUse] ダメージ量 +(自分の[Breath]威力)% (最大30%)</style>\n[WhenUse] 自分の[Breath]回数が3増加\n[WhenUse] [SnakeStance]3を得る\n[WhenUse] 対象に[BurstPoison]があるなら、最終威力 +1\n[WinDuel] [Burst]回数が1増加",
+          "desc": "[BeforeUse] 若<color=#ffffff>自身</color>的[SnakeHeatMeursault]層数不低于15層，則改為使用“伯巳絶命巳乱”\n[WhenUse] 若<color=#ffffff>自身</color>帯有[SnakeStance]，則使本技能的<color=#ffffff>最終威力</color>+<style=\"highlight\">2</style>\n<style=\"highlight\">[WhenUse] <color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和每有6級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)</style>\n<style=\"highlight\">[WhenUse] 使本技能造成的<color=#ffffff>傷害</color>+(<color=#ffffff>自身</color>的[Breath]強度)%(最多+30%)</style>\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層[Breath]\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層[SnakeStance]\n[WhenUse] 若<color=#ffffff>目標</color>帯有[BurstPoison]，則使本技能的<color=#ffffff>最終威力</color>+1\n[WinDuel] 対<color=#ffffff>目標</color>施加1層[Burst]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Breath]2を得る<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>増加2級[Breath]強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が1増加<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Burst]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Breath]2を得る<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>増加2級[Breath]強度<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [SnakePoison]2を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[SnakePoison]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の10%だけ貫通ダメージ</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量10%的<color=#ffffff>突刺</color><color=#ffffff>傷害</color></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]1を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Burst]強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の20%だけ貫通ダメージ</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量20%的<color=#ffffff>突刺</color><color=#ffffff>傷害</color></style>"
                 }
               ]
             }
@@ -3005,7 +3005,7 @@
         {
           "level": 1,
           "name": "反蹴",
-          "desc": "[CanDuelGuard]\n[StartBattle] 次のターンに[SnakeStance]3を得る\n[StartBattle] 自分の[Breath]回数が2増加 (1ターンにつき2回)",
+          "desc": "[CanDuelGuard]\n[StartBattle] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得3層[SnakeStance]\n[StartBattle] 使<color=#ffffff>自身</color>獲得2層[Breath](<color=#7C5738>每回合</color>最多2次)",
           "coinlist": [
             {
               "coindescs": [
@@ -3019,7 +3019,7 @@
         {
           "level": 4,
           "name": "反蹴",
-          "desc": "[CanDuelGuard]\n[StartBattle] 次のターンに[SnakeStance]3を得る\n[StartBattle] 自分の[Breath]回数が2増加 (1ターンにつき2回)\n<style=\"highlight\">[StartBattle] [Breath]4を得る (1ターンにつき2回)\n[WhenUse] 自分の[Breath]威力が10以上なら、コイン威力 +1</style>",
+          "desc": "[CanDuelGuard]\n[StartBattle] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得3層[SnakeStance]\n[StartBattle] 使<color=#ffffff>自身</color>獲得2層[Breath](<color=#7C5738>每回合</color>最多2次)\n<style=\"highlight\">[StartBattle] 使<color=#ffffff>自身</color>増加4級[Breath]強度(<color=#7C5738>每回合</color>最多2次)\n[WhenUse] 若<color=#ffffff>自身</color>的[Breath]強度不低于10級，則使本技能的<color=#ffffff>硬幣威力</color>+1</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3038,7 +3038,7 @@
         {
           "level": 3,
           "name": "伯巳絶命巳乱",
-          "desc": "[WideAreaRampage]\n[WhenUse] 自分に[SnakeStance]があるなら、ダメージ量 +15%\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計が6以上なら、コイン威力 +1\n[WhenUse] 自分の[Breath]回数が3増加\n[WhenUse] [SnakeStance]3を得る\n[WinDuel] 全対象の[Burst]回数が1増加\n[EndSkill] [SnakeHeatMeursault]を15消耗\n[EndSkill] 攻撃が的中した全対象へ[SnakePoison]2を付与",
+          "desc": "[WideAreaRampage]\n[WhenUse] 若<color=#ffffff>自身</color>帯有[SnakeStance]，則使本技能造成的<color=#ffffff>傷害</color>+15%\n[WhenUse] 若<color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和不低于6級，則使本技能的<color=#ffffff>硬幣威力</color>+1\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層[Breath]\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層[SnakeStance]\n[WinDuel] 対<color=#ffffff>全体</color><color=#ffffff>目標</color>施加1層[Burst]\n[EndSkill] 消耗<color=#ffffff>自身</color>15層[SnakeHeatMeursault]\n[EndSkill] 対命中的<color=#ffffff>全体</color><color=#ffffff>目標</color>施加2層[SnakePoison]",
           "coinlist": [
             {
               "coindescs": [
@@ -3046,10 +3046,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Breath]2を得る"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>増加2級[Breath]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が2増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Burst]"
                 }
               ]
             },
@@ -3059,7 +3059,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]4を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加4級[Burst]強度"
                 }
               ]
             },
@@ -3069,13 +3069,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 対象の[BurstPoison]が1減少"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層"
                 }
               ]
             },
@@ -3085,10 +3085,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が1増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Burst]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層"
                 }
               ]
             },
@@ -3098,10 +3098,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が1増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Burst]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層"
                 }
               ]
             }
@@ -3110,7 +3110,7 @@
         {
           "level": 4,
           "name": "伯巳絶命巳乱",
-          "desc": "[WideAreaRampage]\n[WhenUse] 自分に[SnakeStance]があるなら、ダメージ量 +<style=\"highlight\">30%</style>\n<style=\"highlight\">[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、コイン威力 +1 (最大2)</style>\n<style=\"highlight\">[WhenUse] ダメージ量 +(自分の[Breath]威力)% (最大30%)</style>\n[WhenUse] 自分の[Breath]回数が3増加\n[WhenUse] [SnakeStance]3を得る\n[WinDuel] 全対象の[Burst]回数が1増加\n[EndSkill] [SnakeHeatMeursault]を15消耗\n[EndSkill] 攻撃が的中した全対象へ[SnakePoison]2を付与",
+          "desc": "[WideAreaRampage]\n[WhenUse] 若<color=#ffffff>自身</color>帯有[SnakeStance]，則使本技能造成的<color=#ffffff>傷害</color>+<style=\"highlight\">30%</style>\n<style=\"highlight\">[WhenUse] <color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和每有6級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)</style>\n<style=\"highlight\">[WhenUse] 使本技能造成的<color=#ffffff>傷害</color>+(<color=#ffffff>自身</color>的[Breath]強度)%(最多+30%)</style>\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層[Breath]\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層[SnakeStance]\n[WinDuel] 対<color=#ffffff>全体</color><color=#ffffff>目標</color>施加1層[Burst]\n[EndSkill] 消耗<color=#ffffff>自身</color>15層[SnakeHeatMeursault]\n[EndSkill] 対命中的<color=#ffffff>全体</color><color=#ffffff>目標</color>施加2層[SnakePoison]",
           "coinlist": [
             {
               "coindescs": [
@@ -3118,10 +3118,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Breath]2を得る<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>増加2級[Breath]強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が2増加<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Burst]<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -3131,7 +3131,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]4を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加4級[Burst]強度<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -3141,16 +3141,16 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の10%だけ貫通ダメージ</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量10%的<color=#ffffff>突刺</color><color=#ffffff>傷害</color></style>"
                 }
               ]
             },
@@ -3160,13 +3160,13 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が1増加<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Burst]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の20%だけ貫通ダメージ</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量20%的<color=#ffffff>突刺</color><color=#ffffff>傷害</color></style>"
                 }
               ]
             },
@@ -3176,13 +3176,13 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が1増加<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Burst]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 対象の[BurstPoison]が1減少<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] 使<color=#ffffff>目標</color>的[BurstPoison]層数減少1層<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] このコインの最終ダメージ量の30%だけ貫通ダメージ</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量30%的<color=#ffffff>突刺</color><color=#ffffff>傷害</color></style>"
                 }
               ]
             }

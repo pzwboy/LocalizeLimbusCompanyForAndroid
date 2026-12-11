@@ -2,58 +2,58 @@
   "dataList": [
     {
       "id": 163801,
-      "name": "元黒獣 - 午 筆頭",
-      "desc": "ステージ開始時に精神力が-15に減少し、[LegStrengthHorse]3, [CrazyWeiBokGak]1を得る\n[Combustion]・[Laceration]・[Vibration]・[Burst]・[Sinking]による被ダメージ量 -50% (小数点切り捨て)\n\n自分の[SuperCoin]が破壊されて的中時、対象の[Burst]効果を発動させない(回数差し引き無し)\n\n混乱した敵への与ダメージ量 +50%"
+      "name": "原黑獣 - 午 魁首",
+      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>減少至-15点，使<color=#ffffff>自身</color>獲得3層[LegStrengthHorse]并対<color=#ffffff>自身</color>施加1層[CrazyWeiBokGak]\n受到的[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]<color=#ffffff>傷害</color>-50%(向下取整)\n\n<color=#ffffff>自身</color>的被摧毀的[SuperCoin]命中時，不会触発<color=#ffffff>目標</color>的[Burst](也不会消耗<color=#ffffff>目標</color>的[Burst]層数)\n\n対陷入混乱的<color=#ffffff>敵方単位</color>造成的<color=#ffffff>傷害</color>+50%"
     },
     {
       "id": 163802,
-      "name": "踏みにじって…潰して差し上げます",
-      "desc": "自分に[LegStrengthHorse]があるなら、[VibrationExplosion]を的中させるたびに、対象がメインターゲットなら[ConcussionWei]を1付与する"
+      "name": "践踏…直至将袮們踏作齏粉",
+      "desc": "<color=#ffffff>自身</color>帯有[LegStrengthHorse]時，<color=#ffffff>自身</color>命中并造成[VibrationExplosion]時，若<color=#ffffff>目標</color>為主要<color=#ffffff>目標</color>，則対<color=#ffffff>目標</color>施加1層[ConcussionWei]"
     },
     {
       "id": 163803,
       "name": "魂飛中天",
-      "desc": "自分に[LegStrengthHorse]があるなら、<color=#ff6000><mark color=#ff000040><b><u>[Vibration]のない対象へ[VibrationExplosion]効果を保有するコインが的中時に[ReboundWei]1を得る</color></mark></b></u> ([ReboundWei]が最大値なら獲得しない)\n\nターン終了時、自分の[ReboundWei]が最大値なら全て消耗して[LegStrengthHorse]が1減少"
+      "desc": "若自身帯有[LegStrengthHorse]，<color=#ff6000><mark color=#ff000040><b><u>則硬幣対未帯有[Vibration]的目標造成[VibrationExplosion]時，対自身施加1層[ReboundWei]</color></mark></b></u>(若自身的[ReboundWei]層数為最大値，則不会施加)\n\n回合結束時，若自身的[ReboundWei]層数為最大値，則消耗所有[ReboundWei]并使自身的[LegStrengthHorse]層数減少1層"
     },
     {
       "id": 163804,
-      "name": "その汚い鱗一片すら残らないように…。",
-      "desc": "ターン開始時、自分の速度2につき[AttackUp]1を得る (最大2)\n自分の速度が5以上なら、追加で[SlashDamageUp]1, [HitDamageUp]1を得る"
+      "name": "将骯臓的鱗片踏至一片不留…",
+      "desc": "<color=#7C5738>回合開始</color>時，<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>每有2，使<color=#ffffff>自身</color>獲得1層[AttackUp](最多2層)\n若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>不低于5，則額外使<color=#ffffff>自身</color>獲得1層[SlashDamageUp]与1層[HitDamageUp]"
     },
     {
       "id": 163805,
-      "name": "身の程知らずが、ここをどこだと…！",
-      "desc": "マッチで敗北した場合、マッチを進行していた対象のコインが加算コインなら、対象の精神力を5回復させる。減算なら対象の精神力を5減少させる(精神力が-40以下ならこの効果を受けない)。対象の使用していたスキル属性のE.G.O資源 +2 (1ターンにつき3回発動)\n- 該当スキルが憤怒または暴食属性スキルなら、最も少ないE.G.O資源を追加で +2"
+      "name": "竟敢前来此処，袮們当這里是什么地方…！",
+      "desc": "拼点失敗時，若与<color=#ffffff>自身</color>進行拼点的<color=#ffffff>目標</color>的硬幣為加算硬幣，則使<color=#ffffff>目標</color>恢復5点<color=#81BBE8>理智値</color>;若<color=#ffffff>目標</color>的硬幣為減算硬幣，則使<color=#ffffff>目標</color>失去5点<color=#81BBE8>理智値</color>(若<color=#ffffff>目標</color>的<color=#81BBE8>理智値</color>不高于-40点，則不会触発)。獲得<color=#ffffff>目標</color>使用技能対應属性的2个E.G.O資源(<color=#7C5738>每回合</color>最多3次)\n- 若該技能為<color=#FE0100>暴怒</color>或<color=#A6FE00>暴食</color>技能，則額外獲得持有量最少的2个E.G.O資源"
     },
     {
       "id": 163806,
-      "name": "鈍った判断力",
-      "desc": "[ReboundWei]獲得時、精神力を5回復\n\n[LegStrengthHorse]減少時、精神力が15減少\n\n<color=#ff6000><mark color=#ff000040><b><u>ターン終了時に精神力が45なら、精神力が0になる</color></mark></b></u>\n\nターン開始時、自分の体力が50%以下なら、マッチ威力 +1\n- 自分の精神力が0以上なら、代わりにマッチ威力 +2"
+      "name": "駑鈍的判断力",
+      "desc": "対自身施加[ReboundWei]時，使自身恢復5点理智値\n\n[LegStrengthHorse]層数減少時，使自身失去15点理智値\n\n<color=#ff6000><mark color=#ff000040><b><u>回合結束時，若自身理智値為45点，則使理智値降至0点</color></mark></b></u>\n\n回合開始時，若自身的体力不高于50%，則使自身的拼点威力+1\n- 若自身的理智値不低于0点，則改為拼点威力+2"
     },
     {
       "id": 163901,
-      "name": "その間の被害",
-      "desc": "戦闘中にダメージを受けたとき、そのターンの間与ダメージ量 +20%\n戦闘中にマッチ敗北時、該当スキルによる被ダメージ量 +15%"
+      "name": "期間所受之傷害",
+      "desc": "戦斗中<color=#ffffff>自身</color>受到<color=#ffffff>傷害</color>時，<color=#7C5738>本回合</color>使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+20%\n戦斗中<color=#ffffff>自身</color>拼点失敗時，使<color=#ffffff>自身</color>受到該技能的<color=#ffffff>傷害</color>+15%"
     },
     {
       "id": 163902,
-      "name": "泥酔修行",
-      "desc": "自分の失った体力1%につき、与ダメージ量 +2%(最大100%)"
+      "name": "爛醉修行",
+      "desc": "<color=#ffffff>自身</color>每失去1%的<color=#61DA61>体力</color>，使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+2%(最多+100%)"
     },
     {
       "id": 163903,
-      "name": "酒と一緒なら何も怖いことは無いさ",
-      "desc": "ターン開始時、自分の[SipOfAlcoholJin]が最大値なら2消耗して[DrunkAwakening]を獲得する"
+      "name": "与酒偕行，心无所畏",
+      "desc": "<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的[SipOfAlcoholJin]層数為最大値，則消耗2層[SipOfAlcoholJin]并使<color=#ffffff>自身</color>獲得[DrunkAwakening]"
     },
     {
       "id": 163904,
-      "name": "酔手夜客",
-      "desc": "ステージ開始時、精神力が15まで増加\n[Combustion]・[Laceration]・[Vibration]・[Burst]・[Sinking]による被ダメージ量 -50% (小数点切り捨て)\n\n囚人からの被ダメージ量 -30%\n\n前のターンにて[SipOfAlcoholJin]を2以上得たなら、ターン開始時に自分の失った体力10%につき精神力を5回復 (最大40)\n\nフェーズ転換時、自分が混乱状態なら解除される"
+      "name": "醉手夜客",
+      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>恢復至15点\n受到的[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]<color=#ffffff>傷害</color>-50%(向下取整)\n\n受到来自罪人的<color=#ffffff>傷害</color>-30%\n\n若上回合<color=#ffffff>自身</color>獲得的[SipOfAlcoholJin]層数不低于2層，則<color=#7C5738>回合開始</color>時<color=#ffffff>自身</color>每失去10%的<color=#61DA61>体力</color>，使<color=#ffffff>自身</color>恢復5点<color=#81BBE8>理智値</color>(最多40点)\n\n改変模式時，若<color=#ffffff>自身</color>陷入混乱，則解除<color=#ffffff>自身</color>的混乱"
     },
     {
       "id": 163905,
       "name": "血滴成河",
-      "desc": "ターン終了時、[Laceration]が10以上の敵が1名でもいる場合は発動\n[Laceration]を保有している敵へ[Laceration]5につき[DrunkBlood]を1付与する (囚人ごとに3回)"
+      "desc": "<color=#7C5738>回合結束</color>時，若有<color=#ffffff>敵方単位</color>的[Laceration]強度不低于10級，則触発該效果\n帯有[Laceration]的<color=#ffffff>敵方単位</color>每帯有5級[Laceration]強度，対其施加1層[DrunkBlood](每名罪人最多3次)"
     }
   ]
 }

@@ -434,7 +434,7 @@
     },
     {
       "id": "limtochess_packselect_rest_desc",
-      "content": "将峠包替換為以下峠包之一。"
+      "content": "刷新可将峠包替換為以下峠包之一。"
     },
     {
       "id": "limtochess_packselect_open_pack",
@@ -514,7 +514,7 @@
     },
     {
       "id": "limtochess_packselect_desc_recruit",
-      "content": "加入編隊。\n从{0}階段同步開始。"
+      "content": "加入編隊。\n从同步{0}階段開始"
     },
     {
       "id": "limtochess_packselect_desc_replace",
@@ -522,7 +522,7 @@
     },
     {
       "id": "limtochess_packselect_desc_ego_equip",
-      "content": "装備至空余{0}槽中。"
+      "content": "選擇后装備至空的{0}槽中。"
     },
     {
       "id": "limtochess_packselect_ego_tier",
@@ -746,7 +746,7 @@
     },
     {
       "id": "limtochess_confirm_reward_rest_generic",
-      "content": "仍有{0}枚残片可供使用（最多{1}次）。\n領取休息奨励将会結束休息，本次休息将无法再次使用。"
+      "content": "仍有未使用的泛用残片。\n領取休息奨励将会結束休息，本次休息将无法再次使用。"
     },
     {
       "id": "limtochess_confirm_ego_replace_title",
@@ -1202,7 +1202,7 @@
     },
     {
       "id": "limtochess_rest_syncup_desc",
-      "content": "選擇戦斗編隊中1名同步{0}階段及以下的人格。"
+      "content": "選擇戦斗編隊中1名不高于同步{0}階段的人格。"
     },
     {
       "id": "limtochess_rest_syncup_disabled",
@@ -1746,7 +1746,7 @@
     },
     {
       "id": "limtochess_elite_fx_firststrike_desc",
-      "content": "戦場中出現的敵人造成的傷害在{0}回合内+{1}%"
+      "content": "登場的敵方単位在{0}回合内造成的傷害+{1}%"
     },
     {
       "id": "limtochess_elite_fx_tough",
@@ -1762,7 +1762,7 @@
     },
     {
       "id": "limtochess_elite_fx_struggle_desc",
-      "content": "回合開始時，体力不高于50%的敵方単位獲得{0}層傷害強化，{1}層迅捷"
+      "content": "回合開始時，使体力不高于50%的敵方単位獲得{0}層傷害強化与{1}層迅捷"
     },
     {
       "id": "limtochess_elite_fx_boss",
@@ -1786,7 +1786,7 @@
     },
     {
       "id": "limtochess_elite_fx_loyalty_desc",
-      "content": "敵方単位陣亡時，下回合使戦場中其他所有敵方単位的攻撃等級+{0}"
+      "content": "敵方単位陣亡時，下回合使場上其他全体敵方単位的攻撃等級+{0}"
     },
     {
       "id": "limtochess_elite_fx_interest",
@@ -1794,7 +1794,7 @@
     },
     {
       "id": "limtochess_elite_fx_interest_desc",
-      "content": "全体敵方単位的攻撃等級+{0}，每經過1回合，使全体敵方単位的攻撃等級+{1}（累計最大値+{2}）"
+      "content": "全体敵方単位的攻撃等級+{0}，每經過1回合，使全体敵方単位的攻撃等級+{1}(最多累計+{2})"
     },
     {
       "id": "limtochess_elite_fx_companion",
@@ -1802,7 +1802,7 @@
     },
     {
       "id": "limtochess_elite_fx_companion_desc",
-      "content": "敵方単位受到的技能傷害+{0}%，相対的，会将自身所受最終傷害量的 {1}% 返還給攻撃自身的罪人。"
+      "content": "敵方単位受到的技能傷害+{0}%，但受到的最終傷害量的{1}%会返還給攻撃自身的罪人"
     },
     {
       "id": "limtochess_elite_fx_intimidate",
@@ -1886,7 +1886,7 @@
     },
     {
       "id": "limtochess_event_effect_ego_keyword",
-      "content": "装備1个選擇関鍵詞的E.G.O"
+      "content": "装備1个所選関鍵詞的E.G.O"
     },
     {
       "id": "limtochess_event_effect_reroll_to_generic",
@@ -1894,11 +1894,11 @@
     },
     {
       "id": "limtochess_event_effect_swap_affiliation_random",
-      "content": "随机将{0}名罪人替換為相同所属的人格"
+      "content": "随机将{0}名罪人替換為相同陣営的人格"
     },
     {
       "id": "limtochess_event_effect_swap_affiliation_pick",
-      "content": "将1名罪人替換為相同所属的人格"
+      "content": "将1名罪人替換為相同陣営的人格"
     },
     {
       "id": "limtochess_event_effect_cost_up_tail",
@@ -1954,7 +1954,7 @@
     },
     {
       "id": "limtochess_event_effect_segment_pool",
-      "content": "第{0}圖式追加"
+      "content": "追加第{0}圖式"
     },
     {
       "id": "limtochess_event_effect_stage_unlock",
@@ -2026,7 +2026,7 @@
     },
     {
       "id": "limtochess_event_boss_name_leruse",
-      "content": "紅派 品牌總監"
+      "content": "紅派品牌總監"
     },
     {
       "id": "limtochess_event_skip_text",
@@ -2450,7 +2450,7 @@
     },
     {
       "id": "limtochess_affiliation_tail",
-      "content": "·{0}所属"
+      "content": "·{0}陣営"
     },
     {
       "id": "limtochess_affiliation_name_L_CORP",
@@ -2846,7 +2846,7 @@
     },
     {
       "id": "limtochess_roster_replace_desc",
-      "content": "本圖式的編隊上限為{0}名。編入后編隊人格将共計{1}名。\n被移除的人格将失去已装備的E.G.O，并根据同步階段保存該人格的部分残片。再次編入時，将應用已保存的残片。"
+      "content": "本圖式的編隊上限為{0}名。編入后編隊人格将共計{1}名。\n会根据被移除人格的同步階段保存部分残片。再次編入時，将應用已保存的残片。"
     },
     {
       "id": "limtochess_roster_replace_confirm",
@@ -2866,7 +2866,7 @@
     },
     {
       "id": "limtochess_roster_replace_card_power",
-      "content": "構筑力 {0}"
+      "content": "構筑力{0}"
     },
     {
       "id": "limtochess_roster_replace_card_refund",
@@ -3098,7 +3098,7 @@
     },
     {
       "id": "limtochess_roominfo_section_packs",
-      "content": "出現峠包列表"
+      "content": "勝利奨励：出現峠包列表"
     },
     {
       "id": "limtochess_roominfo_effect_name_reroll_segment",
@@ -3138,11 +3138,11 @@
     },
     {
       "id": "limtochess_roominfo_effect_name_swap_affiliation_random",
-      "content": "随机替換相同所属的人格"
+      "content": "随机替換相同陣営的人格"
     },
     {
       "id": "limtochess_roominfo_effect_name_swap_affiliation_pick",
-      "content": "選擇并替換相同所属的人格"
+      "content": "選擇并替換相同陣営的人格"
     },
     {
       "id": "limtochess_roominfo_effect_name_swap_pick",
@@ -3510,7 +3510,7 @@
     },
     {
       "id": "limtochess_buildpower_help",
-      "content": "構筑力用于表示目前編隊的構筑程度。\n\n人格經費、同步階段以及等級越高，構筑力越高。令外，收集同関鍵詞、同所属的人格或是装備高等級的E.G.O也能提升構筑力。出戦人格比待命人格更能凸顕構筑力。\n\n※ 構筑力僅為編隊強度的参照，対實際戦斗并无直接影響。"
+      "content": "構筑力用于表示目前編隊的構筑程度。\n\n人格經費、同步階段以及等級越高，構筑力越高。令外，收集相同関鍵詞、相同陣営的人格或是装備高等級的E.G.O也能提升構筑力。出戦人格比待命人格更能凸顕構筑力。\n\n※ 構筑力僅為編隊強度的参照，対實際戦斗并无直接影響。"
     },
     {
       "id": "limtochess_event_block_no_boss_set",
@@ -3938,7 +3938,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10516",
-      "content": "巳腕がなく、次のターンに得る予定もないとき、スキル1を使用する順番で守備を使用"
+      "content": "未帯有巳臂且未在下回合将要獲得時，将要使用1技能時改為使用守備技能"
     },
     {
       "id": "limtochess_defense_identity_retreat_support",
@@ -3998,7 +3998,7 @@
     },
     {
       "id": "limtochess_lobby_run_level",
-      "content": "人格等級 {0}"
+      "content": "人格等級{0}"
     },
     {
       "id": "limtochess_packselect_boss_reward",
@@ -4174,7 +4174,7 @@
     },
     {
       "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BATTLE",
-      "content": "戦闘"
+      "content": "戦斗"
     },
     {
       "id": "mission_ui_condition_tags_401001001",
@@ -4226,7 +4226,7 @@
     },
     {
       "id": "mission_ui_condition_tags_401002006",
-      "content": "清剿選擇選項“向听到揺籃曲的方向前進。”后登場的最終頭目"
+      "content": "清剿選擇選項“前往揺籃曲傳来的方向。”后登場的最終頭目"
     },
     {
       "id": "mission_ui_condition_tags_401003001",
@@ -4402,39 +4402,39 @@
     },
     {
       "id": "mission_ui_condition_tags_401005013",
-      "content": "スキーマ構築の1回のプレイで、パック更新を5回以上行い、第5スキーマのボス戦闘をクリア"
+      "content": "于1次圖式構筑中，刷新峠包不低于5次，并通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005014",
-      "content": "スキーマ構築の1回のプレイで、パック更新を10回以上行い、第5スキーマのボス戦闘をクリア"
+      "content": "于1次圖式構筑中，刷新峠包不低于10次，并通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005015",
-      "content": "スキーマ構築の1回のプレイで、パック更新を15回以上行い、第5スキーマのボス戦闘をクリア"
+      "content": "于1次圖式構筑中，刷新峠包不低于15次，并通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005017",
-      "content": "スキーマ構築の1回のプレイで、人格更新を5回以上行い、第5スキーマのボス戦闘をクリア"
+      "content": "于1次圖式構筑中，刷新人格不低于5次，并通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005018",
-      "content": "スキーマ構築の1回のプレイで、人格更新を10回以上行い、第5スキーマのボス戦闘をクリア"
+      "content": "于1次圖式構筑中，刷新人格不低于10次，并通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005019",
-      "content": "スキーマ構築の1回のプレイで、人格更新を15回以上行い、第5スキーマのボス戦闘をクリア"
+      "content": "于1次圖式構筑中，刷新人格不低于15次，并通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005020",
-      "content": "スキーマ構築の1回のプレイで、人格更新を一度も行わずに第5スキーマのボス戦闘をクリア"
+      "content": "于1次圖式構筑中，不刷新人格，并通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005025",
-      "content": "自動編成で開始した人格を交換せず、全員を出場人員として編成し、第5スキーマのボス戦闘をクリア"
+      "content": "不替換随机編隊的初始人格，并将其全員編為出戦人格通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005026",
-      "content": "[誰もいない停留所]イベントで[バスに乗る。]の選択肢を選び、第5スキーマのボス戦闘をクリア"
+      "content": "[空无一人的車站]事件中選擇[乘坐巴士。]選項，并通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401006001",
@@ -4454,19 +4454,19 @@
     },
     {
       "id": "mission_ui_condition_tags_401007002",
-      "content": "スキーマ構築の1回のプレイで、人格1名が敵を30名以上討伐"
+      "content": "于1次圖式構筑中，由1名人格撃殺不低于30名敵方単位"
     },
     {
       "id": "mission_ui_condition_tags_401007003",
-      "content": "第5スキーマのボス戦闘で、人格1名の与ダメージ量が味方全体の与ダメージ量の50%以上を占めた状態でクリア"
+      "content": "于第5圖式頭目遭遇戦中，以1名人格造成的傷害不低于全体友方単位造成的傷害的50%的状態通関"
     },
     {
       "id": "mission_ui_condition_tags_401007004",
-      "content": "E.G.Oを1回使用して敵を3名以上討伐"
+      "content": "使用1次E.G.O撃殺不低于3名敵方単位"
     },
     {
       "id": "mission_ui_condition_tags_401007005",
-      "content": "第5スキーマのボス戦闘でE.G.Oを5回以上使用してクリア"
+      "content": "于第5圖式頭目遭遇戦中，使用不低于5次E.G.O并通関"
     },
     {
       "id": "limtochess_pass_level_up_popup_title",
@@ -4570,7 +4570,7 @@
     },
     {
       "id": "limtochess_battle_dealmeter_title",
-      "content": "与ダメージ量"
+      "content": "造成傷害"
     },
     {
       "id": "limtochess_battleprep_exit",
@@ -4578,219 +4578,219 @@
     },
     {
       "id": "limtochess_confirm_replace_accept",
-      "content": "交換"
+      "content": "替換"
     },
     {
       "id": "limtochess_confirm_replace_decline",
-      "content": "キャンセル"
+      "content": "取消"
     },
     {
       "id": "limtochess_tempt_roll_count",
-      "content": "サイコロのロール回数"
+      "content": "骰子投擲次数"
     },
     {
       "id": "limtochess_option_retry_left_label",
-      "content": "残り回数"
+      "content": "剩余次数"
     },
     {
       "id": "limtochess_packselect_toggle_ego_fragment",
-      "content": "欠片で受け取る"
+      "content": "領取残片"
     },
     {
       "id": "limtochess_packselect_summary_ego_replace_gain",
-      "content": "{0}のE.G.Oを交換・E.G.O汎用欠片 +{1}"
+      "content": "替換{0}的E.G.O·E.G.O泛用残片+{1}"
     },
     {
       "id": "limtochess_packselect_summary_ego_fragment",
-      "content": "{0}のE.G.Oを維持・E.G.O汎用欠片 +{1}"
+      "content": "維持{0}的E.G.O·E.G.O泛用残片+{1}"
     },
     {
       "id": "limtochess_confirm_ego_swap_replace",
-      "content": "交換する"
+      "content": "替換"
     },
     {
       "id": "limtochess_confirm_ego_swap_fragment",
-      "content": "欠片で受け取る"
+      "content": "領取残片"
     },
     {
       "id": "limtochess_confirm_ego_swap_fragment_desc",
-      "content": "{0}のE.G.Oを交換しますか？\nどちらを選んでもE.G.O汎用欠片{1}個を受け取ります。"
+      "content": "要替換 {0} 的E.G.O麼?\n不論如何選擇均可領取{1}枚E.G.O泛用残片。"
     },
     {
       "id": "limtochess_ego_choice_warning_fragment",
-      "content": "選択しなかったE.G.Oは、E.G.O汎用欠片として受け取ります。"
+      "content": "未選擇的E.G.O将変為E.G.O泛用残片被領取。"
     },
     {
       "id": "limtochess_notice_ego_fragment_gain",
-      "content": "E.G.O汎用欠片を{0}個獲得しました。（所持{1}個）"
+      "content": "獲得{0}枚E.G.O泛用残片。（持有{1}枚）"
     },
     {
       "id": "limtochess_rest_egofragment_use",
-      "content": "E.G.O幻想解析"
+      "content": "E.G.O異想解析"
     },
     {
       "id": "limtochess_rest_egofragment_count",
-      "content": "E.G.O汎用欠片{0}個"
+      "content": "{0}枚E.G.O泛用残片"
     },
     {
       "id": "limtochess_egogrowth_title",
-      "content": "E.G.O幻想解析"
+      "content": "E.G.O異想解析"
     },
     {
       "id": "limtochess_egogrowth_desc",
-      "content": "装着中のE.G.Oを選び、E.G.O汎用欠片を使って幻想解析段階を上げます。上げた段階は今回の構築中のみ維持されます。"
+      "content": "選擇装備中的E.G.O，使用E.G.O泛用残片提升異想解析階段。提升的階段僅在本次構筑中生效。"
     },
     {
       "id": "limtochess_egogrowth_slot_change",
-      "content": "幻想解析{0}段階 ▶ {1}段階"
+      "content": "異想解析{0}階段 ▶ {1}階段"
     },
     {
       "id": "limtochess_egogrowth_slot_max",
-      "content": "幻想解析{0}段階（最高段階）"
+      "content": "異想解析{0}階段（最高階段）"
     },
     {
       "id": "limtochess_egogrowth_slot_cost",
-      "content": "E.G.O汎用欠片が{0}個必要"
+      "content": "需要{0}枚E.G.O泛用残片"
     },
     {
       "id": "limtochess_egogrowth_slot_cost_short",
-      "content": "E.G.O汎用欠片が{0}個必要（不足）"
+      "content": "需要{0}枚E.G.O泛用残片（不足）"
     },
     {
       "id": "limtochess_egogrowth_notice_max",
-      "content": "既に最高段階です。"
+      "content": "已処于最高階段"
     },
     {
       "id": "limtochess_egogrowth_notice_short",
-      "content": "E.G.O汎用欠片が不足しています。"
+      "content": "E.G.O泛用残片不足。"
     },
     {
       "id": "limtochess_egogrowth_confirm",
-      "content": "幻想解析"
+      "content": "異想解析"
     },
     {
       "id": "limtochess_egogrowth_close",
-      "content": "閉じる"
+      "content": "関閉"
     },
     {
       "id": "limtochess_notice_ego_rolls_used_up",
-      "content": "E.G.O編成更新の回数を使い切りました。"
+      "content": "无E.G.O刷新次数。"
     },
     {
       "id": "limtochess_ink_start_ego_title",
-      "content": "E.G.O自動編成"
+      "content": "E.G.O随机編隊"
     },
     {
       "id": "limtochess_ink_start_ego_cost",
-      "content": "コスト {0}/{1}"
+      "content": "經費 {0}/{1}"
     },
     {
       "id": "limtochess_ink_start_ego_sub",
-      "content": "{0} ・ {1}"
+      "content": "{0} · {1}"
     },
     {
       "id": "limtochess_ink_start_ego_kept",
-      "content": "加入時に装着"
+      "content": "編入時装備"
     },
     {
       "id": "limtochess_ink_start_ego_reroll",
-      "content": "E.G.O更新"
+      "content": "E.G.O刷新"
     },
     {
       "id": "limtochess_ink_start_ego_resource_demand",
-      "content": "資源生成/必要"
+      "content": "生成資源/需要"
     },
     {
       "id": "limtochess_ink_start_ego_info",
-      "content": "・E.G.O自動編成では、{0}コスト以内でランダムにE.G.Oが選ばれます。\n・E.G.O更新は、最初の編成を含めて{1}回まで行えます。\n・未編成の囚人のE.G.Oは、その囚人が加入すると装着されます。"
+      "content": "·E.G.O随机編隊，随机以{0}經費選取E.G.O。\n·E.G.O刷新可進行包括首次編隊在内的共{1}次。\n·未編入的罪人的E.G.O，将在該罪人編入時装備。"
     },
     {
       "id": "limtochess_reward_fragment_syncup",
-      "content": "同期化可能"
+      "content": "可同步"
     },
     {
       "id": "limtochess_ink_start_cost_bonus_info",
-      "content": "・第{0}スキーマのボーナスにより、次の自動編成更新では{1}コスト以内で人格が選ばれます。"
+      "content": "·根据第{0}圖式的奨励，下次随机編隊刷新将以{1}經費選取人格。"
     },
     {
       "id": "limtochess_packselect_ego_fragments_label",
-      "content": "所持E.G.O汎用欠片"
+      "content": "持有E.G.O泛用残片"
     },
     {
       "id": "limtochess_event_effect_ego_sinner_pick",
-      "content": "編成中の人格1名を選び、その人格に合うE.G.O最大{0}個の中から1個を装着"
+      "content": "選擇編隊中的1名人格，从最多{0}个匹配該人格的E.G.O中選擇1个装備"
     },
     {
       "id": "limtochess_event_effect_ego_any_sinner_pick",
-      "content": "囚人1名を選び、その囚人のランダムなE.G.O最大{0}個の中から1個を装着"
+      "content": "選擇1名罪人，随机从最多{0}个該罪人的E.G.O中選擇1个装備"
     },
     {
       "id": "limtochess_event_pick_ego_sinner",
-      "content": "E.G.Oを装着する人格を選択してください。"
+      "content": "請選擇要装備E.G.O的人格"
     },
     {
       "id": "limtochess_event_pick_ego_any_sinner",
-      "content": "E.G.Oを受け取る囚人を選択してください。未加入の囚人のE.G.Oは保管され、加入時に装着されます。"
+      "content": "請選擇要獲取E.G.O的罪人。未編入罪人的E.G.O将被保存，将在編入時装備。"
     },
     {
       "id": "limtochess_event_pick_ego_store",
-      "content": "保管するE.G.Oを選択してください。この囚人が加入すると装着されます。"
+      "content": "請選擇要保存的E.G.O。将在編入該罪人時装備。"
     },
     {
       "id": "limtochess_event_unrecruited_sinner",
-      "content": "{0}・未加入"
+      "content": "{0}·未編入"
     },
     {
       "id": "limtochess_event_unrecruited",
-      "content": "未加入"
+      "content": "未編入"
     },
     {
       "id": "limtochess_event_ego_sinner_desc",
-      "content": "この人格のキーワードに合うE.G.Oを優先して提示します。"
+      "content": "優先提示与該人格関鍵詞匹配的E.G.O。"
     },
     {
       "id": "limtochess_event_ego_equip_now_desc",
-      "content": "選択したE.G.Oをすぐに装着します。"
+      "content": "立刻装備選擇的E.G.O。"
     },
     {
       "id": "limtochess_event_ego_store_desc",
-      "content": "{0}・未加入\n加入時に装着します。"
+      "content": "{0}·未編入\n編入時装備。"
     },
     {
       "id": "limtochess_event_ego_store_equip_desc",
-      "content": "選択すると保管され、この囚人が加入した際に{0}の枠に装着されます。"
+      "content": "選擇并保存，将在該罪人編入時装備在{0}槽。"
     },
     {
       "id": "limtochess_roominfo_effect_name_ego_sinner_pick",
-      "content": "人格に合うE.G.Oを装着"
+      "content": "装備与人格匹配的E.G.O"
     },
     {
       "id": "limtochess_roominfo_effect_name_ego_any_sinner_pick",
-      "content": "囚人を指定してE.G.Oを装着"
+      "content": "選擇罪人装備E.G.O"
     },
     {
       "id": "limtochess_rest_egoexchange_use",
-      "content": "人格汎用欠片交換"
+      "content": "替換人格泛用残片"
     },
     {
       "id": "limtochess_rest_egoexchange_rate",
-      "content": "E.G.O汎用欠片{0}個 → 人格汎用欠片1個"
+      "content": "{0}枚E.G.O残片 → 1枚人格泛用残片"
     },
     {
       "id": "limtochess_rest_egoexchange_title",
-      "content": "人格汎用欠片交換"
+      "content": "替換人格泛用残片"
     },
     {
       "id": "limtochess_rest_egoexchange_confirm",
-      "content": "E.G.O汎用欠片{0}個を人格汎用欠片{1}個に交換します。\nE.G.O汎用欠片 {2} → {3}\n人格汎用欠片 {4} → {5}\n交換した欠片は元に戻せません。"
+      "content": "将{0}枚E.G.O泛用残片替換為{1}枚人格泛用残片。\nE.G.O泛用残片{2} → {3}\n人格泛用残片{4} → {5}\n无法退回已替換的残片。"
     },
     {
       "id": "limtochess_rest_egoexchange_short",
-      "content": "E.G.O汎用欠片が{0}個以上あれば交換できます。"
+      "content": "替換需要不低于{0}枚E.G.O泛用残片。"
     },
     {
       "id": "limtochess_rest_egoexchange_unavailable",
-      "content": "現在は交換できません。"
+      "content": "目前无法替換。"
     },
     {
       "id": "limtochess_rest_egoexchange_count",
@@ -4798,7 +4798,7 @@
     },
     {
       "id": "limtochess_rest_egoexchange_minus",
-      "content": "−"
+      "content": "-"
     },
     {
       "id": "limtochess_rest_egoexchange_plus",
@@ -4806,63 +4806,63 @@
     },
     {
       "id": "limtochess_egogrowth_desc_stored",
-      "content": "装着中または保管中のE.G.Oを選び、E.G.O汎用欠片を使って幻想解析段階を上げます。保管中のE.G.Oは、その囚人が加入すると上げた段階で装着されます。上げた段階は今回の構築中のみ維持されます。"
+      "content": "選擇装備中或保存中的E.G.O，使用E.G.O泛用残片提升異想解析階段。保存中的E.G.O将在編入該罪人時以提升后的階段装備。提升的階段僅在本次構筑中生效。"
     },
     {
       "id": "limtochess_egogrowth_slot_stored",
-      "content": "{0}・保管中"
+      "content": "{0}·保存中"
     },
     {
       "id": "limtochess_report_retry_button_label",
-      "content": "再挑戦"
+      "content": "重試"
     },
     {
       "id": "limtochess_report_retry_button_count",
-      "content": "（残り回数 <color=#6F87FF>{0}</color>）"
+      "content": "（剩余<color=#6F87FF>{0}</color>次）"
     },
     {
       "id": "limtochess_event_ego_full_slot_desc",
-      "content": "{0}の枠が埋まっています。\nE.G.O汎用欠片{1}個を受け取ります。"
+      "content": "{0}槽已満。\n将領取{1}枚E.G.O泛用残片。"
     },
     {
       "id": "limtochess_event_ego_full_store_desc",
-      "content": "{0}の保管枠が埋まっています。\nE.G.O汎用欠片{1}個を受け取ります。"
+      "content": "{0}保存槽已満。\n将領取{1}枚E.G.O泛用残片。"
     },
     {
       "id": "limtochess_event_ego_held_tier_up_desc",
-      "content": "既に所持しているE.G.Oです。\n幻想解析段階が1上がります。"
+      "content": "已持有該E.G.O。\n異想解析階段提升1。"
     },
     {
       "id": "limtochess_event_ego_held_max_desc",
-      "content": "既に所持している最高段階のE.G.Oです。\nE.G.O汎用欠片{0}個を受け取ります。"
+      "content": "已持有最高階段的該E.G.O。\n将領取{0}枚E.G.O泛用残片。"
     },
     {
       "id": "limtochess_event_ego_held_max_none_desc",
-      "content": "既に所持している最高段階のE.G.Oです。\n何も獲得しません。"
+      "content": "已持有最高階段的該E.G.O。\n将不会獲得任何資源。"
     },
     {
       "id": "limtochess_confirm_ego_kept_equip",
-      "content": "装着"
+      "content": "装備"
     },
     {
       "id": "limtochess_confirm_ego_kept_store",
-      "content": "保管"
+      "content": "保存"
     },
     {
       "id": "limtochess_confirm_ego_swap_choice_desc",
-      "content": "{0}のE.G.Oを交換しますか？\n・交換する：{1}「{2}」・「{3}」→ E.G.O汎用欠片{4}個\n・欠片で受け取る：{1}「{3}」・「{2}」→ E.G.O汎用欠片{4}個"
+      "content": "要替換 {0} 的E.G.O麼?\n·替換：{1}“{2}”・“{3}”→ {4}枚E.G.O泛用残片。\n·領取残片： {1} “{3}” · “{2}” → {4}枚E.G.O泛用残片"
     },
     {
       "id": "limtochess_ink_start_reroll_cost",
-      "content": "ボーナスCOST +{0}"
+      "content": "奨励COST+{0}"
     },
     {
       "id": "limtochess_packselect_summary_ego_extra_fragment",
-      "content": "{0}のE.G.Oを欠片で受け取る・E.G.O汎用欠片 +{1}"
+      "content": "領取{0}的E.G.O残片·E.G.O泛用残片+{1}"
     },
     {
       "id": "limtochess_ink_start_ego_cost_label",
-      "content": "コスト"
+      "content": "經費"
     },
     {
       "id": "limtochess_ink_start_ego_cost_value",
@@ -4870,23 +4870,23 @@
     },
     {
       "id": "limtochess_rest_egofragment_label",
-      "content": "E.G.O汎用欠片"
+      "content": "E.G.O泛用残片"
     },
     {
       "id": "limtochess_confirm_ego_swap_keep",
-      "content": "キャンセル"
+      "content": "取消"
     },
     {
       "id": "limtochess_confirm_ego_swap_pack_desc",
-      "content": "{0}のE.G.Oを交換しますか？\n・交換する：{1}「{2}」・「{3}」→ E.G.O汎用欠片{4}個"
+      "content": "要替換 {0} 的E.G.O麼?\n·替換：{1}“{2}”・“{3}”→ {4}枚E.G.O泛用残片。"
     },
     {
       "id": "limtochess_elite_fragments_label_generic",
-      "content": "所持汎用欠片"
+      "content": "持有E.G.O泛用残片"
     },
     {
       "id": "limtochess_notice_generic_fragment_gain",
-      "content": "汎用欠片を{0}個獲得しました。（所持{1}個）"
+      "content": "獲得{0}枚泛用残片。（持有{1}枚）"
     },
     {
       "id": "limtochess_packselect_ego_fragments_gain",
@@ -4894,35 +4894,35 @@
     },
     {
       "id": "limtochess_packselect_toggle_ego_fragment_count",
-      "content": "E.G.O汎用欠片 +{0}"
+      "content": "E.G.O残片+{0}"
     },
     {
       "id": "limtochess_rest_egoexchange_generic_label",
-      "content": "人格汎用欠片"
+      "content": "人格泛用残片"
     },
     {
       "id": "limtochess_rest_egoexchange_notice",
-      "content": "※交換した欠片は元に戻せません。"
+      "content": "※ 无法退回已替換的残片。"
     },
     {
       "id": "limtochess_ink_pass_claim_all",
-      "content": "一括受け取り"
+      "content": "全部領取"
     },
     {
       "id": "limtochess_egogrowth_desc_sinner",
-      "content": "E.G.Oの幻想解析を行う囚人を選択してください。"
+      "content": "請選擇要進行E.G.O異想解析的罪人。"
     },
     {
       "id": "limtochess_egogrowth_back",
-      "content": "囚人選択へ"
+      "content": "選擇罪人"
     },
     {
       "id": "limtochess_egogrowth_sinner_head",
-      "content": "{0}のE.G.Oの幻想解析を行います。"
+      "content": "進行{0}的E.G.O異想解析。"
     },
     {
       "id": "limtochess_egogrowth_cancel",
-      "content": "キャンセル"
+      "content": "取消"
     },
     {
       "id": "limtochess_egogrowth_ok",
@@ -4930,19 +4930,11 @@
     },
     {
       "id": "limtochess_egogrowth_current_deck",
-      "content": "現在の編成を確認"
+      "content": "確認当前編隊"
     },
     {
       "id": "limtochess_sideview_focus_badge",
-      "content": "フォーカス：{0}"
-    },
-    {
-      "id": "limtochess_tempt_roll_cost",
-      "content": "消耗{1}次擲骰次数"
-    },
-    {
-      "id": "limtochess_tempt_roll_free",
-      "content": "不消耗擲骰次数"
+      "content": "専注：{0}"
     }
   ]
 }

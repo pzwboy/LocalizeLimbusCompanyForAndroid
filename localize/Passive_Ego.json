@@ -670,20 +670,20 @@
     },
     {
       "id": 2081111,
-      "name": "泣涙",
-      "desc": "[AlwaysUseEGOPassive2081131]\n基本スキル使用時、[Breath]威力2, [Breath]回数2を得る\n自分が待機解除または復帰するとき、精神力を15回復、[Breath]威力4, [Breath]回数2を得る\n自分が戦闘に初めて登場するとき、精神力が最も低い<H社>所属の味方人格3名の精神力を15回復\n\n[WhenUseEGOPassive]\n自分が[PersonalityBreath]なら、ターン開始時に自分の[Breath]回数が1増加\n自分を除く味方が待機解除または復帰するとき、対象へ[Breath]威力4, [Breath]回数2を付与\n- 対象が<H社>所属なら、[ParryingResultUp]2を付与\n\n[Burst]を保有する対象に基本スキル的中時、[Breath]回数1を得る (スキルにつき1回)",
-      "summary": "[Breath]を得る"
+      "name": "泣泪",
+      "desc": "[AlwaysUseEGOPassive2081131]\n使用基礎技能時，使<color=#ffffff>自身</color>増加2級[Breath]強度并使<color=#ffffff>自身</color>獲得2層[Breath]\n<color=#ffffff>自身</color>解除待命或重返戦斗時，使<color=#ffffff>自身</color>恢復15点<color=#81BBE8>理智値</color>，増加4級[Breath]強度并獲得2層[Breath]\n<color=#ffffff>自身</color>在本場戦斗中首次登場時，使属于<H公司>的友方人格中<color=#81BBE8>理智値</color>最低的3名友方人格恢復15点<color=#81BBE8>理智値</color>\n\n[WhenUseEGOPassive]\n若<color=#ffffff>自身</color>為[PersonalityBreath]，則<color=#7C5738>回合開始</color>時使<color=#ffffff>自身</color>獲得1層[Breath]\n除<color=#ffffff>自身</color>以外的<color=#ffffff>友方単位</color>解除待命或重返戦斗時，使其増加4級[Breath]強度并獲得2層[Breath]\n- 若該<color=#ffffff>友方単位</color>属于<H公司>，則使其獲得2層[ParryingResultUp]\n\n基礎技能命中帯有[Burst]的<color=#ffffff>目標</color>時，使<color=#ffffff>自身</color>獲得1層[Breath](每个技能最多1次)",
+      "summary": "獲得[Breath]"
     },
     {
       "id": 50009,
-      "name": "龍涙成濤",
-      "desc": "「<noparse>汚血泣涙</noparse>」E.G.Oを装着した人員が一定数以上なら、以下の効果が発動 (戦闘に参加していない人格を含む)\n\n(2) <統治する者>、<輔弼する者>人格の基本スキルのマッチ威力 +1\n戦闘中、<統治する者>または<輔弼する者>人格の体力が混乱区間以下になると、混乱せずに[YesdragonEnhance]1を得た後、自分の現体力よりも高い混乱区間を除去 (戦闘につき1回、強制混乱を除く)",
+      "name": "龍泪成涛",
+      "desc": "根据編入的装備“汚血泣泪”E.G.O的単位数，相應触発以下效果(包括未参戦的人格)\n\n(2)属于<統治者>或<輔佐者>的人格基礎技能<color=#ffffff>拼点威力</color>+1\n戦斗中，属于<統治者>或<輔佐者>的人格的<color=#61DA61>体力</color>降至<color=#ffffff>混乱閾値</color>以下時，不会陷入混乱，改為獲得1層[YesdragonEnhance]并移除<color=#ffffff>自身</color>現存<color=#61DA61>体力</color>以上的<color=#ffffff>混乱閾値</color>(每場戦斗最多1次;不包括強制混乱)",
       "summary": ""
     },
     {
       "id": 50010,
-      "name": "龍涙成濤",
-      "desc": "(3) <統治する者>、<輔弼する者>人格の基本スキルの最終威力 +1\n\nシナジー(2)による混乱解除効果の戦闘ごとの回数制限 +1\n\nシナジー(2)の効果で混乱を防いだ回数と、戦闘中に混乱した回数を、<統治する者>または<輔弼する者>の人格全員で合算し、合計3回につき、全ての<統治する者>、<輔弼する者>人格が[YesdragonEnhance]1を得る (強制混乱を除く。待機人員を含む)\n\n自分が<東部>人格なら、自分が使用する「<noparse>汚血泣涙</noparse>」E.G.Oスキルの攻撃開始前に[YesdragonEnhanceHead]1を得る",
+      "name": "龍泪成涛",
+      "desc": "(3)属于<統治者>或<輔佐者>的人格基礎技能<color=#ffffff>最終威力</color>+1\n\n協同(2)效果的戦斗中混乱解除次数上限+1\n\n属于<統治者>或<輔佐者>的<color=#ffffff>全体</color>人格通過協同(2)防止混乱的次数与本場戦斗中的混乱次数之和總計每有3次，使属于<統治者>或<輔佐者>的<color=#ffffff>全体</color>人格獲得1層[YesdragonEnhance](不包括強制混乱;包括待命人員)\n\n若<color=#ffffff>自身</color>為属于<東部>的人格，則<color=#ffffff>自身</color>使用“汚血泣泪”E.G.O技能攻撃前，使<color=#ffffff>自身</color>獲得1層[YesdragonEnhanceHead]",
       "summary": ""
     }
   ]

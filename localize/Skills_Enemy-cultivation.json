@@ -71,7 +71,7 @@
                   "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加8級[Burst]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#7C5738>下回合</color>対<color=#ffffff>目標</color>施加[BurstPoison]"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]"
                 }
               ]
             }
@@ -163,7 +163,7 @@
                   "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#7C5738>下回合</color>対<color=#ffffff>目標</color>施加[BurstPoison](每个技能最多1次)"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison](每个技能最多1次)"
                 }
               ]
             },
@@ -237,7 +237,7 @@
         {
           "level": 1,
           "name": "蛇伸長臂",
-          "desc": "[WhenUse] <color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和每有8級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+3)\n[BeforeAttack] 若<color=#ffffff>自身</color>帯有[SnakeStance]，則使本技能的<color=#ffffff>攻撃容量</color>+2\n- 使本技能轉化為[WideAreaRampage]技能\n- 攻撃相同<color=#ffffff>目標</color>時，若<color=#ffffff>目標</color>的[Burst]層数不高于2層，則対其施加1層[Burst]并消耗其1層[BurstPoison]\n[WinDuel] 対<color=#ffffff>全体</color><color=#ffffff>目標</color>施加1層[Burst]",
+          "desc": "[WhenUse] <color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和每有8級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+3)\n[BeforeAttack] 若<color=#ffffff>自身</color>帯有[SnakeStance]，則使本技能的<color=#ffffff>攻撃容量</color>+2\n- 使本技能轉化為[WideAreaRampage]技能\n- 攻撃相同<color=#ffffff>目標</color>時，若<color=#ffffff>目標</color>的[Burst]層数不高于1層，則対其施加1層[Burst]并消耗其1層[BurstPoison]\n[WinDuel] 対<color=#ffffff>全体</color><color=#ffffff>目標</color>施加1層[Burst]",
           "coinlist": [
             {
               "coindescs": [
@@ -287,13 +287,13 @@
                   "desc": "若<color=#ffffff>自身</color>帯有[SnakeStance]，則使本硬幣造成的<color=#ffffff>傷害</color>+100%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ffffff>自身</color>每帯有1層[SnakeStance]，消耗<color=#ffffff>目標</color>的5層[BurstPoison](<color=#7C5738>每回合</color>最多1次)"
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>帯有[SnakeStance]，則消耗<color=#ffffff>目標</color>的5層[BurstPoison]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加10級[Burst]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#7C5738>下回合</color>対<color=#ffffff>目標</color>施加[BurstPoison]"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]"
                 }
               ]
             }

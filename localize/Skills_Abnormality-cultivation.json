@@ -223,7 +223,7 @@
         {
           "level": 1,
           "name": "此路不通…！",
-          "desc": "指定[Vibration]強度最低的<color=#ffffff>敵方単位</color>\n[WhenUse] 若<color=#ffffff>目標</color>未帯有[Vibration]，則使本技能的<color=#ffffff>基礎威力</color>-5\n[BeforeAttack] 若<color=#ffffff>目標</color>未帯有[Vibration]，則使本技能造成的<color=#ffffff>傷害</color>-90%\n[DefeatDuel] 使本技能的<color=#ffffff>基礎威力</color>-4\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
+          "desc": "指定[Vibration]強度最低的<color=#ffffff>敵方単位</color>\n[WhenUse] 若<color=#ffffff>目標</color>未帯有[Vibration]，則使本技能的<color=#ffffff>基礎威力</color>-5\n[WhenUse] <color=#ffffff>目標</color>每帯有2級[Vibration]強度，使本技能的<color=#ffffff>基礎威力</color>+1(最多+5)\n[BeforeAttack] 若<color=#ffffff>目標</color>未帯有[Vibration]，則使本技能造成的<color=#ffffff>傷害</color>-90%\n[DefeatDuel] 使本技能的<color=#ffffff>基礎威力</color>-4\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
           "coinlist": [
             {
               "coindescs": [

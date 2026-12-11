@@ -186,104 +186,104 @@
     },
     {
       "id": 9303,
-      "name": "逆鱗：埋花櫼",
-      "desc": "[編成順1番の人格専用効果]\nステージの最初の開始時、[YesDragonGift]1を得る\n\n当該人格の失った体力の比率だけ与ダメージ量が増加\n(失った体力の比率1%につきダメージ量1%)\n\n当該人格が今回のターンに体力が0になるダメージを受けると、そのターンの間、体力が1未満にならず、ダメージによる混乱状態を解除し、体力最大値の50%だけバリアを得る (戦闘につき1回、強制混乱を除く)\n- 当該効果で得たバリアはターン終了時も消えない\n- 当該効果発動時、[YesDragonGift]が消滅\n\n対象が鴻園の君主 ホンルなら、ターン開始時に該当対象へ[YesDragonHostility]1を付与 (1ターンにつき1回)\n\n[YesDragonHostility]を保有する人格が敵から被撃時、[YesDragonHostility]が消滅した後、そのターンのあいだ全味方のスキルの最終威力 +2、与ダメージ量 +20%",
+      "name": "逆鱗：葬花楔",
+      "desc": "[第1順位人格専属]\n<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>獲得1層[YesDragonGift]\n\n根据該人格已失去<color=#61DA61>体力</color>比例，相應使其<noparse>造成的<color=#ffffff>傷害</color>増加</noparse>\n(每失去1%的已失去<color=#61DA61>体力</color>，造成的<color=#ffffff>傷害</color>+1%)\n\n該人格受到使其<color=#61DA61>体力</color>降至0点的<color=#ffffff>傷害</color>時，該回合其<color=#61DA61>体力</color>不会低于1点，解除其因受到<color=#ffffff>傷害</color>而陷入的混乱，并使其獲得其<color=#61DA61>体力</color>上限50%的<color=#81BBE8>護盾</color>(每場戦斗最多1次，不包括強制混乱)\n- 通過該效果獲得的<color=#81BBE8>護盾</color>不会在<color=#7C5738>回合結束</color>時解除\n- 該效果触発時，解除[YesDragonGift]\n\n若<color=#ffffff>目標</color>為鴻园的君主 鴻璐，則<color=#7C5738>回合開始</color>時使其獲得1層[YesDragonHostility](<color=#7C5738>每回合</color>最多1層)\n\n帯有[YesDragonHostility]的人格受到<color=#ffffff>敵方単位</color>攻撃時，解除該人格的[YesDragonHostility]并在<color=#7C5738>本回合</color>内使<color=#ffffff>全体</color><color=#ffffff>友方単位</color>技能的<color=#ffffff>最終威力</color>+2，造成的<color=#ffffff>傷害</color>+20%",
       "simpleDesc": [
         {
           "abilityID": 9303,
-          "simpleDesc": "[YesDragonGift]を得る"
+          "simpleDesc": "獲得[YesDragonGift]"
         },
         {
           "abilityID": 93031,
-          "simpleDesc": "失った体力の比率だけダメージ量が増加"
+          "simpleDesc": "根据已失去<color=#61DA61>体力</color>比例，相應使<noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         },
         {
           "abilityID": 93032,
-          "simpleDesc": "体力が1未満にならず、バリアを得る"
+          "simpleDesc": "<color=#61DA61>体力</color>不会低于1点，獲得<color=#81BBE8>護盾</color>"
         },
         {
           "abilityID": 93033,
-          "simpleDesc": "鴻園の君主 ホンルに[YesDragonHostility]を付与"
+          "simpleDesc": "鴻园的君主 鴻璐獲得[YesDragonHostility]"
         },
         {
           "abilityID": 93034,
-          "simpleDesc": "全味方のスキルの最終威力、ダメージ量が増加"
+          "simpleDesc": "<color=#ffffff>全体</color><color=#ffffff>友方単位</color>技能的<color=#ffffff>最終威力</color>与<noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         }
       ]
     },
     {
       "id": 9304,
-      "name": "子供用のハサミ",
-      "desc": "ターン開始時点で編成順が最も早い味方がマッチ進行中にコインを破壊されると、破壊されたコイン1枚につき当該スキルのマッチ威力 +2 (最大10)\n\nターン開始時点で編成順が最も早い味方の破壊された破壊不能コインの攻撃開始時、最終威力 +2、ダメージ量 +50%",
+      "name": "儿童用剪刀",
+      "desc": "<color=#7C5738>回合開始</color>時最先編入的<color=#ffffff>友方単位</color>進行拼点時每有1枚硬幣被摧毀，使該技能的<color=#ffffff>拼点威力</color>+2(最多+10)\n\n<color=#7C5738>回合開始</color>時最先編入的<color=#ffffff>友方単位</color>的被摧毀的不可摧毀的硬幣攻撃開始時，使其<color=#ffffff>最終威力</color>+2，造成的<color=#ffffff>傷害</color>+50%",
       "simpleDesc": [
         {
           "abilityID": 9304,
-          "simpleDesc": "破壊されたコイン数だけマッチ威力が増加"
+          "simpleDesc": "根据被摧毀的硬幣数，相應使<noparse><color=#ffffff>拼点威力</color>増加</noparse>"
         },
         {
           "abilityID": 93041,
-          "simpleDesc": "破壊された破壊不能コインの最終威力、ダメージ量が増加"
+          "simpleDesc": "被摧毀的不可摧毀的硬幣<color=#ffffff>最終威力</color>与<noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         }
       ]
     },
     {
       "id": 9305,
-      "name": "空いた剣台",
-      "desc": "ターン開始時、蜘蛛の巣所属人格が5名以上のときに発動 (編成人数を基準とする)。\n\n味方の斬撃ダメージ量 +20%\n\n蜘蛛の巣所属の場合\n- スキル1のマッチ威力 +1\n- スキル2の基本威力 +1\n- スキル3のコイン威力 +(3÷コイン数) (最小1、小数点切り捨て)\n\n[蜘蛛の巣の子方専用効果]\n自分と同じ指の親方が編成されている場合、スキル3の最終威力 +2、ダメージ量 +20% (死亡した人格を含む、E.G.Oスキルを除く)\n\n[蜘蛛の巣の親方専用効果]\n自分と同じ指の子方が編成されている場合、スキル3のダメージ量 +40% (死亡した人格を含む、E.G.Oスキルを除く)\n\n[蜘蛛の巣の剣 良秀専用効果]\n生存している味方がいなければ、スキルダメージ量 +40%\n「空間斬 - 残」の最後のコイン的中時、最終ダメージ量の40%だけ斬撃ダメージ",
+      "name": "空置的刀架",
+      "desc": "<color=#7C5738>回合開始</color>時，若属于蜘蛛巢的人格不低于5名，則触発該效果(以編隊人員為基准)\n\n使<color=#ffffff>友方単位</color>造成的<color=#ffffff>斬撃</color><color=#ffffff>傷害</color>+20%\n\n若該<color=#ffffff>友方単位</color>属于蜘蛛巢，則使其\n- 1技能的<color=#ffffff>拼点威力</color>+1\n- 2技能的<color=#ffffff>基礎威力</color>+1\n- 3技能的<color=#ffffff>硬幣威力</color>+(3/硬幣数)(最少+1，向下取整)\n\n[蜘蛛巢 子輩専属]\n編入与<color=#ffffff>自身</color>属于同一手指的父輩時，使<color=#ffffff>自身</color>3技能的<color=#ffffff>最終威力</color>+2，造成的<color=#ffffff>傷害</color>+20%(包括陣亡人格;不包括E.G.O技能)\n\n[蜘蛛巢 父輩専属]\n編入与<color=#ffffff>自身</color>属于同一手指的子輩時，使<color=#ffffff>自身</color>3技能造成的<color=#ffffff>傷害</color>+40%(包括陣亡人格;不包括不包括E.G.O技能)\n\n[蜘蛛巢之刃 良秀専属]\n若没有<color=#ffffff>友方単位</color>存活，則使<color=#ffffff>自身</color>技能造成的<color=#ffffff>傷害</color>+40%\n空間斬-残的最后一枚硬幣命中時，対<color=#ffffff>目標</color>造成該硬幣最終<color=#ffffff>傷害</color>量40%的<color=#ffffff>斬撃</color><color=#ffffff>傷害</color>",
       "simpleDesc": [
         {
           "abilityID": 9305,
-          "simpleDesc": "味方の斬撃ダメージ量が増加"
+          "simpleDesc": "<color=#ffffff>友方単位</color><noparse>造成的<color=#ffffff>斬撃</color><color=#ffffff>傷害</color>増加</noparse>"
         },
         {
           "abilityID": 93051,
-          "simpleDesc": "スキル1・2・3の威力が増加"
+          "simpleDesc": "1、2、3技能的<noparse>威力増加</noparse>"
         },
         {
           "abilityID": 93055,
-          "simpleDesc": "スキル3の最終威力、ダメージ量が増加"
+          "simpleDesc": "3技能的<color=#ffffff>最終威力</color>与<noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         },
         {
           "abilityID": 93052,
-          "simpleDesc": "スキル3のダメージ量が増加"
+          "simpleDesc": "3技能<noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         },
         {
           "abilityID": 93053,
-          "simpleDesc": "スキルダメージ量が増加"
+          "simpleDesc": "技能<noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         },
         {
           "abilityID": 93054,
-          "simpleDesc": "最終ダメージ量に比例して斬撃ダメージ"
+          "simpleDesc": "根据最終<color=#ffffff>傷害</color>量相應造成<color=#ffffff>斬撃</color><color=#ffffff>傷害</color>"
         }
       ]
     },
     {
       "id": 9306,
-      "name": "循環式無作為報酬装置",
-      "desc": "ターン開始時、(現在のターン数 + 現在の階層数)だけ[RailWayTwoGift]を得て、[RailWayTwoGift]効果に下記の効果からランダムに1種を適用 (最大15回)\n- 憤怒ダメージ量 +10%\n- 色欲ダメージ量 +10%\n- 怠惰ダメージ量 +10%\n- 暴食ダメージ量 +10%\n- 憂鬱ダメージ量 +10%\n- 傲慢ダメージ量 +10%\n- 嫉妬ダメージ量 +10%",
+      "name": "循環式随机奨励装置",
+      "desc": "<color=#7C5738>回合開始</color>時，獲得(当前回合数+当前階層数)層[RailWayTwoGift]，[RailWayTwoGift]效果随机适用于以下1種效果(最多15次)\n- 造成的<color=#FE0100>暴怒</color><color=#ffffff>傷害</color>+10%\n- 造成的<color=#FE6E00>色欲</color><color=#ffffff>傷害</color>+10%\n- 造成的<color=#FED233>怠惰</color><color=#ffffff>傷害</color>+10%\n- 造成的<color=#A6FE00>暴食</color><color=#ffffff>傷害</color>+10%\n- 造成的<color=#1BC7F0>憂郁</color><color=#ffffff>傷害</color>+10%\n- 造成的<color=#044ED6>傲慢</color><color=#ffffff>傷害</color>+10%\n- 造成的<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color>+10%",
       "simpleDesc": [
         {
           "abilityID": 9306,
-          "simpleDesc": "[RailWayTwoGift]を得る"
+          "simpleDesc": "獲得[RailWayTwoGift]"
         }
       ]
     },
     {
       "id": 9307,
-      "name": "桃色の花びらを舞わせていた幻想体の卵",
-      "desc": "編成順が最も早い味方の攻撃的中時、[AlriuneGift]を持つ対象がいなければ、当該対象に[AlriuneGift]を付与 (1ターンにつき1回、集中戦闘の場合は部位で判定)\n- [AlriuneGift]が付与された対象に使用する当該味方の基本攻撃スキルの最終威力 +1、与ダメージ量 +10%\n- [AlriuneGift]が付与された対象が死亡すると、[AlriuneGift]を除去した後、ランダムな敵1名に1～500の暴食ダメージを3回与える (1ターンにつき1回、集中戦闘の場合は部位破壊・摘出時にも発動)",
+      "name": "粉紅花瓣紛飛的異想体卵",
+      "desc": "最先編入的<color=#ffffff>友方単位</color>攻撃命中時，若没有<color=#ffffff>目標</color>帯有[AlriuneGift]，則対該<color=#ffffff>目標</color>施加[AlriuneGift](<color=#7C5738>每回合</color>最多1次，若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n- 該<color=#ffffff>友方単位</color>対帯有[AlriuneGift]的<color=#ffffff>目標</color>使用的基礎攻撃技能的<color=#ffffff>最終威力</color>+1，造成的<color=#ffffff>傷害</color>+10%\n- 帯有[AlriuneGift]的<color=#ffffff>目標</color>陣亡時，解除其[AlriuneGift]并随机対1名<color=#ffffff>敵方単位</color>造成1~500点<color=#A6FE00>暴食</color><color=#ffffff>傷害</color>3次(<color=#7C5738>每回合</color>最多1次，若是<color=#ffffff>集中遭遇戦</color>，則在<color=#ffffff>部位</color>被破坏或截除時触発)",
       "simpleDesc": [
         {
           "abilityID": 9307,
-          "simpleDesc": "[AlriuneGift]を付与"
+          "simpleDesc": "施加[AlriuneGift]"
         },
         {
           "abilityID": 93071,
-          "simpleDesc": "最終威力、ダメージ量が増加"
+          "simpleDesc": "<color=#ffffff>最終威力</color>与<noparse>造成的<color=#ffffff>傷害</color>増加</noparse>"
         },
         {
           "abilityID": 93072,
-          "simpleDesc": "ランダムな敵に暴食ダメージ"
+          "simpleDesc": "随机対<color=#ffffff>敵方単位</color>造成<color=#A6FE00>暴食</color><color=#ffffff>傷害</color>"
         }
       ]
     }

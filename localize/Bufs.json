@@ -2483,7 +2483,7 @@
     {
       "id": "BurstPoison",
       "name": "咒殺【劇毒】",
-      "desc": "- 基礎値：5\n- 因受到<color=#ffffff>目標</color>的<color=#ffffff>暴撃</color>攻撃而触発<color=#ffffff>自身</color>的破裂 時，使本效果的層数減少1層\n- 因該效果減少層数時，対<color=#ffffff>自身</color>施加1層攻撃等級降低 或1層防御等級降低 (<color=#7C5738>每回合</color>最多3次)\n因該效果減少層数時，若本效果層数降至0層，則受到相当于<color=#ffffff>自身</color>破裂 強度的<color=#A6FE00>暴食</color><color=#ffffff>傷害</color>\n※帯有本效果時，本效果層数不会額外獲得",
+      "desc": "- 基礎値：5\n- 咒殺\n- 因受到<color=#ffffff>目標</color>的<color=#ffffff>暴撃</color>攻撃而触発<color=#ffffff>自身</color>的破裂 時，使本效果的層数減少1層\n- 因該效果減少層数時，対<color=#ffffff>自身</color>施加1層攻撃等級降低 或1層防御等級降低 (<color=#7C5738>每回合</color>最多3次)\n- 因該效果減少層数時，若本效果層数降至0層，則受到相当于<color=#ffffff>自身</color>破裂 強度的<color=#A6FE00>暴食</color><color=#ffffff>傷害</color>\n※帯有本效果時，本效果層数不会額外獲得",
       "summary": "",
       "undefined": "-"
     },
@@ -2735,7 +2735,7 @@
     {
       "id": "HeishouComboCountHonglu",
       "name": "黑獣丸染",
-      "desc": "- 最大値：11\n- 根据進行連携的黑獣，使鴻园的君主 鴻璐獲得強化\n- 強化效果可畳加\n\n· 黑獣 - 卯 魁首 浮士德：使<color=#ffffff>自身</color>受到来自技能的<color=#ffffff>傷害</color>-5%\n· 黑獣 - 卯 良秀：若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+5%\n· 黑獣 - 卯 奥提斯：単方面攻撃命中時，対<color=#ffffff>目標</color>施加1層破裂 (<color=#7C5738>每回合</color>最多1次)\n· 黑獣 - 巳 羅佳：<color=#ffffff>暴撃</color>命中時，使<color=#ffffff>目標</color>増加1級破裂 強度(<color=#7C5738>每回合</color>最多3次)\n· 黑獣 - 巳 格里高尓：造成破裂 <color=#ffffff>傷害</color>時，使<color=#ffffff>自身</color>獲得1層呼吸法 (<color=#7C5738>每回合</color>最多1次)",
+      "desc": "- 最大値：11\n- 根据進行連携的黑獣，使鴻园的君主 鴻璐獲得強化，強化效果可畳加",
       "summary": "",
       "undefined": "-"
     },
@@ -4627,6 +4627,7 @@
     {
       "id": "GoldBuffet",
       "name": "黄金寿衣",
+      "excludeAutoLink": true,
       "desc": "- 最大値：1\n- 防御等級+3\n- 本場戦斗中<color=#ffffff>自身</color>首次陷入混乱時，<color=#7C5738>回合結束</color>時解除<color=#ffffff>自身</color>的混乱(不包括強制混乱，每場戦斗最多1次)",
       "summary": ""
     },
@@ -4634,29 +4635,29 @@
       "id": "SnakeHeatMeursault",
       "name": "伯巳暗夜",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 20\n- 数値10につき攻撃レベル +1\n- 1ターンにつき最大10まで獲得できる",
+      "desc": "- 最大値：20\n- 每帯有10層本效果，使<color=#ffffff>自身</color>攻撃等級+1\n- <color=#7C5738>每回合</color>最多獲得10層本效果",
       "summary": ""
     },
     {
       "id": "SnakePoison",
-      "name": "巳毒",
+      "name": "蛇毒",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 2\n- マッチ威力 -1\n- 攻撃レベル -1\n- 防御レベル -1\n- ターン終了時に1減少",
+      "desc": "- 最大値：2\n- <color=#ffffff>拼点威力</color>-1\n- 攻撃等級-1\n- 防御等級-1\n- <color=#7C5738>回合結束</color>時，本效果的層数減少1層",
       "summary": ""
     },
     {
       "id": "YesdragonBlood",
-      "name": "汚血涙",
+      "name": "汚血泪",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 10\n- 破裂威力または回数を付与する基本スキルによる被ダメージ量 +(数値)%\n- ターン終了時に1減少",
+      "desc": "- 最大値：2\n- 受到来自増加破裂 強度或施加破裂 層数的基礎技能<color=#ffffff>傷害</color>+(本效果層数)%\n- <color=#7C5738>回合結束</color>時，本效果的層数減少1層",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "YesdragonHarpoon",
-      "name": "埋花櫼 - 春",
+      "name": "葬花楔-春",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 1\n- 自分の操作パネルの最左端の基本攻撃スキルのコインが破壊不能コインになる\n- ターン開始時、攻撃レベル増加3、防御レベル減少3を得る\n- 死亡・退却時に除去\n\n- 今回のターンに体力が1未満になるダメージを受けると、そのターンの間、体力が1未満にならず、ダメージによる混乱状態を解除する。\n以降、そのターンの間はダメージによって混乱・死亡せず、そのターンの最後の順番に「汚血泣涙」E.G.Oの覚醒スキルを使用する。該当スキル終了時、埋花櫼 - 春を除去。\n\n- ターン終了時に体力が1未満になるダメージを受けた場合、次のターンに速度に応じて「汚血泣涙」E.G.Oの覚醒スキルを使用",
+      "desc": "- 最大値：1\n- 使儀表盤上<color=#ffffff>自身</color>位于最左側的基礎攻撃技能的所有硬幣轉化為不可摧毀的硬幣 \n- <color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得3層攻撃等級提升 并対<color=#ffffff>自身</color>施加3層防御等級降低 \n- 陣亡或撤退時解除本效果\n\n- 受到使<color=#ffffff>自身</color><color=#61DA61>体力</color>降至1点以下的<color=#ffffff>傷害</color>時，<color=#7C5738>本回合</color><color=#ffffff>自身</color><color=#61DA61>体力</color>不会低于1点，解除<color=#ffffff>自身</color>因受到<color=#ffffff>傷害</color>而陷入的混乱\n<color=#7C5738>本回合</color><color=#ffffff>自身</color>不会因<color=#ffffff>傷害</color>陷入混乱或陣亡，在該回合最后使用E.G.O覚醒技能“汚血泣泪”，該技能結束后解除葬花楔-春 \n\n- <color=#7C5738>回合結束</color>時受到使<color=#ffffff>自身</color><color=#61DA61>体力</color>降至1点以下的<color=#ffffff>傷害</color>時，<color=#7C5738>下回合</color>根据<color=#7C5737>速度値</color>使用E.G.O覚醒技能“汚血泣泪”",
       "summary": "",
       "undefined": "-"
     },
@@ -4664,15 +4665,15 @@
       "id": "YesdragonEnhance",
       "name": "龍取",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 2\n- 数値につき被ダメージ量 -5%\n\n- 自分が<東部>人格かつ<輔弼する者>人格なら、\n・基本攻撃スキルの最終威力 +1\n・数値が2なら、基本攻撃スキルによるダメージ量 +20%\n\n- 自分が<東部>人格かつ<統治する者>人格なら、\n・基本攻撃スキル使用時、自分の呼吸回数が1増加\n・基本攻撃スキルの最終威力 +(数値)\n・スキル3使用時、メインターゲットのマイナス効果2種につき最終威力 +(数値) (最大4)",
+      "desc": "- 最大値：2\n- 每帯有1層本效果，使<color=#ffffff>自身</color>受到的<color=#ffffff>傷害</color>-5%\n\n- 若<color=#ffffff>自身</color>為属于<東部>与<輔佐者>的人格\n· 使<color=#ffffff>自身</color>基礎攻撃技能的<color=#ffffff>最終威力</color>+1\n· 若本效果層数為2層，則使<color=#ffffff>自身</color>的基礎攻撃技能造成的<color=#ffffff>傷害</color>+20%\n\n- 若<color=#ffffff>自身</color>為属于<東部>与<統治者>的人格\n· 使用基礎攻撃技能時，使<color=#ffffff>自身</color>獲得1層呼吸法 \n· 使<color=#ffffff>自身</color>基礎攻撃技能的<color=#ffffff>最終威力</color>+(本效果層数)\n· 使用3技能時，主要<color=#ffffff>目標</color>每帯有2種負面状態，使該技能的<color=#ffffff>最終威力</color>+(本效果層数)(最多+4)",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "YesdragonEnhanceHead",
-      "name": "孑孑単身 - 君",
+      "name": "孑然一身-君",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 1\n- 体力が1未満になるダメージを受けると、そのターンの間、体力が1未満にならず、ダメージによる混乱状態を解除する (戦闘につき1回)\n・以降、そのターンの間はダメージによって混乱・死亡せず、そのターンの最後の順番に「汚血泣涙」E.G.Oの覚醒スキルを使用する\n・該当スキル終了時、体力を最大値の60%だけ回復した後、積雨を得る\n・ホンルの場合、「汚血泣涙 - 終」として発動し、該当スキル終了時に埋花櫼を除去\n・シンクレアの場合、該当スキル終了時に不許を除去\n・イシュメールの場合、該当スキル終了時に埋花櫼 - 春を除去\n・自分に埋花櫼、埋花櫼 - 春がある場合、この効果が先に発動する\n・この効果で発動したE.G.OはE.G.O資源を消耗しない\n\n- 汚血泣涙E.G.Oに以下の効果を適用\n・ダメージ量 +30%\n・攻撃開始前、当該スキルの攻撃加重値に対して攻撃対象数が1少ないごとに、ダメージ量 +10%",
+      "desc": "- 最大値：1\n- 受到使<color=#ffffff>自身</color><color=#61DA61>体力</color>降至1点以下的<color=#ffffff>傷害</color>時，<color=#7C5738>本回合</color><color=#ffffff>自身</color><color=#61DA61>体力</color>不会低于1点，解除<color=#ffffff>自身</color>因受到<color=#ffffff>傷害</color>而陷入的混乱(每場戦斗最多1次)\n· <color=#7C5738>本回合</color><color=#ffffff>自身</color>不会因<color=#ffffff>傷害</color>陷入混乱或陣亡，在該回合最后使用E.G.O覚醒技能“汚血泣泪”\n· 該技能結束后，使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限60%的<color=#61DA61>体力</color>，并使<color=#ffffff>自身</color>獲得積雨 \n· 若<color=#ffffff>自身</color>為鴻璐，則改為使用“汚血泣泪-終”，該技能結束后解除葬花楔 \n· 若<color=#ffffff>自身</color>為辛克莱，則該技能結束后解除不許 \n· 若<color=#ffffff>自身</color>為以實瑪利，則該技能結束后解除葬花楔-春 \n· <color=#ffffff>自身</color>帯有葬花楔 或葬花楔-春 時，本效果優先触発\n· 通過本效果使用的E.G.O技能不会消耗E.G.O資源\n\n- 使汚血泣泪E.G.O獲得以下效果\n· 造成的<color=#ffffff>傷害</color>+30%\n· 攻撃前，該技能的<color=#ffffff>攻撃容量</color>高于攻撃<color=#ffffff>目標</color>数時，每高于1点，使該技能造成的<color=#ffffff>傷害</color>+10%",
       "summary": "",
       "undefined": "-"
     },
@@ -4680,32 +4681,32 @@
       "id": "YesdragonBloodAlly",
       "name": "積雨",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 1\n- 基本攻撃スキル的中時、汚血涙1を付与 (1ターンにつき10回)",
+      "desc": "- 最大値：1\n- 基礎攻撃技能命中時，対<color=#ffffff>目標</color>施加1層汚血泪 (<color=#7C5738>每回合</color>最多10次)",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "DrunkAwakeningAlly",
-      "name": "精神覚醒[酔い]",
+      "name": "精神覚醒[醉意]",
       "excludeAutoLink": true,
-      "desc": "- メインターゲットへの基本攻撃スキルによるクリティカルダメージ量 +20%",
+      "desc": "- 使<color=#ffffff>自身</color>的基礎攻撃技能<color=#ffffff>暴撃</color>時対主要<color=#ffffff>目標</color>造成的<color=#ffffff>傷害</color>+20%",
       "summary": "",
       "undefined": "-",
-      "flavor": "酔いで何もかも揺らいで見えようと、落ちていく娘の姿だけは、いつも鮮明じゃな。"
+      "flavor": "縦使一切都在醉意里揺晃，唯独女儿墜落中的身姿，始終鮮明啊。"
     },
     {
       "id": "SamjaeGeombeop",
       "name": "浪浪剣法",
       "excludeAutoLink": true,
-      "desc": "- 攻撃レベル +2\n- 基本スキルのダメージ量 +(60÷コイン数)% (小数点切り捨て)\n- ターン終了時に消滅",
+      "desc": "- 使<color=#ffffff>自身</color>的攻撃等級+2\n- 使<color=#ffffff>自身</color>的基礎技能造成的<color=#ffffff>傷害</color>+(60/硬幣数)%(向下取整)\n- <color=#7C5738>回合結束</color>時，解除本效果",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "SipOfAlcoholAlly",
-      "name": "ひとくち(真)",
+      "name": "小酌（真）",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 12\n- この効果の数値が増加するとき、自分の呼吸回数が1増加\n- 戦闘終了時、(数値÷2)だけ自分の呼吸回数が増加 (最大4、小数点切り捨て)\n- ターン終了時、次のターンに(数値÷2)だけクイックを得る (最大3、小数点切り捨て)\n- ターン終了時、数値1につき自分の体力を最大値の1%だけ回復 (最大8%)",
+      "desc": "- 最大値：12\n- 本效果層数増加時，使<color=#ffffff>自身</color>獲得1層呼吸法 \n- <color=#7C5738>戦斗結束</color>時，使<color=#ffffff>自身</color>獲得(本效果層数/2)層呼吸法 (最多4層，向下取整)\n- <color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得(本效果層数/2)層迅捷 (最多3層，向下取整)\n- <color=#7C5738>回合結束</color>時，每帯有1層本效果，使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限1%的<color=#61DA61>体力</color>(最多8%)",
       "summary": "",
       "undefined": "-"
     },
@@ -4713,7 +4714,7 @@
       "id": "Paju",
       "name": "把酒",
       "excludeAutoLink": true,
-      "desc": "- 破裂効果による被ダメージ量 +10%\n- 破裂人格または呼吸人格からの被ダメージ量 +10%\n- ターン終了時に消滅",
+      "desc": "- 受到来自破裂 的<color=#ffffff>傷害</color>+10%\n- 受到来自破裂人格 或呼吸法人格 的<color=#ffffff>傷害</color>+10%\n- <color=#7C5738>回合結束</color>時，解除本效果",
       "summary": "",
       "undefined": "-"
     },
@@ -4721,7 +4722,7 @@
       "id": "Hoegwangbanjo",
       "name": "浪浪",
       "excludeAutoLink": true,
-      "desc": "- 「酔睡浪浪」使用時、該当スキルの攻撃終了時まで自分の体力が10未満にならない",
+      "desc": "- 使用“醉睡浪浪”時，直到該技能攻撃后，<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不会低于10点",
       "summary": "",
       "undefined": "-"
     }

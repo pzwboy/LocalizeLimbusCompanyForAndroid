@@ -32,215 +32,215 @@
     {
       "id": 160301,
       "name": "観察",
-      "desc": "ステージに初めて登場したとき、全ての敵へ[ObservedPerson]1を付与して\n[ObservedPerson]が適用された人員数だけ[Breath]威力を得て[Breath]回数が増加\n\nターン開始時、[ObservedPerson]を保有していない対象へ[ObservedPerson]1を付与\n\n対象の[ObservedPerson]10につき、スキルで付与する[Vibration]威力、[Vibration]回数の付与量 +1(最大3)"
+      "desc": "戦斗中首次登場時，対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>施加1層[ObservedPerson]\n根据被施加[ObservedPerson]的単位数，使<color=#ffffff>自身</color>増加相應的[Breath]強度并使<color=#ffffff>自身</color>獲得相應層数的[Breath]\n\n<color=#7C5738>回合開始</color>時，対未帯有[ObservedPerson]的<color=#ffffff>目標</color>施加1層[ObservedPerson]\n\n<color=#ffffff>目標</color>每帯有10層[ObservedPerson]，令<color=#ffffff>自身</color>技能増加的[Vibration]強度与施加的[Vibration]層数額外+1(最多+3)"
     },
     {
       "id": 160302,
-      "name": "適応",
-      "desc": "自分の攻撃スキル効果でダメージを与えるたび、[Breath]威力1を得る(1ターンにつき最大15)\n- 対象の[ObservedPerson]が15以上なら、[Breath]威力1を追加で得る\n\n囚人の攻撃スキル効果でダメージを受けるたび、[Breath]回数が1増加(1ターンにつき最大15)\n- 対象の[ObservedPerson]が15以上なら、[Breath]回数を1追加で得る\n\n<color=#ff9000><mark=#ff000040><b><u>ターン開始時、直前のターンに自分へ最も多いダメージを与えた囚人に[ResultReduction]3, [ObservedPerson]5を付与\n- 対象の[ObservedPerson]が30なら、代わりに[ResultReduction]5を付与</u></b></mark></color>"
+      "name": "适應",
+      "desc": "自身的攻撃技能效果造成傷害時，使自身増加1級[Breath]強度(每回合最多15次)\n- 若目標的[ObservedPerson]層数不低于15層，則使自身額外増加1級[Breath]強度\n\n受到罪人的技能效果造成的傷害時，使自身獲得1層[Breath](每回合最多15次)\n- 若目標的[ObservedPerson]層数不低于15層，則使自身額外獲得1層[Breath]\n\n<color=#ff9000><mark=#ff000040><b><u>回合開始時，対上回合対自身造成的傷害最高的罪人施加3層[ResultReduction]与5層[ObservedPerson]\n- 若目標帯有30層[ObservedPerson]，則改為施加5層[ResultReduction]</u></b></mark></color>"
     },
     {
       "id": 160303,
-      "name": "防衛機制",
-      "desc": "ターン開始時、<color=#ff9000><mark=#ff000040><b><u>失った体力の30%だけバリアを得る(体力最大値の25%を超えて得ることはない)</u></b></mark></color>\n- [Combustion]状態なら、([Combustion]回数 × 1.5)%だけバリア数値が大幅減少\n- バリアは[Burst]効果ダメージを100%分追加で受ける\n\nターン終了時にこの効果で得たバリアが破壊されたなら、破壊された回数に比例してこの戦闘の間、ターン開始時に[DefenseDown]1を得る(最大5)"
+      "name": "防御机制",
+      "desc": "回合開始時，<color=#ff9000><mark=#ff000040><b><u>使自身獲得自身已失去体力30%的護盾(不超過体力上限的25%)</u></b></mark></color>\n- 若自身帯有[Combustion]，則使自身減少(自身的[Combustion]層数×1.5)%的護盾\n- 護盾受到的[Burst]傷害+100%\n\n回合結束時，若通過本效果獲得的護盾被破坏，則根据被破坏次数，按比例在本場戦斗回合開始時対自身施加1層[DefenseDown](最多5層)"
     },
     {
       "id": 160304,
-      "name": "確証バイアス",
-      "desc": "ターン終了時、<color=#ff9000><mark=#ff000040><b><u>囚人の精神力を10だけ奪う</u></b></mark></color>(最大3名。精神力が高い順に適用、同じ対象に重複して適用されない)\n(ホーエンハイムがパニック状態のときは発動しない)\n\n<color=#ff9000><mark=#ff000040><b><u>自分の精神力が15未満に下がらない</u></b></mark></color>"
+      "name": "驗証偏差",
+      "desc": "回合結束時，<color=#ff9000><mark=#ff000040><b><u>奪取罪人10点理智値</u></b></mark></color>(最多3名，按理智値由高到低順序适用，不会対同一目標重復生效)\n(霍恩海姆陷入恐慌時不生效)\n\n<color=#ff9000><mark=#ff000040><b><u>自身的理智値不会低于15点</u></b></mark></color>"
     },
     {
       "id": 160305,
-      "name": "仮説成立",
-      "desc": "3ターン目になるとパターンが変更され、強力なスキルを使用する準備を始める。\n以降はターン終了時に[Breath]回数が30以上になったとき、上記の効果が発動\n\n強力なスキルを準備している間、体力ダメージを受けなければ該当スキルの破壊力が大幅に増加する(バリアへのダメージは除く)"
+      "name": "假説成立",
+      "desc": "第3回合改変<color=#ffffff>自身</color>模式并准備使用強力技能\n后續回合中，若<color=#7C5738>回合結束</color>時<color=#ffffff>自身</color>的[Breath]層数不低于30層，則重復触発以上效果\n\n准備使用強力技能時，若<color=#ffffff>自身</color>未受到<color=#61DA61>体力</color><color=#ffffff>傷害</color>，則大幅強化該技能(不包括<color=#81BBE8>護盾</color><color=#61DA61>体力</color>受到的<color=#ffffff>傷害</color>)"
     },
     {
       "id": 160306,
-      "name": "不適応",
-      "desc": "選択肢によって弱化された場合、「適応」パッシブが以下の効果に変更されて適用される\n\n自分の攻撃スキル効果でダメージを与えるたび、[Breath]威力1を得る(1ターンにつき最大15)\n- 対象の[ObservedPerson]が15以上なら、対象の[ObservedPerson]を3減少させる代わりに[Breath]威力1を追加で得る\n\n囚人の攻撃スキル効果でダメージを受けるたび、[Breath]回数が1増加(1ターンにつき最大15)\n- 対象の[ObservedPerson]が15以上なら、対象の[ObservedPerson]を3減少させる代わりに[Breath]回数を1追加で得る\n\nクリティカルダメージ量が増減しない"
+      "name": "不适應",
+      "desc": "因選擇的事件效果而弱化時，被動“适應”改為以下效果\n\n<color=#ffffff>自身</color>的攻撃技能效果造成<color=#ffffff>傷害</color>時，使<color=#ffffff>自身</color>増加1級[Breath]強度(<color=#7C5738>每回合</color>最多15次)\n- 若<color=#ffffff>目標</color>的[ObservedPerson]層数不低于15層，則使<color=#ffffff>自身</color>額外増加1級[Breath]強度并使<color=#ffffff>目標</color>的[ObservedPerson]層数減少3層\n\n受到罪人的技能效果造成的<color=#ffffff>傷害</color>時，使<color=#ffffff>自身</color>獲得1層[Breath](<color=#7C5738>每回合</color>最多15次)\n- 若<color=#ffffff>目標</color>的[ObservedPerson]層数不低于15層，則使<color=#ffffff>自身</color>額外獲得1層[Breath]并使<color=#ffffff>目標</color>的[ObservedPerson]層数減少3層\n\n<color=#ffffff>暴撃</color>時造成的<color=#ffffff>傷害</color>不会増減"
     },
     {
       "id": 160307,
-      "name": "粗雑な防衛機制",
-      "desc": "選択肢によって弱化された場合、「防衛機制」パッシブが以下の効果に変更されて適用される\n\nターン開始時、失った体力の15%だけバリアを得る(体力最大値の5%を超えて得ることはない)\n- [Combustion]状態なら、([Combustion]回数 × 2)%だけバリア数値が大幅減少\n- バリアは[Burst]効果ダメージを150%だけ追加で受ける\n\nターン終了時にこの効果で得たバリアが破壊されたなら、破壊された回数に比例してこの戦闘の間、ターン開始時に[DefenseDown]2を得る(最大10)"
+      "name": "簡陋的防御机制",
+      "desc": "因選擇的事件效果而弱化時，被動“防御机制”改為以下效果\n\n<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得<color=#ffffff>自身</color>已失去<color=#61DA61>体力</color>15%的<color=#81BBE8>護盾</color>(不超過<color=#61DA61>体力</color>上限的5%)\n- 若<color=#ffffff>自身</color>帯有[Combustion]，則使<color=#ffffff>自身</color>減少(<color=#ffffff>自身</color>的[Combustion]層数×2)%的<color=#81BBE8>護盾</color>\n- <color=#81BBE8>護盾</color>受到的[Burst]<color=#ffffff>傷害</color>+150%\n\n<color=#7C5738>回合結束</color>時，若通過本效果獲得的<color=#81BBE8>護盾</color>被破坏，則根据被破坏次数，按比例在本場戦斗<color=#7C5738>回合開始</color>時対<color=#ffffff>自身</color>施加2層[DefenseDown](最多10層)"
     },
     {
       "id": 160308,
-      "name": "自己疑心",
-      "desc": "選択肢によって弱化された場合、「確証バイアス」パッシブが以下の効果に変更されて適用される\n\nターン開始時、<color=#ff9000><mark=#ff000040><b><u>[Vulnerable]3を得て</u></b></mark></color>自分の精神力が15減少\nターン終了時、自分より精神力が高い対象の精神力を5だけ奪う(最大3名。精神力が高い順に適用、同じ対象に重複して適用されない)\n(ホーエンハイムがパニック状態のときは発動しない)"
+      "name": "自我懐疑",
+      "desc": "因選擇的事件效果而弱化時，被動“驗証偏差”改為以下效果\n\n回合開始時，<color=#ff9000><mark=#ff000040><b><u>対自身施加3層[Vulnerable]</u></b></mark></color>并使自身失去15点理智値\n回合結束時，奪取理智値高于自身的目標的5点理智値(最多3名，按理智値由高到低順序适用，不会対同一目標重復生效)\n(霍恩海姆陷入恐慌時不生效)"
     },
     {
       "id": 160309,
-      "name": "適応",
-      "desc": "自分の攻撃スキル効果でダメージを与えるたび、[Breath]威力1を得る(1ターンにつき最大15)\n- 対象の[ObservedPerson]が15以上なら、[Breath]威力1を追加で得る\n\n囚人の攻撃スキル効果でダメージを受けるたび、[Breath]回数が1増加(1ターンにつき最大15)\n- 対象の[ObservedPerson]が15以上なら、[Breath]回数を1追加で得る\n\n<color=#ff9000><mark=#ff000040><b><u>ターン開始時、直前のターンに自分へ最も多いダメージを与えた囚人に[ResultReduction]3, [ObservedPerson]5を付与\n- 対象の[ObservedPerson]が30なら、代わりに[ResultReduction]5を付与</u></b></mark></color>"
+      "name": "适應",
+      "desc": "自身的攻撃技能效果造成傷害時，使自身増加1級[Breath]強度(每回合最多15次)\n- 若目標的[ObservedPerson]層数不低于15層，則使自身額外増加1級[Breath]強度\n\n受到罪人的技能效果造成的傷害時，使自身獲得1層[Breath](每回合最多15次)\n- 若目標的[ObservedPerson]層数不低于15層，則使自身額外獲得1層[Breath]\n\n<color=#ff9000><mark=#ff000040><b><u>回合開始時，対上回合対自身造成的傷害最高的罪人施加3層[ResultReduction]与5層[ObservedPerson]\n- 若目標帯有30層[ObservedPerson]，則改為施加5層[ResultReduction]</u></b></mark></color>"
     },
     {
       "id": 160310,
-      "name": "防衛機制",
-      "desc": "ターン開始時、<color=#ff9000><mark=#ff000040><b><u>失った体力の30%だけバリアを得る(体力最大値の25%を超えて得ることはない)</u></b></mark></color>\n- [Combustion]状態なら、([Combustion]回数 × 1.5)%だけバリア数値が大幅減少\n- バリアは[Burst]効果ダメージを100%分追加で受ける\n\nターン終了時にこの効果で得たバリアが破壊されたなら、破壊された回数に比例してこの戦闘の間、ターン開始時に[DefenseDown]1を得る(最大5)"
+      "name": "防御机制",
+      "desc": "回合開始時，<color=#ff9000><mark=#ff000040><b><u>使自身獲得自身已失去体力30%的護盾(不超過体力上限的25%)</u></b></mark></color>\n- 若自身帯有[Combustion]，則使自身減少(自身的[Combustion]層数×1.5)%的護盾\n- 護盾受到的[Burst]傷害+100%\n\n回合結束時，若通過本效果獲得的護盾被破坏，則根据被破坏次数，按比例在本場戦斗回合開始時対自身施加1層[DefenseDown](最多5層)"
     },
     {
       "id": 160311,
-      "name": "不適応",
-      "desc": "選択肢によって弱化された場合、「適応」パッシブが以下の効果に変更されて適用される\n\n自分の攻撃スキル効果でダメージを与えるたび、[Breath]威力1を得る(1ターンにつき最大15)\n- 対象の[ObservedPerson]が15以上なら、対象の[ObservedPerson]を3減少させる代わりに[Breath]威力1を追加で得る\n\n囚人の攻撃スキル効果でダメージを受けるたび、[Breath]回数が1増加(1ターンにつき最大15)\n- 対象の[ObservedPerson]が15以上なら、対象の[ObservedPerson]を3減少させる代わりに[Breath]回数を1追加で得る\n\nクリティカルダメージ量が増減しない"
+      "name": "不适應",
+      "desc": "因選擇的事件效果而弱化時，被動“适應”改為以下效果\n\n<color=#ffffff>自身</color>的攻撃技能效果造成<color=#ffffff>傷害</color>時，使<color=#ffffff>自身</color>増加1級[Breath]強度(<color=#7C5738>每回合</color>最多15次)\n- 若<color=#ffffff>目標</color>的[ObservedPerson]層数不低于15層，則使<color=#ffffff>自身</color>額外増加1級[Breath]強度并使<color=#ffffff>目標</color>的[ObservedPerson]層数減少3層\n\n受到罪人的技能效果造成的<color=#ffffff>傷害</color>時，使<color=#ffffff>自身</color>獲得1層[Breath](<color=#7C5738>每回合</color>最多15次)\n- 若<color=#ffffff>目標</color>的[ObservedPerson]層数不低于15層，則使<color=#ffffff>自身</color>額外獲得1層[Breath]并使<color=#ffffff>目標</color>的[ObservedPerson]層数減少3層\n\n<color=#ffffff>暴撃</color>時造成的<color=#ffffff>傷害</color>不会増減"
     },
     {
       "id": 160312,
-      "name": "パニック変更不可",
-      "desc": "[PanicChangeLock]効果が適用され、ターン終了時にパニック状態なら精神力が45に変更される"
+      "name": "固定恐慌",
+      "desc": "适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点"
     },
     {
       "id": 160601,
-      "name": "おにごっこ始めるよ",
-      "desc": "ターン開始時、戦場に[TagGameBuff]がなければ、以下の優先順位に従って嫉妬大罪1/2/3名に[TagGameBuff]3を付与 (効果が発動するたびに[TagGameBuff]を付与する人数が増加。同じ順位内ではランダムに適用)\n  ・1位：ムルソー、ドンキホーテ、シンクレア\n  ・2位：ヒースクリフ、イシュメール\n  ・3位：ウーティス\n\n<color=#ff9000><mark=#ff000040><b><u>[TagGameBuff]の嫉妬大罪が生きている状態で[TagGameBuff]が消滅すると</u></b></mark></color>、下記の効果が発動\n- 全囚人がそれぞれ体力最大値の40%だけ体力ダメージを受ける (この効果で混乱・死亡可能)\n- 侵蝕/パニックになれるランダムな囚人1名の精神力が-45に強制的に変更される\n\n[TagGameBuff]の嫉妬大罪が囚人によって死亡したなら、倒した囚人はこの戦闘の間[ResultEnhancement]1を得る (スキルにつき1回、この効果は累積する)"
+      "name": "鬼抓人開始咯",
+      "desc": "回合開始時，若場上不存在[TagGameBuff]，則根据優先級使1/2/3名嫉炉罪種獲得3層[TagGameBuff](每次触発效果時，獲得[TagGameBuff]的人数増加，同一優先級内随机适用)\n· 第1優先級：默尓索，堂吉訶德，辛克莱\n· 第2優先級：希斯克利夫，以實瑪利\n· 第3優先級：奥提斯\n\n<color=#ff9000><mark=#ff000040><b><u>若帯有[TagGameBuff]的嫉炉罪種存活時解除了[TagGameBuff]</u></b></mark></color>，則触発以下效果\n- 全体罪人受到其体力上限40%的固定体力傷害(可能因該效果而陷入混乱或陣亡)\n- 随机強制使可侵蝕或陷入恐慌的1名罪人的理智値変為-45点\n\n若帯有[TagGameBuff]的嫉炉罪種被罪人撃殺，則使該罪人在本場戦斗期間獲得1層[ResultEnhancement](每个技能最多1次，該效果可畳加)"
     },
     {
       "id": 160602,
-      "name": "あそんで？あそんで？あそんで？",
-      "desc": "ターン終了時に生きている味方が自分だけか、本体体力が50%以下なら、次のターンに「永遠にいっしょにあそぼ<noparse>～</noparse>！」を使用する (戦闘につき1回発動)"
+      "name": "来玩麼？来玩麼？来玩麼？",
+      "desc": "<color=#7C5738>回合結束</color>時，若存活的<color=#ffffff>友方単位</color>僅剩<color=#ffffff>自身</color>或<color=#ffffff>自身</color>本体<color=#61DA61>体力</color>不高于50%，則<color=#7C5738>下回合</color>使用“永遠一起玩叭~！”(每場戦斗最多1次)"
     },
     {
       "id": 160603,
-      "name": "終わってしまった遊び",
-      "desc": "ターン開始時、人形部位が<color=#ff9000><mark=#ff000040><b><u>自分を除いた嫉妬大罪の数だけ[Protection]を得る</u></b></mark></color>\n\n人形部位が破壊されると、あそんで？と残った嫉妬大罪が死亡する"
+      "name": "已然結束的游戯",
+      "desc": "回合開始時，使玩偶部位<color=#ff9000><mark=#ff000040><b><u>獲得層数相当于除自身外的嫉炉罪種数的[Protection]</u></b></mark></color>\n\n玩偶部位被破坏時，玩麼？与剩余的嫉炉罪種陣亡"
     },
     {
       "id": 160604,
-      "name": "お気に入りのぬいぐるみ",
-      "desc": "<color=#ff9000><mark=#ff000040><b><u>胴体部位が受ける体力ダメージは0に固定される</u></b></mark></color>"
+      "name": "珍愛的玩偶",
+      "desc": "<color=#ff9000><mark=#ff000040><b><u>躯干部位受到的体力傷害固定為0点</u></b></mark></color>"
     },
     {
       "id": 160701,
-      "name": "抑制された力",
-      "desc": "ステージ登場時、[MiddleFingerLeashBuff]を得る"
+      "name": "被抑制的力量",
+      "desc": "在戦斗中登場時，対<color=#ffffff>自身</color>施加[MiddleFingerLeashBuff]"
     },
     {
       "id": 162101,
-      "name": "一櫼之命",
-      "desc": "ステージ開始時、[YesdragonSelfRefraction]3を得る\nターン終了時、次のターンに[YesdragonSelfRefraction]1を得る\n「震怒」パッシブが発動するたびに得る[YesdragonSelfRefraction]が1ずつ増加"
+      "name": "一楔之命",
+      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>獲得3層[YesdragonSelfRefraction]\n<color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[YesdragonSelfRefraction]\n每当被動效果“震怒”触発時，令<color=#ffffff>自身</color>通過該效果獲得的[YesdragonSelfRefraction]額外+1層"
     },
     {
       "id": 162102,
       "name": "震怒",
-      "desc": "逆鱗部位が自分をメインターゲットにしたスキルダメージのみを受け、それ以外のダメージを受けない\n逆鱗部位が被撃時、次のターンにスキルスロットから逆鱗部位が消えて「逆鱗之禍」スキルで消耗した[YesdragonSelfRefraction]数値1につき[AttackUp]1, [DefenseDown]1を得る"
+      "desc": "逆鱗<color=#ffffff>部位</color>僅受到以<color=#ffffff>自身</color>為主要<color=#ffffff>目標</color>的技能的<color=#ffffff>傷害</color>，而不会受到其他<color=#ffffff>傷害</color>\n逆鱗<color=#ffffff>部位</color>受到攻撃時，<color=#7C5738>下回合</color>从<color=#ffffff>行動槽</color>中移除逆鱗<color=#ffffff>部位</color>，且每通過技能“逆鱗之禍”消耗1層[YesdragonSelfRefraction]，使<color=#ffffff>自身</color>獲得1層[AttackUp]并対<color=#ffffff>自身</color>施加1層[DefenseDown]"
     },
     {
       "id": 162104,
-      "name": "龍の鱗",
-      "desc": "[Agility]と[Binding]の影響を受けない。\n[Combustion]・[Laceration]・[Vibration]・[Burst]・[Sinking]による体力ダメージ・混乱区間前進量 -50%"
+      "name": "龍鱗",
+      "desc": "不受[Agility]与[Binding]影響\n受到[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]的<color=#61DA61>体力</color><color=#ffffff>傷害</color>与<color=#ffffff>混乱閾値</color>前移量-50%"
     },
     {
       "id": 162105,
-      "name": "昇れぬ天",
-      "desc": "ステージ開始時、頭部位が体力最大値の100%だけバリアを得る\nターン終了時にバリアが消えない\nバリアが破壊されたならフェーズが変更される"
+      "name": "不可升入之天",
+      "desc": "<color=#7C5737>関峠開始</color>時，頭部<color=#ffffff>部位</color>獲得<color=#61DA61>体力</color>上限100%的<color=#81BBE8>護盾</color>\n<color=#7C5738>回合結束</color>時不会失去<color=#81BBE8>護盾</color>\n<color=#81BBE8>護盾</color>被破坏時，進入下一階段"
     },
     {
       "id": 162201,
-      "name": "穢された身体",
-      "desc": "全部位が部位破壊可能および摘出不能状態に変更される\n破壊された部位は3ターン後に体力最大値の30%で<noparse>再生</noparse>"
+      "name": "汚穢之躯",
+      "desc": "所有<color=#ffffff>部位</color>変為可破坏和不可截除状態\n被破坏的<color=#ffffff>部位</color>3回合后以<color=#61DA61>体力</color>上限30%的<color=#61DA61>体力</color><noparse>再生</noparse>"
     },
     {
       "id": 162202,
-      "name": "一櫼之命",
-      "desc": "<noparse>埋花櫼</noparse>部位が破壊されていない間は、死亡しない"
+      "name": "一楔之命",
+      "desc": "<noparse>葬花楔</noparse><color=#ffffff>部位</color>未被破坏時，<color=#ffffff>自身</color>不会陣亡"
     },
     {
       "id": 162203,
-      "name": "壊れた鱗",
-      "desc": "逆鱗部位が破壊されると、「震怒」パッシブが発動せず、全部位が[DefenseDown]6を得る\n逆鱗部位が破壊されている間、ターン開始時に全部位が[AttackUp]3, [DefenseDown]6を得る"
+      "name": "損坏的鱗",
+      "desc": "逆鱗<color=#ffffff>部位</color>被破坏時，被動效果“震怒”不会触発，并対所有<color=#ffffff>部位</color>施加6層[DefenseDown]\n逆鱗<color=#ffffff>部位</color>被破坏期間，<color=#7C5738>回合開始</color>時使所有<color=#ffffff>部位</color>獲得3層[AttackUp]并対所有<color=#ffffff>部位</color>施加6層[DefenseDown]"
     },
     {
       "id": 162204,
-      "name": "破壊された頭",
-      "desc": "頭部位が破壊されている間、毎ターン全部位に[Vulnerable]2を付与"
+      "name": "受損的頭",
+      "desc": "頭部<color=#ffffff>部位</color>被破坏時，<color=#7C5738>每回合</color>対所有<color=#ffffff>部位</color>施加2層[Vulnerable]"
     },
     {
       "id": 162207,
-      "name": "梅花満開",
-      "desc": "ステージ開始時、[YesdragonSelfRefraction]3を得る\nターン終了時、次のターンに[YesdragonSelfRefraction]1を得る\n「震怒」パッシブが発動するたびに得る[YesdragonSelfRefraction]が1ずつ増加\n- 逆鱗部位が再生すると、追加数値が初期化される"
+      "name": "梅花盛開",
+      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>獲得3層[YesdragonSelfRefraction]\n<color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[YesdragonSelfRefraction]\n每当被動效果“震怒”触発時，令<color=#ffffff>自身</color>通過該效果獲得的[YesdragonSelfRefraction]額外+1層\n- 逆鱗<color=#ffffff>部位</color>再生時，重置額外獲得的[YesdragonSelfRefraction]層数"
     },
     {
       "id": 162208,
       "name": "震怒",
-      "desc": "逆鱗部位が自分をメインターゲットにしたスキルダメージのみを受け、それ以外のダメージを受けない\n逆鱗部位が被撃時、次のターンにスキルスロットから逆鱗部位が消えて「逆鱗之禍」スキルで消耗した[YesdragonSelfRefraction]数値1につき[AttackUp]1, [DefenseDown]1を得る"
+      "desc": "逆鱗<color=#ffffff>部位</color>僅受到以<color=#ffffff>自身</color>為主要<color=#ffffff>目標</color>的技能的<color=#ffffff>傷害</color>，而不会受到其他<color=#ffffff>傷害</color>\n逆鱗<color=#ffffff>部位</color>受到攻撃時，<color=#7C5738>下回合</color>从<color=#ffffff>行動槽</color>中移除逆鱗<color=#ffffff>部位</color>，且每通過技能“逆鱗之禍”消耗1層[YesdragonSelfRefraction]，使<color=#ffffff>自身</color>獲得1層[AttackUp]并対<color=#ffffff>自身</color>施加1層[DefenseDown]"
     },
     {
       "id": 162301,
-      "name": "龍脈",
-      "desc": "ターン開始時、本体の体力最大値の300%だけバリアを得る\n- 攻撃スキル装着時、当該パッシブ効果が発動しない\nターン開始時に混乱状態なら、混乱を解除"
+      "name": "龍脉",
+      "desc": "<color=#7C5738>回合開始</color>時，獲得本体<color=#61DA61>体力</color>上限300%的<color=#81BBE8>護盾</color>\n- 該效果在装備攻撃技能時不触発\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>陷入混乱，則解除<color=#ffffff>自身</color>的混乱"
     },
     {
       "id": 162302,
-      "name": "流れ出る龍脈",
-      "desc": "被撃時、次のターンに攻撃者へ[YesdragonPower]を付与\n\n死亡したら全囚人に即[YesdragonPower]を付与"
+      "name": "流溢的龍脉",
+      "desc": "受到攻撃時，<color=#7C5738>下回合</color>使攻撃者獲得[YesdragonPower]\n\n<color=#ffffff>自身</color>陣亡時，立即使<color=#ffffff>全体</color>罪人獲得[YesdragonPower]"
     },
     {
       "id": 162303,
       "name": "回光返照",
-      "desc": "このターンに体力が0になるダメージを受ければ、このターンの間体力が1未満にならず、ダメージによる混乱状態を解除\n以降、そのターンのあいだダメージによって混乱したり死亡したりせず、そのターンの最後の順番に「自穿滅汚」スキルを使用する。"
+      "desc": "受到使<color=#ffffff>自身</color><color=#61DA61>体力</color>降至0点的<color=#ffffff>傷害</color>時，<color=#7C5738>本回合</color><color=#ffffff>自身</color><color=#61DA61>体力</color>不会低于1点，解除<color=#ffffff>自身</color>因受到<color=#ffffff>傷害</color>而陷入的混乱\n該回合<color=#ffffff>自身</color>不会因受到<color=#ffffff>傷害</color>陷入混乱或陣亡，并在該回合最后使用技能“自穿滅汚”"
     },
     {
       "id": 162304,
-      "name": "孤高たる精気",
-      "desc": "このユニットは回復と援護防御を受けない\n自分をメインターゲットにしたスキルのダメージのみを受け、それ以外のダメージを受けない。"
+      "name": "孤高的精气",
+      "desc": "<color=#ffffff>自身</color>不会成為恢復或援護防御效果的<color=#ffffff>目標</color>\n僅受到以<color=#ffffff>自身</color>為主要<color=#ffffff>目標</color>的技能的<color=#ffffff>傷害</color>，而不会受到其他<color=#ffffff>傷害</color>"
     },
     {
       "id": 162306,
-      "name": "屈折された出口",
-      "desc": "退却不能"
+      "name": "折射的出口",
+      "desc": "无法撤退"
     },
     {
       "id": 162401,
       "name": "物帰原主",
-      "desc": "応龍のスキル「落雷」で被撃時、即死し、応龍に[YesdragonSelfRefraction]1を付与"
+      "desc": "被應龍的技能“落雷”命中時，<color=#ffffff>自身</color>立即陣亡并使應龍獲得1層[YesdragonSelfRefraction]"
     },
     {
       "id": 163501,
-      "name": "土で作られた人形",
-      "desc": "ステージ開始時、体力を全快する\n\n本体と部位が[Combustion]、[Laceration]によるダメージを受けない",
-      "flavor": "陶器のような肌は、土から生まれた。"
+      "name": "由土塑造的人偶",
+      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color><color=#61DA61>体力</color>恢復至上限\n\n本体与<color=#ffffff>部位</color>不会受到[Combustion]与[Laceration]<color=#ffffff>傷害</color>",
+      "flavor": "陶瓷般的肌膚由土而生。"
     },
     {
       "id": 163502,
-      "name": "枯れない花",
-      "desc": "戦闘開始時、[AlriunePetal]1を得る\n\n自分が混乱すると、\n- 次のターンに[Vulnerable]2を得る\n- 囚人および助力者の精神力を20回復\n- 混乱から回復したターンの開始時、[AlriunePetal]を1に初期化\n\nターン開始時、[FlowerLaurelWreathMirror]を保有する敵がいなければ、<color=#ff6000><mark color=#ff000040><b><u>「良い香りのする月桂<noparse>冠</noparse>」をセット</color></mark></b></u>\n- 「土へ還ろうとする願いを抱いて」をセットした場合は、次のターンにセット\n\n<color=#ff6000><mark color=#ff000040><b><u>[FlowerLaurelWreathMirror]効果を保有しない敵からのスキル被ダメージ量 -50%</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>[FlowerLaurelWreathMirror]効果を保有する敵からのスキル被ダメージ量 +150%</color></mark></b></u>",
-      "flavor": "花は枯れる。そして、再び咲く。"
+      "name": "不凋花",
+      "desc": "戦斗開始時，使自身獲得1層[AlriunePetal]\n\n若自身陷入混乱，則\n- 下回合対自身施加2層[Vulnerable]\n- 使罪人与援助単位恢復20点理智値\n- 自身解除混乱的回合開始時，使自身的[AlriunePetal]層数重置為1層\n\n回合開始時，若没有敵方単位帯有[FlowerLaurelWreathMirror]，<color=#ff6000><mark color=#ff000040><b><u>則装備技能“芳香的月桂冠”</color></mark></b></u>\n- 若自身本回合装備了“心懐帰于泥土的愿望”，則下回合装備“芳香的月桂冠”\n\n<color=#ff6000><mark color=#ff000040><b><u>受到未帯有[FlowerLaurelWreathMirror]的敵方単位的技能傷害-50%</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>受到帯有[FlowerLaurelWreathMirror]的敵方単位的技能傷害+150%</color></mark></b></u>",
+      "flavor": "花朶枯萎。而后再次綻放。"
     },
     {
       "id": 163503,
       "name": "立春",
-      "desc": "敵が混乱した場合、対象に精神力ダメージ20\n\nターン開始時、<color=#ff6000><mark color=#ff000040><b><u>パニックまたは侵蝕状態の対象がいれば、その対象に「生きようとするすべてのものと共に墓へと帰らん」を使用</color></mark></b></u>(1ターンにつき2回、速度の低い対象から順に使用、助力者を除く)\n\nその対象がこのスキルで死亡した場合、次のターンに土から生まれた者が1名生成される\n- 戦闘中、土から生まれた者が4名いれば生成されない",
-      "flavor": "春が来れば花開かん"
+      "desc": "若敵方単位陷入混乱，則対其造成20点理智傷害\n\n回合開始時，<color=#ff6000><mark color=#ff000040><b><u>若有目標陷入混乱或侵蝕，則対其使用“与所有渴望生的事物一同帰于墳墓”</color></mark></b></u>(每回合最多2次，優先指定速度値最低的敵方単位，不包括援助単位)\n\n若該技能撃殺了目標，則下回合召喚1个“生于泥土之人”\n- 若場上已有4名“生于泥土之人”，則該效果不会触発",
+      "flavor": "春暖花開"
     },
     {
       "id": 163601,
-      "name": "土より",
-      "desc": "[Combustion]、[Laceration]によるダメージを受けない\n\n<color=#ff6000><mark color=#ff000040><b><u>[Vibration]による混乱区間前進量 +100%</color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>自分が混乱すると死亡</color></mark></b></u>",
-      "flavor": "再び土へ"
+      "name": "自泥土中来",
+      "desc": "自身不会受到[Combustion]与[Laceration]傷害\n\n<color=#ff6000><mark color=#ff000040><b><u>受到[Vibration]的混乱閾値前移量+100%</color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>若自身陷入混乱，則自身陣亡</color></mark></b></u>",
+      "flavor": "到泥土中去"
     },
     {
       "id": 163701,
-      "name": "止まらぬ慟哭",
-      "desc": "ステージに初めて登場したとき、精神力-45のパニック状態で戦闘開始",
-      "flavor": "古きものの子供たちは、もう一人も残らなくなってしまった。"
+      "name": "无法停止的慟哭",
+      "desc": "関峠中首次登場時，以<color=#81BBE8>理智値</color>為-45点的陷入恐慌状態開始戦斗",
+      "flavor": "古老之物的孩子們，一个也不剩了。"
     },
     {
       "id": 163702,
-      "name": "絡まった黒い糸",
-      "desc": "スキルと士気低下・パニック効果で敵に[TangleBlackYarn]を付与\n※[TangleBlackYarn]は<color=#ff6000><mark color=#ff000040><b><u>守備スキルの使用、または特定のスキルによって減少させられる</color></mark></b></u>\n\n被撃時、以下の効果が発動\n- 被撃時、[SickBlackYarn]1を得る\n- 攻撃を受けたスキルが<color=#ff6000><mark color=#ff000040><b><u>斬撃属性</color></mark></b></u>なら、[SickBlackYarn]1を追加で得る\n- <color=#ff6000><mark color=#ff000040><b><u>加重値5以上</color></mark></b></u>のスキルで被撃時、次のターンに[HeavyBlackYarn]を得る(1ターンにつき1回)",
-      "flavor": "この身体に巻きついた黒い糸は、以前は存在しなかった。幸運にも時代が移り変わるとき、糸が古きものの身体に巻きつき、糸に包まれた身体のおかげで百貨店の時代を生き延びられた。そしてその黒い糸が今、ほどかれていく。\n\nアクアリウムの時代より前には、プラザの時代、防空壕の時代、法廷の時代など、様々な時代があり、その名前や形式は違えどシーシュポスシステムを動かす本質は同じだった。\n\nそして時代が移り変わるたび、人々は人間の姿のまま変わった世界に適応し、シーシュポスの中で時代を耐え忍んできた。\n\n今、この絡まった糸は二つの時代だけでなく、堆積してきた全ての時代の絡まりなのだ。"
+      "name": "黑之絲",
+      "desc": "自身的技能、士气低落与陷入恐慌效果会対敵方単位施加[TangleBlackYarn]\n※ [TangleBlackYarn]<color=#ff6000><mark color=#ff000040><b><u>可通過使用守備技能或自身的特定技能減少層数</color></mark></b></u>\n\n受到攻撃時，触発以下效果\n- 対自身施加1層[SickBlackYarn]\n- 若命中自身的技能為<color=#ff6000><mark color=#ff000040><b><u>斬撃技能</color></mark></b></u>，則対自身額外施加1層[SickBlackYarn]\n- 受到<color=#ff6000><mark color=#ff000040><b><u>攻撃容量不低于5</color></mark></b></u>的技能攻撃時，下回合対自身施加[HeavyBlackYarn](每回合最多1次)",
+      "flavor": "纏繞在它身体上的這些黑色絲綫，从前并不存在。幸運的是，在時代更替時，這些絲綫纏繞在了古老之物身上，正因為身体被絲綫纏繞，它才得以在百貨店時代存活下来。現在，那些黑色的絲綫正在解開。\n\n在水族館時代之前，曾有過广場時代、防空洞時代、法庭時代等多个時代，尽管它們的名称与形式各不相同，但它們使西西弗系統維持運轉的本質是相同的。\n\n每当時代更替，人們便以人類的姿態重新适應発生変化的世界，承受着西西弗中的時代直至今日。\n\n現在，這団纏結的絲綫已并非只是兩个時代間的纏結，而是所有沈積的時代間的纏結。"
     },
     {
       "id": 163703,
-      "name": "古き海の中へ",
-      "desc": "部位が<color=#ff6000><mark color=#ff000040><b><u>混乱状態</color></mark></b></u>になると、他の部位の<color=#ff6000><mark color=#ff000040><b><u>混乱区間を1つずつ除去し、ターンを終了</color></mark></b></u>\nその後、次のターンに全部位が[HideBlackYarn]を得る\n\n<color=#ff6000><mark color=#ff000040><b><u>被撃で[HideBlackYarn]が消滅</color></mark></b></u>した場合、\n- [SickBlackYarn]10を得る\n- [SickBlackYarn]を最大値を超えて得た場合、このターンと次のターンに脆弱3を得る\n\nターン終了時に[HideBlackYarn]が消滅した場合、\n- [SickBlackYarn]を(7 - 残りの威力)だけ得る\n- 次のターンに[AngryBlackYarn]1を得る",
-      "flavor": "かつて当然のように自由に泳いでいた、今はもう消えた時代の海の懐へ。"
+      "name": "到古老海洋中去",
+      "desc": "若有部位<color=#ff6000><mark color=#ff000040><b><u>陷入混乱</color></mark></b></u>，則<color=#ff6000><mark color=#ff000040><b><u>移除其他部位的1条混乱閾値并結束本回合</color></mark></b></u>\n随后，下回合使所有部位獲得[HideBlackYarn]\n\n<color=#ff6000><mark color=#ff000040><b><u>若[HideBlackYarn]因受到攻撃而解除</color></mark></b></u>，則\n- 対自身施加10層[SickBlackYarn]\n- 若施加[SickBlackYarn]層数超過最大値，則本回合与下回合対自身施加3層易損 \n\n回合結束時，若[HideBlackYarn]解除，則\n- 対自身施加(7-剩余[HideBlackYarn]強度)層[SickBlackYarn]\n- 下回合使自身獲得1層[AngryBlackYarn]",
+      "flavor": "向着曾再自然不過地暢游其中，而現今已然消失的時代的海洋的懐抱中去。"
     },
     {
       "id": 163704,
-      "name": "まだ乾かぬ水気",
-      "desc": "[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による体力・精神力ダメージ量と混乱区間の前進量 -50%\n\nパニックタイプが変更されず、ターン終了時にパニック状態なら精神力が0になる",
-      "flavor": "シーシュポスアクアリウムは消えたが、この身体にはまだ、糸に変わっていないあの頃のわずかな水気が残っている。"
+      "name": "未干的水汽",
+      "desc": "受到[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]的<color=#61DA61>体力</color><color=#ffffff>傷害</color>、理智<color=#ffffff>傷害</color>与<color=#ffffff>混乱閾値</color>前移量-50%\n\n<color=#ffffff>自身</color>的恐慌類型不会改変。<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>恢復為0点",
+      "flavor": "西西弗水族館雖已消失，但其身体上仍留有尚未変為絲綫的微茫的水汽。"
     }
   ]
 }
