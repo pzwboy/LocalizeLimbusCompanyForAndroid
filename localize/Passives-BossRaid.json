@@ -176,6 +176,75 @@
       "id": 502001,
       "name": "猛虎標彈支援",
       "desc": "<color=#7C5738>回合開始</color>時，対<color=#ffffff>自身</color>施加3層[Vulnerable]\n<color=#7C5738>回合結束</color>時，為雷横補給[BulletPropellantSpecial]\n\n<color=#ffffff>自身</color>陣亡時，<color=#7C5738>下回合</color>対雷横施加1層[Vulnerable]"
+    },
+    {
+      "id": 502101,
+      "name": "蛇はまず頭を狙うものじゃというに",
+      "desc": "一定ターンごとに、生存している<color=#ff6000><mark color=#ff000040><b><u>黒獣 - 巳</color></mark></b></u>の味方1名をターゲットに<color=#ff6000><mark color=#ff000040><b><u>「蛇を捕らえる支度をしなされ」スキルを使用する</color></mark></b></u>\n\n該当ターン終了時、<color=#ff6000><mark color=#ff000040><b><u>指定した黒獣 - 巳が死亡しているなら</color></mark></b></u>、酔手夜客が[DrunkTeacher]1を得る\n- ターン開始時、自分の[DrunkTeacher]の数値分、[DrunkTeaching]を保有していない囚人に[DrunkTeaching]を付与\n\n<color=#ff6000><mark color=#ff000040><b><u>倒せなかったなら、次のターンに該当する黒獣 - 巳が「巳の薙ぎ払い」を使用する</color></mark></b></u>\n- ターン終了時、該当する黒獣 - 巳が混乱状態なら、次のターン開始時に混乱状態を解除\n\n体力が60%以下なら、フェーズ変更\n- 混乱状態なら、混乱を解除\n- フェーズ1で得た[DrunkTeaching]はフェーズが変更されても維持される",
+      "flavor": "授業でないからと、もう緩んでしもうたか？"
+    },
+    {
+      "id": 502102,
+      "name": "血滴成河",
+      "desc": "ターン終了時、[Laceration]が10以上の囚人が1名でもいる場合、下記効果が発動\n- [Laceration]を保有している囚人の[Laceration]威力を5ずつ消耗して、[DrunkBlood]1を付与\n(囚人ごとに1ターンにつき3回、対象の[DrunkBlood]が最大値なら発動しない。[Laceration]威力が多い順に適用)"
+    },
+    {
+      "id": 502103,
+      "name": "酔手夜客 - 元東部十剣",
+      "desc": "[Combustion], [Laceration], [Vibration], [Sinking]による被ダメージ量 -30%\n\n精神力が-15未満に減少しない\n\n[PanicChangeLock]効果が適用され、ターン終了時に精神力が-15なら精神力が45に変更される"
+    },
+    {
+      "id": 502104,
+      "name": "射影戦闘",
+      "desc": "同じ対象とのマッチ回数が10以上になると、マッチ威力が現在の(マッチ回数÷10)だけランダムに増減 (小数点切り捨て)"
+    },
+    {
+      "id": 502201,
+      "name": "機会捕捉",
+      "desc": "体力が最も少ない囚人を優先してターゲットに指定 (体力が同じ場合、速度が高い対象を優先)\n\n酔手夜客の<color=#ff6000><mark color=#ff000040><b><u>「蛇を捕らえる支度をしなされ」スキルのターゲットになった次のターンに</color></mark></b></u>囚人へ「巳の薙ぎ払い」を使用する",
+      "flavor": "蛇は機をうかがう。その機が訪れる前に、首を刎ねねばならぬ。"
+    },
+    {
+      "id": 502202,
+      "name": "黒獣",
+      "desc": "[Combustion], [Laceration], [Vibration], [Sinking]による被ダメージ量 -30%\n\n[PanicChangeLock]効果が適用され、ターン終了時にパニック状態なら精神力が0に変更される"
+    },
+    {
+      "id": 502301,
+      "name": "血滴成河",
+      "desc": "ターン終了時、[Laceration]が10以上の囚人が1名でもいる場合、下記効果が発動\n- [Laceration]を保有している囚人の[Laceration]威力を5ずつ消耗して、[DrunkBlood]1を付与 (囚人ごとに1ターンにつき3回、対象の[DrunkBlood]が最大値なら発動しない。[Laceration]威力が多い順に適用)"
+    },
+    {
+      "id": 502302,
+      "name": "酔手夜客 - 元東部十剣",
+      "desc": "[Combustion], [Laceration], [Vibration], [Sinking]による被ダメージ量 -30%\n\n精神力が-15未満に減少しない\n\n[PanicChangeLock]効果が適用され、ターン終了時に精神力が-15なら精神力が45に変更される"
+    },
+    {
+      "id": 502303,
+      "name": "射影戦闘",
+      "desc": "同じ対象とのマッチ回数が10以上になると、マッチ威力が現在の(マッチ回数÷10)だけランダムに増減 (小数点切り捨て)"
+    },
+    {
+      "id": 502304,
+      "name": "旨い酒",
+      "desc": "ターン開始時、自分の[SipOfAlcoholJin]が最大値なら、[SipOfAlcoholJin]3を消耗して[DrunkAwakeningHard]を獲得し、<color=#ff6000><mark color=#ff000040><b><u>自分の失った体力10%につき精神力を10回復</color></mark></b></u>"
+    },
+    {
+      "id": 502305,
+      "name": "酔睡浪浪",
+      "desc": "フェーズ変更時およびステージ開始時、精神力を30まで回復し、<color=#ff6000><mark color=#ff000040><b><u>「酔靠」スキルを装着する</color></mark></b></u>\n\n[DrunkShieldTurn]が0なら、<color=#ff6000><mark color=#ff000040><b><u>「酔靠」スキルを装着する</color></mark></b></u>\n- 該当スキルを使用した<color=#ff6000><mark color=#ff000040><b><u>次のターン終了時までバリアが維持</color></mark></b></u>された後、該当ターン終了時にバリアが残っているなら<color=#ff6000><mark color=#ff000040><b><u>[DrunkIntoxication]1を得て、バリアが除去される</color></mark></b></u>\n- 該当スキルで得た<color=#ff6000><mark color=#ff000040><b><u>バリアが全て破壊</color></mark></b></u>されたなら、<color=#ff6000><mark color=#ff000040><b><u>次のターンに[Vulnerable]2を得て、該当ターンを終了する</color></mark></b></u>\n\nバリアが除去されたなら、次のターンに[DrunkShieldTurn]3, [DrunkEmpty]1を得る\n\n[DrunkEmpty]を得たターンの終了時、[DrunkEmpty]を除去し、<color=#ff6000><mark color=#ff000040><b><u>次のターンは速度が1に固定され、「真 - 真鎮終斬」をジア・シーチュンへ優先して使用する</color></mark></b></u>\n- 該当スキルのターゲットが<color=#ff6000><mark color=#ff000040><b><u>ジア・シーチュンなら、ターゲットを変更できない</color></mark></b></u>",
+      "flavor": "急ごしらえの名にしては、風情があるのう。"
+    },
+    {
+      "id": 40004401,
+      "name": "家主",
+      "desc": "精神力が45に固定される\n\n<color=#ff6000><mark color=#ff000040><b><u>特定のパターンを除き、酔手夜客のターゲットにならない</color></mark></b></u>",
+      "flavor": "人を導く者は、それぞれのやり方で人を導きます。情で小さな群れを導く者もいれば、精神的信念のもとに導く者も、宗教的信仰によって導く者もいるでしょう。中でも、誰より多くのものを背負い、政をもって世を治めようとする者を「治める者」と呼びます。ゆえに、家主を「治める者」と言うのです。"
+    },
+    {
+      "id": 40004402,
+      "name": "酔睡浪浪 - 春",
+      "desc": "ステージ初登場時、速度の最小値・最大値が15増加し、<color=#ff6000><mark color=#ff000040><b><u>「調息」</color></mark></b></u>を追加で装着する\n\n酔手夜客が<color=#ff6000><mark color=#ff000040><b><u>バリア</color></mark></b></u>獲得スキルを装着しているか、酔手夜客に<color=#ff6000><mark color=#ff000040><b><u>バリア</color></mark></b></u>があるなら<color=#ff6000><mark color=#ff000040><b><u>「破解」</color></mark></b></u>を装着する\n\n酔手夜客が<color=#ff6000><mark color=#ff000040><b><u>「真 - 真鎮終斬」を装着した場合</color></mark></b></u>、自分の速度が1に固定され、<color=#ff6000><mark color=#ff000040><b><u>「酔睡浪浪」</color></mark></b></u>を装着する"
     }
   ]
 }

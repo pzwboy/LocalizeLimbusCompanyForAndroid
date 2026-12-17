@@ -1019,6 +1019,622 @@
           ]
         }
       ]
+    },
+    {
+      "id": 502101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "前旋斬",
+          "desc": "[WhenUse] [Breath]5を得る",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "咽道酒",
+          "desc": "[WhenUse] [Breath]回数を3得る",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "落酒",
+          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大3)\n[WhenUse] [Breath]5を得る\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]回数が3増加"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "取",
+          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大3)\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "対象の([Laceration] + [Laceration]回数)1につきダメージ量 +1%(最大20%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>このコインを1回再使用</color></mark></b></u> (スキルごとに1回)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "真鎮終斬",
+          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>メインターゲットに[DrunkBlood]があるなら</color></mark></b></u>、このスキルの全コインが[SuperCoin]に変更される\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "メインターゲットの([Laceration] + [Laceration]回数)1につきダメージ量 +1% (最大100%)"
+                },
+                {
+                  "desc": "対象の[DrunkBlood]1につき、ダメージ量 +10% (最大50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] このコインの最終ダメージ量の(対象の[DrunkBlood] × 5)%だけ色欲ダメージ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "酔影歩",
+          "desc": "[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>現時点で生き残った自分以外の味方1名につき</color></mark></b></u>、基本威力 +3 (最大12)\n[OnSucceedEvade] [Breath]3を得る\n[EndBattle] [Breath]回数を2得る",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "蛇を捕らえる支度をしなされ",
+          "desc": "[SupportAlly]\n体力が最も少ない<color=#ff6000><mark color=#ff000040><b><u>黒獣 - 巳</color></mark></b></u>をターゲットにする (対象がいないならスキルをキャンセル)\n[CantChangeTarget]\n[EndSkill] 対象が味方なら、<color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]5を付与</color></mark></b></u>",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "前旋斬",
+          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大4)\n[WhenUse] [SipOfAlcoholJin]1を得る",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "落酒",
+          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大4)\n[WhenUse] [SipOfAlcoholJin]1を得る\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]回数が3増加"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "取",
+          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大4)\n[WhenUse] [SipOfAlcoholJin]1を得る\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "対象の[Laceration]威力と[Laceration]回数の合計1につき、ダメージ量 +1% (最大40%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>このコインを1回再使用</color></mark></b></u> (スキルごとに1回)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "真鎮終斬",
+          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>メインターゲットに[DrunkBlood]があるなら</color></mark></b></u>、このスキルの全コインが[SuperCoin]に変更される\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "メインターゲットの([Laceration] + [Laceration]回数)1につきダメージ量 +1% (最大100%)"
+                },
+                {
+                  "desc": "対象の[DrunkBlood]1につき、ダメージ量 +10% (最大50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] このコインの最終ダメージ量の(対象の[DrunkBlood] × 5)%だけ色欲ダメージ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "真 - 真鎮終斬",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>このスキルはジア・シーチュンを優先してターゲットにする</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>このスキルを装着したターンに攻撃スキルを受けたとき、[ResultReduction]1を得る (最大7)</color></mark></b></u>\n[WhenUse] 自分に[DrunkIntoxication]があるなら、最終威力 +1, ダメージ量 +30%\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない\n[EndSkill] 自分の[DrunkIntoxication]を除去し、このターンを終了",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "メインターゲットの([Laceration] + [Laceration]回数)1につきダメージ量 +1% (最大100%)"
+                },
+                {
+                  "desc": "対象の[DrunkBlood]1につき、ダメージ量 +10% (最大50%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]10 を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] このコインの最終ダメージ量の(対象の[DrunkBlood] × 10)%だけ色欲ダメージ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "酔靠",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>バリア1300を得て</color></mark></b></u>[DrunkShieldTurn]を除去\n(この効果で得たバリアはターン終了時にも消滅しない)\n[WhenUse] [Breath]6を得る、自分の[Breath]回数が6増加",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "酔回攻",
+          "desc": "[DuelCounter]\n[WhenUse] 対象に[DrunkBlood]があれば、ダメージ量 +50%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[SlashResistDown]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] このコインの最終ダメージ量の(対象の[DrunkBlood] × 5)%だけ色欲ダメージ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "伸長腕",
+          "desc": "[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、最終威力 +1 (最大2)\n[WhenUse] 自分の[Breath]回数が4増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]4を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象へ[BurstPoison]があれば、[Burst]回数が2増加"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "巳噛腕",
+          "desc": "[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、最終威力 +1 (最大3)\n[WhenUse] [Breath]威力4を得る",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が3増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 対象に[BurstPoison]があれば、[Burst]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "陰撃貫巳",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>自分に[SnakeStance]、対象に[BurstPoison]があるならマッチ不可スキルになる</color></mark></b></u>\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、最終威力 +2 (最大10)\n[WinDuel] 対象の[Burst]回数が2、自分の[Breath]回数が2増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "自分の[SnakeStance]1につき、ダメージ量 +25% (最大50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]8を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 自分の[SnakeStance]1につき、[BurstPoison]を3消耗"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "機会を探すぞ",
+          "desc": "[CanDuelGuard]\n[StartBattle] [SnakeStance]3を得る (スキルごとに1回)\n[WhenUse] 対象の[Burst]4につき、最終威力 +1 (最大2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "巳の薙ぎ払い",
+          "desc": "[WhenUse] 全攻撃対象の[Burst]威力の合計4につき、最終威力 +1, ダメージ量 +15% (最大5/75%)\n[DefeatDuel] ダメージ量が75%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が2増加"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Burst]15を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison]を全て消耗"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "調息",
+          "desc": "[WhenUse] 対象の[Burst]回数が2増加\n[WhenUse] 全囚人に[Breath]5を付与、[Breath]回数が3増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]6を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "助力",
+          "desc": "[SupportAlly]\n[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>編成順が早い行動可能な囚人</color></mark></b></u>をターゲットに指定\n[EndSkill] 対象が味方なら、[AttackDmgUp]2, [AttackUp]3を付与",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "破解",
+          "desc": "[WhenUse] 対象の[Burst]回数が2増加\n[WhenUse] 全囚人に[Breath]5を付与、[Breath]回数が3増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]6を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VulnerableShieldChun]4を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "酔睡浪浪",
+          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>このスキルは酔手夜客をターゲットにする</color></mark></b></u>\n[WhenUse] 対象の[Burst]回数が2増加\n[WhenUse] [Breath]10を得る、[Breath]回数が2増加\n[StartDuel] 自分のコインの表面確率を100%に固定",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]7を付与、[Burst]回数が2増加"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[Vulnerable]4を付与"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] ダメージ量 +300%"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
