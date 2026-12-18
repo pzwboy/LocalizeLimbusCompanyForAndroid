@@ -439,7 +439,7 @@
     {
       "id": 9017,
       "name": "石版字符",
-      "desc": "<color=#ffffff>敵方単位</color>陷入混乱時，使現存<color=#61DA61>体力</color>最低的人格恢復該人格<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>。\n\n若該人格擁有<color=#A6FE00>暴食</color>攻撃技能，則改為恢復<color=#61DA61>体力</color>上限10%的<color=#61DA61>体力</color>。",
+      "desc": "<color=#ffffff>敵方単位</color>陷入混乱時，使<color=#61DA61>体力</color>最低的人格恢復該人格<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>。\n\n若該人格擁有<color=#A6FE00>暴食</color>攻撃技能，則改為恢復<color=#61DA61>体力</color>上限10%的<color=#61DA61>体力</color>。",
       "simpleDesc": [
         {
           "abilityID": 9017,
@@ -688,7 +688,7 @@
     {
       "id": 9028,
       "name": "偏見",
-      "desc": "関峠的首个<color=#7C5738>回合開始</color>時，現存<color=#61DA61>体力</color>最低的<color=#ffffff>友方単位</color>恢復其<color=#61DA61>体力</color>上限15%的<color=#61DA61>体力</color>。\n\n激活<color=#044ED6>傲慢</color><color=#7C5738>完全</color><color=#7C5738>共鳴</color>時，<color=#ffffff>戦斗開始</color>時，使現存<color=#61DA61>体力</color>最低的<color=#ffffff>友方単位</color>恢復已失去<color=#61DA61>体力</color>12.5%的<color=#61DA61>体力</color>。",
+      "desc": "関峠的首个<color=#7C5738>回合開始</color>時，<color=#61DA61>体力</color>最低的<color=#ffffff>友方単位</color>恢復其<color=#61DA61>体力</color>上限15%的<color=#61DA61>体力</color>。\n\n激活<color=#044ED6>傲慢</color><color=#7C5738>完全</color><color=#7C5738>共鳴</color>時，<color=#ffffff>戦斗開始</color>時，使<color=#61DA61>体力</color>最低的<color=#ffffff>友方単位</color>恢復已失去<color=#61DA61>体力</color>12.5%的<color=#61DA61>体力</color>。",
       "simpleDesc": [
         {
           "abilityID": 9028,
@@ -823,7 +823,7 @@
     {
       "id": 9035,
       "name": "巫毒娃娃",
-      "desc": "<color=#7C5738>回合開始</color>時，対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>造成3点固定<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color>。\n\n対現存<color=#61DA61>体力</color>低于33%的<color=#ffffff>敵方単位</color>施加1層[ResultReduction]。",
+      "desc": "<color=#7C5738>回合開始</color>時，対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>造成3点固定<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color>。\n\n対<color=#61DA61>体力</color>低于33%的<color=#ffffff>敵方単位</color>施加1層[ResultReduction]。",
       "simpleDesc": [
         {
           "abilityID": 9035,
@@ -838,7 +838,7 @@
     {
       "id": 19035,
       "name": "巫毒娃娃+",
-      "desc": "<color=#7C5738>回合開始</color>時，対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>造成<style=\"upgradeHighlight\">4点固定<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color></style>。\n\n対<style=\"upgradeHighlight\">現存<color=#61DA61>体力</color>低于50%</style>的<color=#ffffff>敵方単位</color>施加1層[ResultReduction]。",
+      "desc": "<color=#7C5738>回合開始</color>時，対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>造成<style=\"upgradeHighlight\">4点固定<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color></style>。\n\n対<style=\"upgradeHighlight\"><color=#61DA61>体力</color>低于50%</style>的<color=#ffffff>敵方単位</color>施加1層[ResultReduction]。",
       "simpleDesc": [
         {
           "abilityID": 19035,
@@ -853,7 +853,7 @@
     {
       "id": 29035,
       "name": "巫毒娃娃++",
-      "desc": "<color=#7C5738>回合開始</color>時，対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>造成<style=\"upgradeHighlight\">5点固定<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color></style>。\n\n対現存<color=#61DA61>体力</color>低于50%的<color=#ffffff>敵方単位</color><style=\"upgradeHighlight\">施加2層[ResultReduction]</style>。",
+      "desc": "<color=#7C5738>回合開始</color>時，対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>造成<style=\"upgradeHighlight\">5点固定<color=#9702DE>嫉炉</color><color=#ffffff>傷害</color></style>。\n\n対<color=#61DA61>体力</color>低于50%的<color=#ffffff>敵方単位</color><style=\"upgradeHighlight\">施加2層[ResultReduction]</style>。",
       "simpleDesc": [
         {
           "abilityID": 29035,
@@ -2170,7 +2170,7 @@
     {
       "id": 9076,
       "name": "便携式急救包",
-      "desc": "<color=#7C5738>回合開始</color>時，使現存<color=#61DA61>体力</color>不高于50%的1名<color=#ffffff>友方単位</color>恢復其<color=#61DA61>体力</color>上限25%的<color=#61DA61>体力</color>(単位陣亡時不触発，每場戦斗最多1次)",
+      "desc": "<color=#7C5738>回合開始</color>時，使<color=#61DA61>体力</color>不高于50%的1名<color=#ffffff>友方単位</color>恢復其<color=#61DA61>体力</color>上限25%的<color=#61DA61>体力</color>(単位陣亡時不触発，每場戦斗最多1次)",
       "simpleDesc": [
         {
           "abilityID": 9076,
@@ -2824,7 +2824,7 @@
     {
       "id": 9104,
       "name": "火光花",
-      "desc": "若<color=#FE0100>暴怒</color><color=#7C5738>共鳴</color>数不低于3，則使増加[Combustion]強度，施加[Combustion]層数或施加<color=#E40302>特殊焼傷</color>的技能的<color=#ffffff>拼点威力</color>+1\n- 若<color=#FE0100>暴怒</color><color=#7C5738>完全</color><color=#7C5738>共鳴</color>数不低于3或<color=#FE0100>暴怒</color><color=#7C5738>共鳴</color>数不低于6，則改為<color=#ffffff>拼点威力</color>+2\n\n[第1、第2順位人格専属]\n\n<color=#ffffff>友方単位</color>攻撃<color=#ffffff>敵方単位</color>時，若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不高于(<color=#ffffff>目標</color>的[Combustion]強度)%(若是異想体，則改為本体<color=#61DA61>体力</color>)，則使該<color=#ffffff>友方単位</color>増加[Combustion]強度，施加[Combustion]層数或施加<color=#E40302>特殊焼傷</color>的攻撃技能造成的<color=#ffffff>傷害</color>+50%。",
+      "desc": "若<color=#FE0100>暴怒</color><color=#7C5738>共鳴</color>数不低于3，則使増加[Combustion]強度，施加[Combustion]層数或施加<color=#E40302>特殊焼傷</color>的技能的<color=#ffffff>拼点威力</color>+1\n- 若<color=#FE0100>暴怒</color><color=#7C5738>完全</color><color=#7C5738>共鳴</color>数不低于3或<color=#FE0100>暴怒</color><color=#7C5738>共鳴</color>数不低于6，則改為<color=#ffffff>拼点威力</color>+2\n\n[第1、第2順位人格専属]\n\n<color=#ffffff>友方単位</color>攻撃<color=#ffffff>敵方単位</color>時，若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不高于(<color=#ffffff>目標</color>的[Combustion]強度)%(若是異想体，則改為本体<color=#61DA61>体力</color>)，則使該<color=#ffffff>友方単位</color>増加[Combustion]強度，施加[Combustion]層数或施加<color=#E40302>特殊焼傷</color>的攻撃技能造成的<color=#ffffff>傷害</color>+50%。",
       "simpleDesc": [
         {
           "abilityID": 9104,
@@ -3579,7 +3579,7 @@
     {
       "id": 9133,
       "name": "解除限制的除顫儀",
-      "desc": "<color=#7C5738>回合結束</color>時，使<color=#ffffff>自身</color>恢復(<color=#7C5738>本回合</color>攻撃技能消耗的[Charge]層数与<color=#FCC700>特殊充能</color>之和)点<color=#61DA61>体力</color>与<color=#81BBE8>理智値</color>。\n\n若現存<color=#61DA61>体力</color>不高于50%，則使恢復量変為1.5倍。",
+      "desc": "<color=#7C5738>回合結束</color>時，使<color=#ffffff>自身</color>恢復(<color=#7C5738>本回合</color>攻撃技能消耗的[Charge]層数与<color=#FCC700>特殊充能</color>之和)点<color=#61DA61>体力</color>与<color=#81BBE8>理智値</color>。\n\n若剩余的<color=#61DA61>体力</color>不高于50%，則使恢復量変為1.5倍。",
       "simpleDesc": [
         {
           "abilityID": 9133,
@@ -3590,7 +3590,7 @@
     {
       "id": 19133,
       "name": "解除限制的除顫儀+",
-      "desc": "<color=#7C5738>回合結束</color>時，使<color=#ffffff>自身</color>恢復(<color=#7C5738>本回合</color>攻撃技能消耗的[Charge]層数与<color=#FCC700>特殊充能</color>之和<style=\"upgradeHighlight\">+1</style>)点<color=#61DA61>体力</color>与<color=#81BBE8>理智値</color>。\n\n若現存<color=#61DA61>体力</color>不高于50%，則使恢復量<style=\"upgradeHighlight\">変為2倍</style>。",
+      "desc": "<color=#7C5738>回合結束</color>時，使<color=#ffffff>自身</color>恢復(<color=#7C5738>本回合</color>攻撃技能消耗的[Charge]層数与<color=#FCC700>特殊充能</color>之和<style=\"upgradeHighlight\">+1</style>)点<color=#61DA61>体力</color>与<color=#81BBE8>理智値</color>。\n\n若剩余的<color=#61DA61>体力</color>不高于50%，則使恢復量<style=\"upgradeHighlight\">変為2倍</style>。",
       "simpleDesc": [
         {
           "abilityID": 19133,
@@ -3601,7 +3601,7 @@
     {
       "id": 29133,
       "name": "解除限制的除顫儀++",
-      "desc": "<color=#7C5738>回合結束</color>時，使<color=#ffffff>自身</color>恢復(<color=#7C5738>本回合</color>攻撃技能消耗的[Charge]層数与<color=#FCC700>特殊充能</color>之和<style=\"upgradeHighlight\">+2</style>)点<color=#61DA61>体力</color>与<color=#81BBE8>理智値</color>。\n\n若現存<color=#61DA61>体力</color>不高于<style=\"upgradeHighlight\">75</style>%，則使恢復量変為2倍。",
+      "desc": "<color=#7C5738>回合結束</color>時，使<color=#ffffff>自身</color>恢復(<color=#7C5738>本回合</color>攻撃技能消耗的[Charge]層数与<color=#FCC700>特殊充能</color>之和<style=\"upgradeHighlight\">+2</style>)点<color=#61DA61>体力</color>与<color=#81BBE8>理智値</color>。\n\n若剩余的<color=#61DA61>体力</color>不高于<style=\"upgradeHighlight\">75</style>%，則使恢復量変為2倍。",
       "simpleDesc": [
         {
           "abilityID": 29133,
@@ -4292,7 +4292,7 @@
     {
       "id": 9154,
       "name": "強圧的重担",
-      "desc": "<color=#7C5738>回合結束</color>時，若没有除<color=#ffffff>自身</color>以外的<color=#ffffff>友方単位</color>存活，則<color=#7C5738>下回合</color>消耗剩余<color=#61DA61>体力</color>5%的<color=#61DA61>体力</color>并使<color=#ffffff>自身</color>獲得2層[Enhancement](現存<color=#61DA61>体力</color>不高于25%時不生效)。\n\n若<color=#ffffff>自身</color>剩余<color=#61DA61>体力</color>不高于50%，則改為獲得3層[Enhancement]。",
+      "desc": "<color=#7C5738>回合結束</color>時，若没有除<color=#ffffff>自身</color>以外的<color=#ffffff>友方単位</color>存活，則<color=#7C5738>下回合</color>消耗剩余<color=#61DA61>体力</color>5%的<color=#61DA61>体力</color>并使<color=#ffffff>自身</color>獲得2層[Enhancement](<color=#61DA61>体力</color>不高于25%時不生效)。\n\n若<color=#ffffff>自身</color>剩余<color=#61DA61>体力</color>不高于50%，則改為獲得3層[Enhancement]。",
       "simpleDesc": [
         {
           "abilityID": 9154,
@@ -4637,7 +4637,7 @@
     {
       "id": 9192,
       "name": "重畳的創可貼",
-      "desc": "<color=#7C5738>回合結束</color>時，使帯有流血 且現存<color=#61DA61>体力</color>最低的1名人格恢復其<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>。",
+      "desc": "<color=#7C5738>回合結束</color>時，使帯有流血 且<color=#61DA61>体力</color>最低的1名人格恢復其<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>。",
       "simpleDesc": [
         {
           "abilityID": 9192,
@@ -4648,7 +4648,7 @@
     {
       "id": 19192,
       "name": "重畳的創可貼+",
-      "desc": "<color=#7C5738>回合結束</color>時，使帯有流血 且現存<color=#61DA61>体力</color>最低的<style=\"upgradeHighlight\">2名</style>人格恢復其<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>。",
+      "desc": "<color=#7C5738>回合結束</color>時，使帯有流血 且<color=#61DA61>体力</color>最低的<style=\"upgradeHighlight\">2名</style>人格恢復其<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>。",
       "simpleDesc": [
         {
           "abilityID": 19192,

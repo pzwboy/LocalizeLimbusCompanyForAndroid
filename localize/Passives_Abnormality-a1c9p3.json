@@ -40,7 +40,7 @@
     {
       "id": 133107,
       "name": "超越人体",
-      "desc": "若現存<color=#61DA61>体力</color>低于50%，則解除<color=#ffffff>自身</color>的混乱并結束<color=#7C5738>本回合</color>\n- 触発該效果的<color=#7C5738>下回合</color>開始時，在<color=#ffffff>自身</color>最后的<color=#ffffff>行動槽</color>中装備閉館-装置藝術第1号“諸位四散的肉与骨将化為観衆席”"
+      "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則解除<color=#ffffff>自身</color>的混乱并結束<color=#7C5738>本回合</color>\n- 触発該效果的<color=#7C5738>下回合</color>開始時，在<color=#ffffff>自身</color>最后的<color=#ffffff>行動槽</color>中装備閉館-装置藝術第1号“諸位四散的肉与骨将化為観衆席”"
     },
     {
       "id": 133109,
@@ -117,7 +117,7 @@
     {
       "id": 132704,
       "name": "仇怨",
-      "desc": "每当<color=#ffffff>自身</color>被2个技能攻撃時，使<color=#ffffff>自身</color>獲得1層[ResentmentSpider]并使<color=#ffffff>自身</color>的[DaughterEducationSpider]層数減少1層(受到攻撃次数累計計算)\n\n若<color=#ffffff>自身</color>的[ResentmentSpider]層数為最大値，則使用強力攻撃\n\n<color=#7C5738>回合結束</color>時，若現存<color=#61DA61>体力</color>低于80%、60%或40%，使<color=#ffffff>自身</color>的[ResentmentSpider]層数変為最大値",
+      "desc": "每当<color=#ffffff>自身</color>被2个技能攻撃時，使<color=#ffffff>自身</color>獲得1層[ResentmentSpider]并使<color=#ffffff>自身</color>的[DaughterEducationSpider]層数減少1層(受到攻撃次数累計計算)\n\n若<color=#ffffff>自身</color>的[ResentmentSpider]層数為最大値，則使用強力攻撃\n\n<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于80%、60%或40%，使<color=#ffffff>自身</color>的[ResentmentSpider]層数変為最大値",
       "summary": "",
       "undefined": "-"
     },
@@ -161,7 +161,7 @@
     {
       "id": 132804,
       "name": "我説過，中指絶対会如数奉還",
-      "desc": "每当<color=#ffffff>自身</color>被2个技能攻撃時，使<color=#ffffff>自身</color>獲得1層[ResentmentSpiderDaughter]并使<color=#ffffff>自身</color>的[GotACompliment]層数減少1層(受到攻撃次数累計計算)\n\n若<color=#ffffff>自身</color>的[ResentmentSpiderDaughter]層数為最大値，則使用強力攻撃\n\n<color=#7C5738>回合結束</color>時，若現存<color=#61DA61>体力</color>低于80%、60%或40%，則使<color=#ffffff>自身</color>的[ResentmentSpiderDaughter]層数変為最大値",
+      "desc": "每当<color=#ffffff>自身</color>被2个技能攻撃時，使<color=#ffffff>自身</color>獲得1層[ResentmentSpiderDaughter]并使<color=#ffffff>自身</color>的[GotACompliment]層数減少1層(受到攻撃次数累計計算)\n\n若<color=#ffffff>自身</color>的[ResentmentSpiderDaughter]層数為最大値，則使用強力攻撃\n\n<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于80%、60%或40%，則使<color=#ffffff>自身</color>的[ResentmentSpiderDaughter]層数変為最大値",
       "summary": "",
       "undefined": "-"
     },
@@ -366,7 +366,7 @@
     {
       "id": 133703,
       "name": "解放",
-      "desc": "<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[BlessingOfIndexPrescriptEnemy]層数為6層/9層或現存<color=#61DA61>体力</color>不高于80%/60%，\n- 使<color=#ffffff>自身</color>獲得[UnlockBuff_2]/[UnlockBuff_3]\n- 使<color=#ffffff>自身</color><color=#81BBE8>理智値</color>恢復為45点\n- 消耗所有[PressureOfPrescript]并解除<color=#ffffff>自身</color>的混乱\n\n通過<color=#61DA61>体力</color>条件獲得[UnlockBuff_Base]時\n- 対<color=#ffffff>自身</color>施加(恢復的<color=#81BBE8>理智値</color>/15)層[KarmaOfIndexStudent]\n- 若<color=#ffffff>自身</color>的[BlessingOfIndexPrescriptEnemy]層数低于6層/9層，則使其層数変為6層/9層，\n每獲得1層[BlessingOfIndexPrescriptEnemy]，<color=#7C5738>下回合</color>開始時対<color=#ffffff>自身</color>施加1層[DefenseDown]与2層[KarmaOfIndexStudent]\n\n<color=#ffffff>自身</color>使用強力攻撃的回合，使<color=#ffffff>自身</color>的最小与最大<color=#7C5737>速度値</color>+10",
+      "desc": "<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[BlessingOfIndexPrescriptEnemy]層数為6層/9層或<color=#61DA61>体力</color>不高于80%/60%，\n- 使<color=#ffffff>自身</color>獲得[UnlockBuff_2]/[UnlockBuff_3]\n- 使<color=#ffffff>自身</color><color=#81BBE8>理智値</color>恢復為45点\n- 消耗所有[PressureOfPrescript]并解除<color=#ffffff>自身</color>的混乱\n\n通過<color=#61DA61>体力</color>条件獲得[UnlockBuff_Base]時\n- 対<color=#ffffff>自身</color>施加(恢復的<color=#81BBE8>理智値</color>/15)層[KarmaOfIndexStudent]\n- 若<color=#ffffff>自身</color>的[BlessingOfIndexPrescriptEnemy]層数低于6層/9層，則使其層数変為6層/9層，\n每獲得1層[BlessingOfIndexPrescriptEnemy]，<color=#7C5738>下回合</color>開始時対<color=#ffffff>自身</color>施加1層[DefenseDown]与2層[KarmaOfIndexStudent]\n\n<color=#ffffff>自身</color>使用強力攻撃的回合，使<color=#ffffff>自身</color>的最小与最大<color=#7C5737>速度値</color>+10",
       "summary": "",
       "undefined": "-"
     },
@@ -447,7 +447,7 @@
     {
       "id": 134701,
       "name": "食指父輩 里恩",
-      "desc": "<color=#ff6000><mark=#ff000040><b><u>受到単方面攻撃的傷害-50%</u></b></mark></color>\n受到来自[Vibration]、[Burst]与[Sinking]的傷害-50%\n通過[UnlockBuff_Base]恢復理智値時，若自身的理智値低于0点，則使自身的理智値恢復至0点\n\n関峠開始時，対自身施加[BurningWoundRien_Mask]\n\n若現存体力不高于55%，則改変自身模式\n- 解除除自身固有状態以外的所有状態\n- 使自身的[StackRienSpecialSkill]層数変為0層",
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>受到単方面攻撃的傷害-50%</u></b></mark></color>\n受到来自[Vibration]、[Burst]与[Sinking]的傷害-50%\n通過[UnlockBuff_Base]恢復理智値時，若自身的理智値低于0点，則使自身的理智値恢復至0点\n\n関峠開始時，対自身施加[BurningWoundRien_Mask]\n\n若自身的体力不高于55%，則改変自身模式\n- 解除除自身固有状態以外的所有状態\n- 使自身的[StackRienSpecialSkill]層数変為0層",
       "flavor": "按照指令之言，我一直在等待那个時刻。\n女儿离開之后，我也一直、一直在等待着。\n\n有一天，我收到了来自辺獄公司的聯絡，后門也開啓了。\n然后終端発出了声響，我明白，是該把女儿接回家的時候了。"
     },
     {
@@ -471,13 +471,13 @@
     {
       "id": 134705,
       "name": "解放",
-      "desc": "<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[BlessingOfIndexPrescriptEnemy]層数為3層/6層/9層或現存<color=#61DA61>体力</color>不高于95%/85%/75%，\n- 使<color=#ffffff>自身</color>獲得[UnlockBuff_Rien1]/[UnlockBuff_Rien2]/[UnlockBuff_Rien3]\n\n第1<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[UnlockBuff_Base]階段低于1，則使<color=#ffffff>自身</color>獲得[UnlockBuff_Rien1]\n第4<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[UnlockBuff_Base]階段低于2，則使<color=#ffffff>自身</color>獲得[UnlockBuff_Rien2]\n\n通過<color=#61DA61>体力</color>或回合条件獲得[UnlockBuff_Base]時\n- 若<color=#ffffff>自身</color>的[BlessingOfIndexPrescriptEnemy]層数低于3層/6層/9層，則使其層数変為3層/6層/9層，\n每獲得1層[BlessingOfIndexPrescriptEnemy]，<color=#7C5738>下回合</color>開始時対<color=#ffffff>自身</color>施加10層[KarmaOfIndexRien]",
+      "desc": "<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[BlessingOfIndexPrescriptEnemy]層数為3層/6層/9層或<color=#61DA61>体力</color>不高于95%/85%/75%，\n- 使<color=#ffffff>自身</color>獲得[UnlockBuff_Rien1]/[UnlockBuff_Rien2]/[UnlockBuff_Rien3]\n\n第1<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[UnlockBuff_Base]階段低于1，則使<color=#ffffff>自身</color>獲得[UnlockBuff_Rien1]\n第4<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[UnlockBuff_Base]階段低于2，則使<color=#ffffff>自身</color>獲得[UnlockBuff_Rien2]\n\n通過<color=#61DA61>体力</color>或回合条件獲得[UnlockBuff_Base]時\n- 若<color=#ffffff>自身</color>的[BlessingOfIndexPrescriptEnemy]層数低于3層/6層/9層，則使其層数変為3層/6層/9層，\n每獲得1層[BlessingOfIndexPrescriptEnemy]，<color=#7C5738>下回合</color>開始時対<color=#ffffff>自身</color>施加10層[KarmaOfIndexRien]",
       "flavor": "“只要遵从指令前進，封閉的東西自然就会被解開。”"
     },
     {
       "id": 134801,
       "name": "父輩 里恩[倣造品]",
-      "desc": "<color=#ff6000><mark=#ff000040><b><u>受到単方面攻撃的傷害-75%</u></b></mark></color>\n受到来自[Vibration]、[Burst]与[Sinking]的傷害-75%\n通過[UnlockBuff_Base]恢復理智値時，若自身的理智値低于15点，則使自身的理智値恢復至15点\n\n現存体力不高于55%并改変自身模式時，触発以下效果\n- 解除除自身固有状態以外的所有状態\n- 使自身的[StackRienSpecialSkill]層数変為0層\n- 使自身獲得[IndexPrescript_RienSecondPhase]\n- 使自身的[BurningWoundRien_Mask]轉化為[BurningWoundRien]\n- 使自身的[KarmaOfIndexRien]轉化為[KarmaOfIndexRien_2Phase]并対自身施加10層該状態\n- 若自身未帯有[Shin_Rien]，則使自身獲得[Shin_Rien]\n\n現存体力不高于25%時，改変自身模式并大幅強化特定技能",
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>受到単方面攻撃的傷害-75%</u></b></mark></color>\n受到来自[Vibration]、[Burst]与[Sinking]的傷害-75%\n通過[UnlockBuff_Base]恢復理智値時，若自身的理智値低于15点，則使自身的理智値恢復至15点\n\n自身的体力不高于55%并改変自身模式時，触発以下效果\n- 解除除自身固有状態以外的所有状態\n- 使自身的[StackRienSpecialSkill]層数変為0層\n- 使自身獲得[IndexPrescript_RienSecondPhase]\n- 使自身的[BurningWoundRien_Mask]轉化為[BurningWoundRien]\n- 使自身的[KarmaOfIndexRien]轉化為[KarmaOfIndexRien_2Phase]并対自身施加10層該状態\n- 若自身未帯有[Shin_Rien]，則使自身獲得[Shin_Rien]\n\n自身的体力不高于25%時，改変自身模式并大幅強化特定技能",
       "flavor": "他總是覚得自己像是在模倣某个人，却不知道所模倣的究竟是誰，因此曾一度対指令産生懐疑并几乎将其違背。但后来，他意識到了自己変得与誰相似，因而接受了指令之意，成為了完成態的虚假的父輩。"
     },
     {

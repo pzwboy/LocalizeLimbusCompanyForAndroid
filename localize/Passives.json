@@ -63,7 +63,7 @@
     {
       "id": 1050101,
       "name": "覚悟",
-      "desc": "<color=#ffffff>戦斗開始</color>時，若現存<color=#61DA61>体力</color>低于50%，則使<color=#ffffff>自身</color>獲得1層守護 。"
+      "desc": "<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使<color=#ffffff>自身</color>獲得1層守護 。"
     },
     {
       "id": 1050201,
@@ -108,7 +108,7 @@
     {
       "id": 1080101,
       "name": "最后一搏",
-      "desc": "若現存<color=#61DA61>体力</color>低于25%，則使<color=#ffffff>自身</color>的<color=#ffffff>拼点威力</color>+1。"
+      "desc": "進行拼点時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于25%，則使<color=#ffffff>自身</color>的<color=#ffffff>拼点威力</color>+1。"
     },
     {
       "id": 1080201,
@@ -118,7 +118,7 @@
     {
       "id": 1080301,
       "name": "垂死爭扎",
-      "desc": "若現存<color=#61DA61>体力</color>低于50%，則令<color=#ffffff>自身</color>通過技能效果増加的呼吸法 強度額外+1級。"
+      "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則令<color=#ffffff>自身</color>通過技能效果増加的呼吸法 強度額外+1級。"
     },
     {
       "id": 1080401,
@@ -453,7 +453,7 @@
     {
       "id": 1050401,
       "name": "執念之錘",
-      "desc": "<color=#ffffff>戦斗開始</color>時，若現存<color=#61DA61>体力</color>低于50%，則解除<color=#ffffff>自身</color>的1種負面状態并使<color=#ffffff>自身</color>獲得1層狂信 ，1層強壮 与3層守護 。"
+      "desc": "<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則解除<color=#ffffff>自身</color>的1種負面状態并使<color=#ffffff>自身</color>獲得1層狂信 ，1層強壮 与3層守護 。"
     },
     {
       "id": 1090401,
@@ -513,12 +513,12 @@
     {
       "id": 1040401,
       "name": "即興烹任",
-      "desc": "<color=#ffffff>自身</color><color=#7C5738>撃殺</color><color=#ffffff>敵方単位</color>后，使現存<color=#61DA61>体力</color>最低的<color=#ffffff>友方単位</color>恢復15点<color=#61DA61>体力</color>(<color=#7C5738>每回合</color>最多1次)。\n若<color=#ffffff>自身</color>帯有飢渴 ，則将該状態全部消耗并根据其層数相應提高<color=#61DA61>体力</color>恢復量。"
+      "desc": "<color=#ffffff>自身</color><color=#7C5738>撃殺</color><color=#ffffff>敵方単位</color>后，使<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>恢復15点<color=#61DA61>体力</color>(<color=#7C5738>每回合</color>最多1次)。\n若<color=#ffffff>自身</color>帯有飢渴 ，則消耗所有飢渴 并根据消耗的飢渴 層数相應増加<color=#61DA61>体力</color>恢復量。"
     },
     {
       "id": 1040421,
       "name": "藝術風味",
-      "desc": "<color=#ffffff>敵方単位</color>陣亡時，使現存<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>恢復15点<color=#61DA61>体力</color>(<color=#7C5738>每回合</color>最多1次)。"
+      "desc": "<color=#ffffff>敵方単位</color>陣亡時，使<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>恢復15点<color=#61DA61>体力</color>(<color=#7C5738>每回合</color>最多1次)。"
     },
     {
       "id": 1120401,
@@ -528,7 +528,7 @@
     {
       "id": 1120421,
       "name": "協助烹任",
-      "desc": "<color=#ffffff>戦斗開始</color>時，使現存<color=#61DA61>体力</color>最低的<color=#ffffff>友方単位</color>恢復5点<color=#61DA61>体力</color>。\n使良·派 厨師長 良秀的被動技能“即興烹任”的<color=#61DA61>体力</color>恢復量+5。"
+      "desc": "<color=#ffffff>戦斗開始</color>時，使<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>恢復5点<color=#61DA61>体力</color>。\n使良·派 厨師長 良秀的被動技能“即興烹任”的<color=#61DA61>体力</color>恢復量+5。"
     },
     {
       "id": 1100501,
@@ -693,7 +693,7 @@
     {
       "id": 1120601,
       "name": "戦斗盾牌",
-      "desc": "<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>被不低于2个技能指定為<color=#ffffff>目標</color>，則使<color=#ffffff>自身</color>獲得2層防御等級提升 。\n<color=#ffffff>戦斗開始</color>時，若現存<color=#61DA61>体力</color>低于50%，則使<color=#ffffff>自身</color>獲得3層防御等級提升 。"
+      "desc": "<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>被不低于2个技能指定為<color=#ffffff>目標</color>，則使<color=#ffffff>自身</color>獲得2層防御等級提升 。\n<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使<color=#ffffff>自身</color>獲得3層防御等級提升 。"
     },
     {
       "id": 1120621,
@@ -708,12 +708,12 @@
     {
       "id": 1020511,
       "name": "地区保護",
-      "desc": "<color=#ffffff>戦斗開始</color>時，使儀表盤上位于<color=#ffffff>自身</color>兩側的<color=#ffffff>友方単位</color>獲得2層防御等級提升 \n若該<color=#ffffff>友方単位</color>現存<color=#61DA61>体力</color>低于50%，則使其額外獲得2層防御等級提升 "
+      "desc": "<color=#ffffff>戦斗開始</color>時，使儀表盤上位于<color=#ffffff>自身</color>兩側的<color=#ffffff>友方単位</color>獲得2層防御等級提升 \n若其<color=#61DA61>体力</color>低于50%，則使其額外獲得2層防御等級提升 "
     },
     {
       "id": 1020521,
       "name": "受理保護委托",
-      "desc": "<color=#ffffff>戦斗開始</color>時，使現存<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>獲得2層防御等級提升 \n若其現存<color=#61DA61>体力</color>低于50%，則使其額外獲得2層防御等級提升 "
+      "desc": "<color=#ffffff>戦斗開始</color>時，使<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>獲得2層防御等級提升 \n若其<color=#61DA61>体力</color>低于50%，則使其額外獲得2層防御等級提升 "
     },
     {
       "id": 1040501,
@@ -920,26 +920,26 @@
     {
       "id": 1070701,
       "name": "残缺紋身",
-      "desc": "每当<color=#ffffff>友方単位</color>(包括<color=#ffffff>自身</color>)受到攻撃時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp](最多6層)。\n現存<color=#61DA61>体力</color>越低，造成的<color=#ffffff>傷害</color>越高。\n- <color=#ffffff>自身</color>每失去1%<color=#61DA61>体力</color>，使造成的<color=#ffffff>傷害</color>+0.4%。",
-      "summary": "每当受到攻撃時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp]。現存<color=#61DA61>体力</color>越低，造成的<color=#ffffff>傷害</color>越高。"
+      "desc": "包括<color=#ffffff>自身</color>在内的<color=#ffffff>友方単位</color>受到攻撃時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp](最多6層)。\n<color=#ffffff>自身</color>的<color=#61DA61>体力</color>越低，造成的<color=#ffffff>傷害</color>越高。\n- <color=#ffffff>自身</color>每失去1%的<color=#61DA61>体力</color>，使造成的<color=#ffffff>傷害</color>+0.4%。",
+      "summary": "受到攻撃時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp]。<color=#ffffff>自身</color>的<color=#61DA61>体力</color>越低，造成的<color=#ffffff>傷害</color>越高。"
     },
     {
       "id": 1070711,
       "name": "残缺紋身",
-      "desc": "每当<color=#ffffff>友方単位</color>(包括<color=#ffffff>自身</color>)受到攻撃時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp]。若受到攻撃的<color=#ffffff>友方単位</color>属于裴廓德号，則改為獲得2層[AttackUp]与2層[DefenseUp]。(最多9層)\n現存<color=#61DA61>体力</color>越低，造成的<color=#ffffff>傷害</color>越高。\n- <color=#ffffff>自身</color>每失去1%<color=#61DA61>体力</color>，使造成的<color=#ffffff>傷害</color>+1%。",
-      "summary": "每当受到攻撃時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp]。現存<color=#61DA61>体力</color>越低，造成的<color=#ffffff>傷害</color>越高。"
+      "desc": "包括<color=#ffffff>自身</color>在内的<color=#ffffff>友方単位</color>受到攻撃時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp]。若受到攻撃的<color=#ffffff>友方単位</color>属于裴廓德号，則改為獲得2層[AttackUp]与2層[DefenseUp]。(最多9層)\n<color=#ffffff>自身</color>的<color=#61DA61>体力</color>越低，造成的<color=#ffffff>傷害</color>越高。\n- <color=#ffffff>自身</color>每失去1%的<color=#61DA61>体力</color>，使造成的<color=#ffffff>傷害</color>+1%。",
+      "summary": "受到攻撃時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp]。<color=#ffffff>自身</color>的<color=#61DA61>体力</color>越低，造成的<color=#ffffff>傷害</color>越高。"
     },
     {
       "id": 1070721,
       "name": "迫切",
-      "desc": "<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>友方単位</color>現存<color=#61DA61>体力</color>越低，其造成的<color=#ffffff>突刺</color><color=#ffffff>傷害</color>越高\n-<color=#ffffff>自身</color>每失去1%<color=#61DA61>体力</color>，使造成的<color=#ffffff>傷害</color>+0.15%(最多+15%)",
-      "summary": "<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>友方単位</color>現存<color=#61DA61>体力</color>越低，其造成的<color=#ffffff>突刺</color><color=#ffffff>傷害</color>越高"
+      "desc": "<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>友方単位</color>的<color=#61DA61>体力</color>越低，其造成的<color=#ffffff>突刺</color><color=#ffffff>傷害</color>越高\n- 其每失去1%的<color=#61DA61>体力</color>，使造成的<color=#ffffff>傷害</color>+0.15%(最多+15%)",
+      "summary": "<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>友方単位</color>的<color=#61DA61>体力</color>越低，其造成的<color=#ffffff>突刺</color><color=#ffffff>傷害</color>越高"
     },
     {
       "id": 1070731,
       "name": "迫切",
-      "desc": "<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>友方単位</color>現存<color=#61DA61>体力</color>越低，其造成的<color=#ffffff>突刺</color><color=#ffffff>傷害</color>越高\n-<color=#ffffff>自身</color>每失去1%<color=#61DA61>体力</color>，使造成的<color=#ffffff>傷害</color>+0.3%(最多+30%)",
-      "summary": "<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>友方単位</color>現存<color=#61DA61>体力</color>越低，其造成的<color=#ffffff>突刺</color><color=#ffffff>傷害</color>越高"
+      "desc": "<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>友方単位</color>的<color=#61DA61>体力</color>越低，其造成的<color=#ffffff>突刺</color><color=#ffffff>傷害</color>越高\n- 其每失去1%<color=#61DA61>体力</color>，使造成的<color=#ffffff>傷害</color>+0.3%(最多+30%)",
+      "summary": "<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>友方単位</color>的<color=#61DA61>体力</color>越低，其造成的<color=#ffffff>突刺</color><color=#ffffff>傷害</color>越高"
     },
     {
       "id": 1010701,
@@ -1314,7 +1314,7 @@
     {
       "id": 999901,
       "name": "猩紅視綫",
-      "desc": "<color=#7C5738>回合結束</color>時，対現存<color=#61DA61>体力</color>不低于50%的<color=#ffffff>敵方単位</color>在<color=#7C5738>下回合</color>施加3層[Binding]。\n若意圖対<color=#ffffff>自身</color>使用技能的<color=#ffffff>敵方単位</color><color=#61DA61>体力</color>未満，則該<color=#ffffff>敵方単位</color>每剩余<color=#61DA61>体力</color>上限20%的<color=#61DA61>体力</color>，対其施加1層[Reduction]。",
+      "desc": "<color=#7C5738>回合結束</color>時，対<color=#61DA61>体力</color>不低于50%的<color=#ffffff>敵方単位</color>在<color=#7C5738>下回合</color>施加3層[Binding]。\n若意圖対<color=#ffffff>自身</color>使用技能的<color=#ffffff>敵方単位</color><color=#61DA61>体力</color>未満，則該<color=#ffffff>敵方単位</color>每剩余<color=#61DA61>体力</color>上限20%的<color=#61DA61>体力</color>，対其施加1層[Reduction]。",
       "summary": ""
     },
     {
@@ -1480,7 +1480,7 @@
     {
       "id": 1040901,
       "name": "鎮·支",
-      "desc": "除<color=#ffffff>自身</color>以外的<color=#ffffff>友方単位</color>使<color=#ffffff>敵方単位</color>陷入混乱時，<color=#ffffff>自身</color>使用1技能対該<color=#ffffff>敵方単位</color>進行攻撃。(<color=#7C5738>每回合</color>最多1次)\n若一次有多个<color=#ffffff>敵方単位</color>陷入混乱，則指定現存<color=#61DA61>体力</color>最低的<color=#ffffff>敵方単位</color>。(若是異想体，則先判定本体<color=#61DA61>体力</color>，再判定<color=#ffffff>部位</color><color=#61DA61>体力</color>)\n通過該效果使用1技能時，令該技能的<color=#ffffff>硬幣效果</color>対<color=#ffffff>自身</color>額外施加1層[Vibration]，并令最后一枚硬幣命中時使<color=#ffffff>目標</color>[VibrationExplosion]。"
+      "desc": "除<color=#ffffff>自身</color>以外的<color=#ffffff>友方単位</color>使<color=#ffffff>敵方単位</color>陷入混乱時，<color=#ffffff>自身</color>使用1技能対該<color=#ffffff>敵方単位</color>進行攻撃。(<color=#7C5738>每回合</color>最多1次)\n若一次有多个<color=#ffffff>敵方単位</color>陷入混乱，則指定<color=#61DA61>体力</color>最低的<color=#ffffff>敵方単位</color>。(若是異想体，則先判定本体<color=#61DA61>体力</color>，再判定<color=#ffffff>部位</color><color=#61DA61>体力</color>)\n通過該效果使用1技能時，令該技能的<color=#ffffff>硬幣效果</color>対<color=#ffffff>自身</color>額外施加1層[Vibration]，并令最后一枚硬幣命中時使<color=#ffffff>目標</color>[VibrationExplosion]。"
     },
     {
       "id": 1040921,
@@ -1500,7 +1500,7 @@
     {
       "id": 1030901,
       "name": "黄金時間-收取",
-      "desc": "<color=#7C5738>回合結束</color>時，若現存<color=#61DA61>体力</color>為10%~20%，則立即使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限80%的<color=#61DA61>体力</color>。解除<color=#ffffff>自身</color>的混乱。(每場戦斗最多1次)\n\n<color=#ffffff>自身</color>解除[TimeRentalTwoPersonality]時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>1个<color=#ffffff>行動槽</color>的[Aggro]+8"
+      "desc": "<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>為10%~20%，則立即使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限80%的<color=#61DA61>体力</color>。解除<color=#ffffff>自身</color>的混乱。(每場戦斗最多1次)\n\n<color=#ffffff>自身</color>解除[TimeRentalTwoPersonality]時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>1个<color=#ffffff>行動槽</color>的[Aggro]+8"
     },
     {
       "id": 1030921,
@@ -1510,7 +1510,7 @@
     {
       "id": 1090901,
       "name": "黄金時間-対抗",
-      "desc": "<color=#7C5738>回合結束</color>時，若現存<color=#61DA61>体力</color>為16%~20%，則立即使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限60%的<color=#61DA61>体力</color>。解除<color=#ffffff>自身</color>的混乱。(每場戦斗最多1次)\n\n与帯有[TimeSuspend]的<color=#ffffff>目標</color>拼点時，使<color=#ffffff>自身</color>的<color=#ffffff>拼点威力</color>+2\n受到来自帯有[TimeSuspend]的<color=#ffffff>敵方単位</color>的<color=#ffffff>傷害</color>-10%"
+      "desc": "<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>為16%~20%，則立即使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限60%的<color=#61DA61>体力</color>。解除<color=#ffffff>自身</color>的混乱。(每場戦斗最多1次)\n\n与帯有[TimeSuspend]的<color=#ffffff>目標</color>拼点時，使<color=#ffffff>自身</color>的<color=#ffffff>拼点威力</color>+2\n受到来自帯有[TimeSuspend]的<color=#ffffff>敵方単位</color>的<color=#ffffff>傷害</color>-10%"
     },
     {
       "id": 1090921,
@@ -1546,7 +1546,7 @@
     {
       "id": 1021011,
       "name": "電流解体",
-      "desc": "本場戦斗中，每当<color=#ffffff>自身</color>累計消耗10層[Charge]時，使<color=#ffffff>自身</color>増加1級[Charge]強度\n若<color=#ffffff>自身</color>的[Charge]強度不低于2級，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+(<color=#ffffff>自身</color>的[Charge]強度×3)%(最多+15%)\n<style=\"highlight\">- 若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于50%，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>額外+(<color=#ffffff>自身</color>的[Charge]強度×5)%(最多+25%)</style>\n\n<color=#7C5738>撃殺</color><color=#ffffff>敵方単位</color>時，使<color=#ffffff>自身</color>与[Charge]層数最低的<style=\"highlight\">2</style>名<color=#ffffff>友方単位</color>獲得<style=\"highlight\">(<color=#ffffff>自身</color>的[Charge]強度+2)</style>層[Charge](最多<style=\"highlight\">5</style>層，優先适用于擁有消耗或獲得[Charge]的技能的<color=#ffffff>友方単位</color>)",
+      "desc": "本場戦斗中，每当<color=#ffffff>自身</color>累計消耗10層[Charge]時，使<color=#ffffff>自身</color>増加1級[Charge]強度\n若<color=#ffffff>自身</color>的[Charge]強度不低于2級，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+(<color=#ffffff>自身</color>的[Charge]強度×3)%(最多+15%)\n<style=\"highlight\">- 若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>低于50%，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>額外+(<color=#ffffff>自身</color>的[Charge]強度×5)%(最多+25%)</style>\n\n<color=#7C5738>撃殺</color><color=#ffffff>敵方単位</color>時，使<color=#ffffff>自身</color>与[Charge]層数最低的<style=\"highlight\">2</style>名<color=#ffffff>友方単位</color>獲得<style=\"highlight\">(<color=#ffffff>自身</color>的[Charge]強度+2)</style>層[Charge](最多<style=\"highlight\">5</style>層，優先适用于擁有消耗或獲得[Charge]的技能的<color=#ffffff>友方単位</color>)",
       "summary": "每当<color=#ffffff>自身</color>累計消耗10層[Charge]時，使<color=#ffffff>自身</color>増加[Charge]強度\n[Charge]強度不低于2級時，造成的<color=#ffffff>傷害</color>増加\n<color=#7C5738>撃殺</color><color=#ffffff>敵方単位</color>時，<color=#ffffff>自身</color>与2名<color=#ffffff>友方単位</color>獲得[Charge]層数"
     },
     {
@@ -1626,8 +1626,8 @@
     {
       "id": 1041021,
       "name": "吃完就快睡",
-      "desc": "<color=#ffffff>戦斗開始</color>時，\n- 使現存<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>恢復3点<color=#61DA61>体力</color>\n- 使<color=#81BBE8>理智値</color>最低的1名<color=#ffffff>友方単位</color>恢復3点<color=#81BBE8>理智値</color>",
-      "summary": "使現存<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>恢復<color=#61DA61>体力</color>，使<color=#81BBE8>理智値</color>最低的1名<color=#ffffff>友方単位</color>恢復<color=#81BBE8>理智値</color>"
+      "desc": "<color=#ffffff>戦斗開始</color>時，\n- 使<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>恢復3点<color=#61DA61>体力</color>\n- 使<color=#81BBE8>理智値</color>最低的1名<color=#ffffff>友方単位</color>恢復3点<color=#81BBE8>理智値</color>",
+      "summary": "使<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>恢復<color=#61DA61>体力</color>，使<color=#81BBE8>理智値</color>最低的1名<color=#ffffff>友方単位</color>恢復<color=#81BBE8>理智値</color>"
     },
     {
       "id": 1011001,
@@ -1690,7 +1690,7 @@
     {
       "id": 1081021,
       "name": "緊急保護",
-      "desc": "<color=#ffffff>戦斗開始</color>時，使現存<color=#61DA61>体力</color>与上<color=#7C5738>回合開始</color>時<color=#61DA61>体力</color>相比減少比例最高的人格獲得2層[DefenseUp]。"
+      "desc": "<color=#ffffff>戦斗開始</color>時，使<color=#61DA61>体力</color>与上<color=#7C5738>回合開始</color>時<color=#61DA61>体力</color>相比減少比例最高的人格獲得2層[DefenseUp]。"
     },
     {
       "id": 1101001,
@@ -1700,7 +1700,7 @@
     {
       "id": 1101021,
       "name": "保護委托対象",
-      "desc": "<color=#7C5738>回合結束</color>時，使現存<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>在<color=#7C5738>下回合</color>獲得1層[Agility]与3層[DefenseUp]"
+      "desc": "<color=#7C5738>回合結束</color>時，使<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>在<color=#7C5738>下回合</color>獲得1層[Agility]与3層[DefenseUp]"
     },
     {
       "id": 1051101,
@@ -1863,7 +1863,7 @@
     {
       "id": 1031021,
       "name": "“族人們啊，去満足圧抑已久的飢餓叭”",
-      "desc": "<color=#ffffff>戦斗開始</color>時，現存<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>每失去20%的<color=#61DA61>体力</color>，使其獲得1層[AttackDmgUp]。(最多3層)\n- 若該<color=#ffffff>友方単位</color>属于<血魔>，則改為每失去15%的<color=#61DA61>体力</color>，獲得1層[AttackDmgUp]。(最多3層)"
+      "desc": "<color=#ffffff>戦斗開始</color>時，<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>每失去20%的<color=#61DA61>体力</color>，使其獲得1層[AttackDmgUp]。(最多3層)\n- 若該<color=#ffffff>友方単位</color>属于<血魔>，則改為每失去15%的<color=#61DA61>体力</color>，獲得1層[AttackDmgUp]。(最多3層)"
     },
     {
       "id": 1061101,
@@ -2156,8 +2156,8 @@
     {
       "id": 1081221,
       "name": "余桓",
-      "desc": "本場戦斗中若<color=#ffffff>自身</color>陣亡，則<color=#7C5738>下回合</color>的<color=#ffffff>戦斗開始</color>時使解除待命的人格(待命人員編隊順序最靠前的単位)獲得[CheerUpXichun]\n\n連續遭遇戦中，若<color=#ffffff>自身</color>処于待命或撤退状態，則触発以下效果\n<color=#ffffff>戦斗開始</color>時，使現存<color=#61DA61>体力</color>不高于<color=#61DA61>体力</color>上限的50%且使用了守備技能的人格中最先編入的人格在<color=#7C5738>回合結束</color>時解除因受到<color=#ffffff>傷害</color>而陷入的混乱，并使其進行[RetreatForCommon](每場戦斗最多2次)",
-      "summary": "<color=#ffffff>戦斗開始</color>時，使現存<color=#61DA61>体力</color>不高于<color=#61DA61>体力</color>上限的50%且使用了守備技能的人格在<color=#7C5738>回合結束</color>時撤退"
+      "desc": "本場戦斗中若<color=#ffffff>自身</color>陣亡，則<color=#7C5738>下回合</color>的<color=#ffffff>戦斗開始</color>時使解除待命的人格(待命人員編隊順序最靠前的単位)獲得[CheerUpXichun]\n\n連續遭遇戦中，若<color=#ffffff>自身</color>処于待命或撤退状態，則触発以下效果\n<color=#ffffff>戦斗開始</color>時，使<color=#61DA61>体力</color>不高于<color=#61DA61>体力</color>上限的50%且使用了守備技能的人格中最先編入的人格在<color=#7C5738>回合結束</color>時解除因受到<color=#ffffff>傷害</color>而陷入的混乱，并使其進行[RetreatForCommon](每場戦斗最多2次)",
+      "summary": "<color=#ffffff>戦斗開始</color>時，使<color=#61DA61>体力</color>不高于<color=#61DA61>体力</color>上限的50%且使用了守備技能的人格在<color=#7C5738>回合結束</color>時撤退"
     },
     {
       "id": 1101301,
@@ -2297,7 +2297,7 @@
     {
       "id": 1111301,
       "name": "黄金時間-共振",
-      "desc": "<color=#7C5738>回合結束</color>時，若現存<color=#61DA61>体力</color>為10%~20%，則立即使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限80%的<color=#61DA61>体力</color>。解除<color=#ffffff>自身</color>的混乱(每場戦斗最多1次)\n\n若<color=#ffffff>自身</color>帯有[TimeRentalTwoPersonality]，則使<color=#ffffff>自身</color>的技能<color=#ffffff>最終威力</color>+1",
+      "desc": "<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>為10%~20%，則立即使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限80%的<color=#61DA61>体力</color>。解除<color=#ffffff>自身</color>的混乱(每場戦斗最多1次)\n\n若<color=#ffffff>自身</color>帯有[TimeRentalTwoPersonality]，則使<color=#ffffff>自身</color>的技能<color=#ffffff>最終威力</color>+1",
       "summary": "帯有[TimeRentalTwoPersonality]時，技能的<color=#ffffff>最終威力</color>+1"
     },
     {
@@ -2417,7 +2417,7 @@
     {
       "id": 1071311,
       "name": "擁堵清理用装甲",
-      "desc": "- <color=#ffffff>戦斗開始</color>時，若現存<color=#61DA61>体力</color>低于<color=#61DA61>体力</color>上限的50%，則使<color=#ffffff>自身</color>獲得(<color=#ffffff>自身</color>的[Charge]強度×5)点<color=#81BBE8>護盾</color>(最多25点)\n- 受到攻撃前，使<color=#ffffff>自身</color>獲得(<color=#ffffff>自身</color>的[Charge]強度)点<color=#81BBE8>護盾</color>(最多5点，<color=#7C5738>每回合</color>最多3次)\n- 通過<color=#ffffff>自身</color>的技能使<color=#ffffff>自身</color>獲得溢出最大[Charge]層数的[Charge]層数，則每溢出1層[Charge]，使該技能造成的<color=#ffffff>傷害</color>+3%(最多+15%)"
+      "desc": "- <color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于<color=#61DA61>体力</color>上限的50%，則使<color=#ffffff>自身</color>獲得(<color=#ffffff>自身</color>的[Charge]強度×5)点<color=#81BBE8>護盾</color>(最多25点)\n- 受到攻撃前，使<color=#ffffff>自身</color>獲得(<color=#ffffff>自身</color>的[Charge]強度)点<color=#81BBE8>護盾</color>(最多5点，<color=#7C5738>每回合</color>最多3次)\n- 通過<color=#ffffff>自身</color>的技能使<color=#ffffff>自身</color>獲得溢出最大[Charge]層数的[Charge]層数，則每溢出1層[Charge]，使該技能造成的<color=#ffffff>傷害</color>+3%(最多+15%)"
     },
     {
       "id": 1071321,
@@ -2427,13 +2427,13 @@
     {
       "id": 1051301,
       "name": "“披上鮮血、戴上面具，听从血液的駆使叭”",
-      "desc": "<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>帯有[BloodArmorMeursault]，則根据其層数使<color=#ffffff>自身</color>獲得以下效果\n- 若不低于3層，則使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp]\n- 若不低于4層，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility]\n\n攻撃命中帯有[Laceration]的<color=#ffffff>敵方単位</color>時，若現存<color=#61DA61>体力</color>低于<color=#61DA61>体力</color>上限的30%，則使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限30%的<color=#61DA61>体力</color>(每場戦斗最多1次，向下取整)",
+      "desc": "<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>帯有[BloodArmorMeursault]，則根据其層数使<color=#ffffff>自身</color>獲得以下效果\n- 若不低于3層，則使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[DefenseUp]\n- 若不低于4層，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility]\n\n攻撃命中帯有[Laceration]的<color=#ffffff>敵方単位</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于30%，則使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限30%的<color=#61DA61>体力</color>(每場戦斗最多1次，向下取整)",
       "summary": "符合条件時，使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限30%的<color=#61DA61>体力</color>"
     },
     {
       "id": 1051311,
       "name": "“披上鮮血、戴上面具，听从血液的駆使叭”",
-      "desc": "<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>帯有[BloodArmorMeursault]，則根据其層数使<color=#ffffff>自身</color>獲得以下效果\n- 若不低于3層，則使<color=#ffffff>自身</color>獲得<style=\"highlight\">2</style>層[AttackUp]与<style=\"highlight\">2</style>層[DefenseUp]\n- 若不低于4層，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得<style=\"highlight\">2</style>層[Agility]\n\n<style=\"highlight\"><color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>帯有[FocusOnActing]，則令<color=#ffffff>自身</color>命中<color=#ffffff>敵方単位</color>時対該<color=#ffffff>敵方単位</color>施加1層[ParadeConcentration](<color=#7C5738>每回合</color>最多2次，包括E.G.O技能)</style>\n\n攻撃命中帯有[Laceration]的<color=#ffffff>敵方単位</color>時，若現存<color=#61DA61>体力</color>低于<color=#61DA61>体力</color>上限的30%，則使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限30%的<color=#61DA61>体力</color>(每場戦斗最多1次，向下取整)",
+      "desc": "<color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>帯有[BloodArmorMeursault]，則根据其層数使<color=#ffffff>自身</color>獲得以下效果\n- 若不低于3層，則使<color=#ffffff>自身</color>獲得<style=\"highlight\">2</style>層[AttackUp]与<style=\"highlight\">2</style>層[DefenseUp]\n- 若不低于4層，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得<style=\"highlight\">2</style>層[Agility]\n\n<style=\"highlight\"><color=#ffffff>戦斗開始</color>時，若<color=#ffffff>自身</color>帯有[FocusOnActing]，則令<color=#ffffff>自身</color>命中<color=#ffffff>敵方単位</color>時対該<color=#ffffff>敵方単位</color>施加1層[ParadeConcentration](<color=#7C5738>每回合</color>最多2次，包括E.G.O技能)</style>\n\n攻撃命中帯有[Laceration]的<color=#ffffff>敵方単位</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于30%，則使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限30%的<color=#61DA61>体力</color>(每場戦斗最多1次，向下取整)",
       "summary": "符合条件時，対<color=#ffffff>目標</color>施加1層[ParadeConcentration]\n符合条件時，使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限30%的<color=#61DA61>体力</color>"
     },
     {
@@ -2480,14 +2480,14 @@
     {
       "id": 1121301,
       "name": "家族粛清者",
-      "desc": "若<color=#ffffff>自身</color><color=#7C5738>撃殺</color><color=#ffffff>目標</color>或破坏<color=#ffffff>部位</color>，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[PenetrateResultUp](<color=#7C5738>每回合</color>最多1次)\n\n使用基礎攻撃技能時，若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>，則<color=#7C5737>速度値</color>每<color=#7C5738>相差</color>2点，対<color=#ffffff>目標</color>施加1層[Disarming](<color=#7C5738>每回合</color>最多1層)\n\n<color=#ffffff>友方単位</color>使用基礎攻撃技能攻撃后，若<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%，則対<color=#ffffff>目標</color>使用“慈悲”(<color=#7C5738>每回合</color>最多1次)",
+      "desc": "若<color=#ffffff>自身</color><color=#7C5738>撃殺</color><color=#ffffff>目標</color>或破坏<color=#ffffff>部位</color>，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[PenetrateResultUp](<color=#7C5738>每回合</color>最多1次)\n\n使用基礎攻撃技能時，若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>，則<color=#7C5737>速度値</color>每<color=#7C5738>相差</color>2点，対<color=#ffffff>目標</color>施加1層[Disarming](<color=#7C5738>每回合</color>最多1層)\n\n<color=#ffffff>友方単位</color>使用基礎攻撃技能攻撃后，若<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%，則対<color=#ffffff>目標</color>使用“慈悲”(<color=#7C5738>每回合</color>最多1次)",
       "summary": "獲得[PenetrateResultUp]\n施加[Disarming]\n使用“慈悲”",
       "undefined": "-"
     },
     {
       "id": 1121311,
       "name": "家族粛清者",
-      "desc": "若<color=#ffffff>自身</color><color=#7C5738>撃殺</color><color=#ffffff>目標</color>或破坏<color=#ffffff>部位</color>，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得2層[PenetrateResultUp](<color=#7C5738>每回合</color>最多1次)\n\n使用基礎攻撃技能時，若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>，則<color=#7C5737>速度値</color>每<color=#7C5738>相差</color>2点，対<color=#ffffff>目標</color>施加1層[Disarming](<color=#7C5738>每回合</color>最多2層)\n\n<color=#ffffff>友方単位</color>使用基礎攻撃技能攻撃后，若<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%，則対<color=#ffffff>目標</color>使用“慈悲”(<color=#7C5738>每回合</color>最多1次)\n- 若攻撃結束后僅有1名<color=#ffffff>敵方単位</color>存活，則<color=#ffffff>目標</color>陷入混乱時也会触発本被動",
+      "desc": "若<color=#ffffff>自身</color><color=#7C5738>撃殺</color><color=#ffffff>目標</color>或破坏<color=#ffffff>部位</color>，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得2層[PenetrateResultUp](<color=#7C5738>每回合</color>最多1次)\n\n使用基礎攻撃技能時，若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>，則<color=#7C5737>速度値</color>每<color=#7C5738>相差</color>2点，対<color=#ffffff>目標</color>施加1層[Disarming](<color=#7C5738>每回合</color>最多2層)\n\n<color=#ffffff>友方単位</color>使用基礎攻撃技能攻撃后，若<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%，則対<color=#ffffff>目標</color>使用“慈悲”(<color=#7C5738>每回合</color>最多1次)\n- 若攻撃結束后僅有1名<color=#ffffff>敵方単位</color>存活，則<color=#ffffff>目標</color>陷入混乱時也会触発本被動",
       "summary": "獲得[PenetrateResultUp]\n施加[Disarming]\n使用“慈悲”",
       "undefined": "-"
     },
@@ -2572,8 +2572,8 @@
     {
       "id": 1091411,
       "name": "圣誕飾角",
-      "desc": "本場戦斗中，每当<color=#ffffff>自身</color>累計消耗10層[Charge]時，使<color=#ffffff>自身</color>増加1級[Charge]強度\n\n<color=#ffffff>自身</color>使用使<color=#ffffff>敵方単位</color>増加[Sinking]強度的基礎攻撃技能時，若主要<color=#ffffff>目標</color>未帯有[Sinking]，則使<color=#ffffff>自身</color>増加5級[Sinking]強度并使該技能増加的[Sinking]強度変為2倍(<color=#7C5738>每回合</color>最多1次，若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n\n<style=\"highlight\">若現存<color=#61DA61>体力</color>低于35%，則使<color=#ffffff>自身</color>基礎攻撃技能的<color=#ffffff>最終威力</color>+1</style>",
-      "summary": "若<color=#ffffff>敵方単位</color>未帯有[Sinking]，則使<color=#ffffff>自身</color>増加[Sinking]強度并令増加的[Sinking]強度増加\n現存<color=#61DA61>体力</color>低于35%時，使<color=#ffffff>自身</color>的<color=#ffffff>最終威力</color>+1"
+      "desc": "本場戦斗中，每当<color=#ffffff>自身</color>累計消耗10層[Charge]時，使<color=#ffffff>自身</color>増加1級[Charge]強度\n\n<color=#ffffff>自身</color>使用使<color=#ffffff>敵方単位</color>増加[Sinking]強度的基礎攻撃技能時，若主要<color=#ffffff>目標</color>未帯有[Sinking]，則使<color=#ffffff>自身</color>増加5級[Sinking]強度并使該技能増加的[Sinking]強度変為2倍(<color=#7C5738>每回合</color>最多1次，若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n\n<style=\"highlight\">若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于35%，則使<color=#ffffff>自身</color>基礎攻撃技能的<color=#ffffff>最終威力</color>+1</style>",
+      "summary": "若<color=#ffffff>敵方単位</color>未帯有[Sinking]，則使<color=#ffffff>自身</color>増加[Sinking]強度并令増加的[Sinking]強度増加\n<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于35%時，使<color=#ffffff>自身</color>的<color=#ffffff>最終威力</color>+1"
     },
     {
       "id": 1091421,
@@ -2601,7 +2601,7 @@
     {
       "id": 1111421,
       "name": "蒼鷹之眼",
-      "desc": "<color=#ffffff>戦斗開始</color>時，使現存<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>在<color=#7C5738>下回合</color>獲得1層[Protection]",
+      "desc": "<color=#ffffff>戦斗開始</color>時，使<color=#61DA61>体力</color>比例最低的1名<color=#ffffff>友方単位</color>在<color=#7C5738>下回合</color>獲得1層[Protection]",
       "summary": "獲得守護 "
     },
     {
@@ -2818,7 +2818,7 @@
     {
       "id": 1121503,
       "name": "交流放電支援",
-      "desc": "<color=#7C5738>回合開始</color>時，若包括<color=#ffffff>自身</color>在内身着E.G.O装備的<color=#ffffff>友方単位</color>数不低于3名，\n則使身着E.G.O装備的<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得1層[AttackUp]\n\n<color=#ffffff>自身</color>通過AEDD 格里高尓的E.G.O被動效果消耗[Charge]層数時，若<color=#ffffff>自身</color>的[Charge]層数不高于12層，則正面命中時改為消耗<color=#ffffff>自身</color>4点<color=#81BBE8>護盾</color>或<color=#61DA61>体力</color>触発效果，而非消耗2層[Charge]\n- 該效果僅在現存<color=#61DA61>体力</color>不低于25%時生效"
+      "desc": "<color=#7C5738>回合開始</color>時，若包括<color=#ffffff>自身</color>在内身着E.G.O装備的<color=#ffffff>友方単位</color>数不低于3名，\n則使身着E.G.O装備的<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得1層[AttackUp]\n\n<color=#ffffff>自身</color>通過AEDD 格里高尓的E.G.O被動效果消耗[Charge]層数時，若<color=#ffffff>自身</color>的[Charge]層数不高于12層，則正面命中時改為消耗<color=#ffffff>自身</color>4点<color=#81BBE8>護盾</color>或<color=#61DA61>体力</color>触発效果，而非消耗2層[Charge]\n- 該效果僅在<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于25%時生效"
     },
     {
       "id": 1121501,
@@ -3005,13 +3005,13 @@
     {
       "id": 1111503,
       "name": "封印之剣[莱瓦汀]",
-      "desc": "戦斗中首次登場時，使<color=#ffffff>自身</color>獲得[MiddleFatherSwordOneOutis]\n\n若現存<color=#61DA61>体力</color>低于80%，則<color=#ffffff>自身</color>的技能結束后使用“拆開包装叭”進行単方面攻撃并使<color=#ffffff>自身</color>的[MiddleFatherSwordOneOutis]轉化為[MiddleFatherSwordTwoOutis]",
+      "desc": "戦斗中首次登場時，使<color=#ffffff>自身</color>獲得[MiddleFatherSwordOneOutis]\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于80%，則<color=#ffffff>自身</color>的技能結束后使用“拆開包装叭”進行単方面攻撃并使<color=#ffffff>自身</color>的[MiddleFatherSwordOneOutis]轉化為[MiddleFatherSwordTwoOutis]",
       "flavor": "“都市深処的廃墟。超過一定深度之后，其下已不再属于都市的范畴。它是在這様的廃墟之中，等待終結的存在之一所揮動的剣之碎片，一片力量全部処于休眠之中的残滓。\n……宁是這么講述的。就像傳説中的那様，真的是一把超帥的剣。大哥、大姐。”"
     },
     {
       "id": 1111513,
       "name": "封印之剣[莱瓦汀]",
-      "desc": "戦斗中首次登場時，使<color=#ffffff>自身</color>獲得[MiddleFatherSwordOneOutis]\n\n<style=\"highlight\">根据獲得的剣的階段，相應使<color=#ffffff>自身</color>獲得以下的[CountSkillMidOutis]\n- [MiddleFatherSwordOneOutis]：獲得1層[CountSkillMidOutis]\n- [MiddleFatherSwordTwoOutis]：獲得2層[CountSkillMidOutis]\n- [MiddleFatherSwordThreeOutis]：獲得2層[CountSkillMidOutis]\n\n満足以下条件時，使<color=#ffffff>自身</color>的[CountSkillMidOutis]層数減少1層(<color=#7C5738>每回合</color>最多1次)\n- 使用技能“<noparse>仇怨</noparse>重踏”時(包括通過反撃使用)\n- <color=#9702DE>嫉炉</color><color=#7C5738>完全</color><color=#7C5738>共鳴</color>数總計不低于6的<color=#7C5738>回合結束</color>時\n\n若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，則<color=#ffffff>自身</color>的技能結束后使用“拆開包装叭”進行単方面攻撃\n- <color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，且<color=#7C5738>本回合</color><color=#ffffff>自身</color>未使用“拆開包装叭”，則<color=#7C5738>下回合</color><color=#ffffff>戦斗開始</color>時使用“拆開包装叭” \n- 若<color=#ffffff>自身</color>的剣処于[MiddleFatherSwordOneOutis]状態且現存<color=#61DA61>体力</color>低于80%，則无視[CountSkillMidOutis]層数使用“拆開包装叭”\n\n若現存<color=#61DA61>体力</color>不高于50%，則使<color=#ffffff>自身</color>獲得3層[MiddleFatherGutsOutis](每場戦斗最多1次)\n\n戦斗中<color=#ffffff>自身</color>首次陷入混乱時，<color=#7C5738>回合結束</color>時解除<color=#ffffff>自身</color>的混乱并使<color=#ffffff>自身</color>獲得15層[ResentmentSpiderOutis](不包括強制混乱)\n\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的[ResentmentSpiderOutis]層数為15層，則使<color=#ffffff>自身</color>的1个基礎技能轉化為“<noparse>仇怨</noparse>重踏”或“即刻処刑”(每場戦斗最多3次)\n- 僅対位于儀表盤最左側<color=#ffffff>行動槽</color>下方一行的技能生效\n- 若該<color=#ffffff>行動槽</color>已有該技能，則不会触発該效果</style>",
+      "desc": "戦斗中首次登場時，使<color=#ffffff>自身</color>獲得[MiddleFatherSwordOneOutis]\n\n<style=\"highlight\">根据獲得的剣的階段，相應使<color=#ffffff>自身</color>獲得以下的[CountSkillMidOutis]\n- [MiddleFatherSwordOneOutis]：獲得1層[CountSkillMidOutis]\n- [MiddleFatherSwordTwoOutis]：獲得2層[CountSkillMidOutis]\n- [MiddleFatherSwordThreeOutis]：獲得2層[CountSkillMidOutis]\n\n満足以下条件時，使<color=#ffffff>自身</color>的[CountSkillMidOutis]層数減少1層(<color=#7C5738>每回合</color>最多1次)\n- 使用技能“<noparse>仇怨</noparse>重踏”時(包括通過反撃使用)\n- <color=#9702DE>嫉炉</color><color=#7C5738>完全</color><color=#7C5738>共鳴</color>数總計不低于6的<color=#7C5738>回合結束</color>時\n\n若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，則<color=#ffffff>自身</color>的技能結束后使用“拆開包装叭”進行単方面攻撃\n- <color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，且<color=#7C5738>本回合</color><color=#ffffff>自身</color>未使用“拆開包装叭”，則<color=#7C5738>下回合</color><color=#ffffff>戦斗開始</color>時使用“拆開包装叭” \n- 若<color=#ffffff>自身</color>的剣処于[MiddleFatherSwordOneOutis]状態且<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于80%，則无視[CountSkillMidOutis]層数使用“拆開包装叭”\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于50%，則使<color=#ffffff>自身</color>獲得3層[MiddleFatherGutsOutis](每場戦斗最多1次)\n\n戦斗中<color=#ffffff>自身</color>首次陷入混乱時，<color=#7C5738>回合結束</color>時解除<color=#ffffff>自身</color>的混乱并使<color=#ffffff>自身</color>獲得15層[ResentmentSpiderOutis](不包括強制混乱)\n\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的[ResentmentSpiderOutis]層数為15層，則使<color=#ffffff>自身</color>的1个基礎技能轉化為“<noparse>仇怨</noparse>重踏”或“即刻処刑”(每場戦斗最多3次)\n- 僅対位于儀表盤最左側<color=#ffffff>行動槽</color>下方一行的技能生效\n- 若該<color=#ffffff>行動槽</color>已有該技能，則不会触発該效果</style>",
       "flavor": "“都市深処的廃墟。超過一定深度之后，其下已不再属于都市的范畴。它是在這様的廃墟之中，等待終結的存在之一所揮動的剣之碎片，一片力量全部処于休眠之中的残滓。\n……宁是這么講述的。就像傳説中的那様，真的是一把超帥的剣。大哥、大姐。”"
     },
     {
@@ -3027,7 +3027,7 @@
     {
       "id": 1111506,
       "name": "閨女…謝了。",
-      "desc": "若<color=#ffffff>自身</color>的剣処于[MiddleFatherSwordFourOutis]状態，則現存<color=#61DA61>体力</color>低于20%的<color=#ffffff>友方単位</color>与<color=#ffffff>敵方単位</color>拼点失敗時，指定該<color=#ffffff>敵方単位</color>為主要<color=#ffffff>目標</color>，該<color=#ffffff>友方単位</color>為次要<color=#ffffff>目標</color>，使用“永不遺忘閨女為家人犠牲的心意，我会如数奉還”(每場戦斗最多1次)\n- 蜘蛛巢 中指 子輩 以實瑪利判定触発的<color=#61DA61>体力</color>条件改為30%\n\n該技能<color=#7C5738>撃殺</color>属于中指的<color=#ffffff>友方単位</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[VioletDamageUp]\n- <color=#7C5738>撃殺</color>蜘蛛巢 中指 子輩 以實瑪利時，改為在<color=#7C5738>下回合</color>獲得[MidFamilyOutis]"
+      "desc": "若<color=#ffffff>自身</color>的剣処于[MiddleFatherSwordFourOutis]状態，則<color=#61DA61>体力</color>低于20%的<color=#ffffff>友方単位</color>与<color=#ffffff>敵方単位</color>拼点失敗時，指定該<color=#ffffff>敵方単位</color>為主要<color=#ffffff>目標</color>，該<color=#ffffff>友方単位</color>為次要<color=#ffffff>目標</color>，使用“永不遺忘閨女為家人犠牲的心意，我会如数奉還”(每場戦斗最多1次)\n- 蜘蛛巢 中指 子輩 以實瑪利判定触発的<color=#61DA61>体力</color>条件改為30%\n\n該技能<color=#7C5738>撃殺</color>属于中指的<color=#ffffff>友方単位</color>時，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[VioletDamageUp]\n- <color=#7C5738>撃殺</color>蜘蛛巢 中指 子輩 以實瑪利時，改為在<color=#7C5738>下回合</color>獲得[MidFamilyOutis]"
     },
     {
       "id": 1111521,
@@ -3037,7 +3037,7 @@
     {
       "id": 1111507,
       "name": "封印之剣[莱瓦汀]",
-      "desc": "戦斗中首次登場時，使<color=#ffffff>自身</color>獲得[MiddleFatherSwordOneOutis]\n\n<style=\"highlight\"><color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，則根据獲得的剣的階段，相應使<color=#ffffff>自身</color>獲得以下的[CountSkillMidOutis]\n- [MiddleFatherSwordOneOutis]：獲得1層[CountSkillMidOutis]\n- [MiddleFatherSwordTwoOutis]：獲得2層[CountSkillMidOutis]\n- [MiddleFatherSwordThreeOutis]：獲得2層[CountSkillMidOutis]\n\n満足以下条件時，使<color=#ffffff>自身</color>的[CountSkillMidOutis]層数減少1層(<color=#7C5738>每回合</color>最多1次)\n- 使用技能“<noparse>仇怨</noparse>重踏”時(包括通過反撃使用)\n- <color=#9702DE>嫉炉</color><color=#7C5738>完全</color><color=#7C5738>共鳴</color>数總計不低于6的<color=#7C5738>回合結束</color>時\n\n若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，則<color=#ffffff>自身</color>的技能結束后使用“拆開包装叭”進行単方面攻撃\n- <color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，且<color=#7C5738>本回合</color><color=#ffffff>自身</color>未使用“拆開包装叭”，則<color=#7C5738>下回合</color><color=#ffffff>戦斗開始</color>時使用“拆開包装叭” \n- 若<color=#ffffff>自身</color>的剣処于[MiddleFatherSwordOneOutis]状態且現存<color=#61DA61>体力</color>低于80%，則无視[CountSkillMidOutis]層数使用“拆開包装叭”\n\n若現存<color=#61DA61>体力</color>不高于50%，則使<color=#ffffff>自身</color>獲得3層[MiddleFatherGutsOutis](每場戦斗最多1次)\n\n戦斗中<color=#ffffff>自身</color>首次陷入混乱時，<color=#7C5738>回合結束</color>時解除<color=#ffffff>自身</color>的混乱并使<color=#ffffff>自身</color>獲得15層[ResentmentSpiderOutis](不包括強制混乱)\n\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的[ResentmentSpiderOutis]層数為15層，則使<color=#ffffff>自身</color>的1个基礎技能轉化為“<noparse>仇怨</noparse>重踏”或“即刻処刑”(每場戦斗最多3次)\n- 僅対位于儀表盤最左側<color=#ffffff>行動槽</color>下方一行的技能生效\n- 若該<color=#ffffff>行動槽</color>已有該技能，則不会触発該效果</style>",
+      "desc": "戦斗中首次登場時，使<color=#ffffff>自身</color>獲得[MiddleFatherSwordOneOutis]\n\n<style=\"highlight\"><color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，則根据獲得的剣的階段，相應使<color=#ffffff>自身</color>獲得以下的[CountSkillMidOutis]\n- [MiddleFatherSwordOneOutis]：獲得1層[CountSkillMidOutis]\n- [MiddleFatherSwordTwoOutis]：獲得2層[CountSkillMidOutis]\n- [MiddleFatherSwordThreeOutis]：獲得2層[CountSkillMidOutis]\n\n満足以下条件時，使<color=#ffffff>自身</color>的[CountSkillMidOutis]層数減少1層(<color=#7C5738>每回合</color>最多1次)\n- 使用技能“<noparse>仇怨</noparse>重踏”時(包括通過反撃使用)\n- <color=#9702DE>嫉炉</color><color=#7C5738>完全</color><color=#7C5738>共鳴</color>数總計不低于6的<color=#7C5738>回合結束</color>時\n\n若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，則<color=#ffffff>自身</color>的技能結束后使用“拆開包装叭”進行単方面攻撃\n- <color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[CountSkillMidOutis]層数為0層，且<color=#7C5738>本回合</color><color=#ffffff>自身</color>未使用“拆開包装叭”，則<color=#7C5738>下回合</color><color=#ffffff>戦斗開始</color>時使用“拆開包装叭” \n- 若<color=#ffffff>自身</color>的剣処于[MiddleFatherSwordOneOutis]状態且<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于80%，則无視[CountSkillMidOutis]層数使用“拆開包装叭”\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于50%，則使<color=#ffffff>自身</color>獲得3層[MiddleFatherGutsOutis](每場戦斗最多1次)\n\n戦斗中<color=#ffffff>自身</color>首次陷入混乱時，<color=#7C5738>回合結束</color>時解除<color=#ffffff>自身</color>的混乱并使<color=#ffffff>自身</color>獲得15層[ResentmentSpiderOutis](不包括強制混乱)\n\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的[ResentmentSpiderOutis]層数為15層，則使<color=#ffffff>自身</color>的1个基礎技能轉化為“<noparse>仇怨</noparse>重踏”或“即刻処刑”(每場戦斗最多3次)\n- 僅対位于儀表盤最左側<color=#ffffff>行動槽</color>下方一行的技能生效\n- 若該<color=#ffffff>行動槽</color>已有該技能，則不会触発該效果</style>",
       "flavor": "“都市深処的廃墟。超過一定深度之后，其下已不再属于都市的范畴。它是在這様的廃墟之中，等待終結的存在之一所揮動的剣之碎片，一片力量全部処于休眠之中的残滓。\n……宁是這么講述的。就像傳説中的那様，真的是一把超帥的剣。大哥、大姐。”"
     },
     {
@@ -3137,7 +3137,7 @@
     {
       "id": 1091603,
       "name": "伯納特利家族之耻",
-      "desc": "<color=#ffffff>自身</color>每消耗1発[AccelBullet]，使<color=#ffffff>自身</color>増加2級[Breath]強度并使<color=#ffffff>自身</color>獲得2層[Breath]\n擲出消耗[AccelBullet]的硬幣時，即使<color=#ffffff>自身</color>消耗了所有[AccelBullet]，攻撃也不会取消\n\n<color=#ffffff>自身</color>僅視作施加[Combustion]与[Vibration]的人格\n\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的<color=#ffffff>行動槽</color>中存在技能“処置”，則対上回合<color=#ffffff>自身</color>最后攻撃的<color=#ffffff>敵方単位</color>施加[TeachersPreyRodion](若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n- 若没有<color=#ffffff>目標</color>，則対現存<color=#61DA61>体力</color>最低的<color=#ffffff>敵方単位</color>施加[TeachersPreyRodion]"
+      "desc": "<color=#ffffff>自身</color>每消耗1発[AccelBullet]，使<color=#ffffff>自身</color>増加2級[Breath]強度并使<color=#ffffff>自身</color>獲得2層[Breath]\n擲出消耗[AccelBullet]的硬幣時，即使<color=#ffffff>自身</color>消耗了所有[AccelBullet]，攻撃也不会取消\n\n<color=#ffffff>自身</color>僅視作施加[Combustion]与[Vibration]的人格\n\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的<color=#ffffff>行動槽</color>中存在技能“処置”，則対上回合<color=#ffffff>自身</color>最后攻撃的<color=#ffffff>敵方単位</color>施加[TeachersPreyRodion](若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n- 若没有<color=#ffffff>目標</color>，則対<color=#61DA61>体力</color>最低的<color=#ffffff>敵方単位</color>施加[TeachersPreyRodion]"
     },
     {
       "id": 1091604,
@@ -3295,7 +3295,7 @@
     {
       "id": 1081602,
       "name": "進入更衣室…",
-      "desc": "本場戦斗中，每当<color=#ffffff>自身</color>累計消耗10層[ChargeRougeAlly]時，使<color=#ffffff>自身</color>増加1級[ChargeRougeAlly]強度\n\n<color=#ffffff>自身</color>基礎技能的<color=#61DA61>体力</color>減少效果不会使<color=#ffffff>自身</color>陷入混乱或使<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于1点\n(現存<color=#61DA61>体力</color>為1点時，<color=#ffffff>自身</color>基礎技能的消耗<color=#61DA61>体力</color>的效果也可触発)\n\n本場戦斗中，<color=#ffffff>自身</color>受到使<color=#ffffff>自身</color><color=#61DA61>体力</color>降至0点的<color=#ffffff>傷害</color>時，无視該<color=#ffffff>傷害</color>，并立即使<color=#ffffff>自身</color>獲得2層[RougeIshmaelCocoon]并進入[RougeIshmaelCocoon]状態(每場戦斗最多1次)\n- 若<color=#ffffff>自身</color>通過<color=#ffffff>自身</color>的守備技能效果進入[RougeIshmaelCocoon]状態，則以上效果在本場戦斗中不会触発\n\n<color=#ffffff>自身</color>進入[RougeIshmaelCocoon]状態時，使<color=#ffffff>自身</color>獲得相当于<color=#ffffff>自身</color><color=#61DA61>体力</color>上限的<color=#81BBE8>護盾</color>\n- 通過該效果獲得的<color=#81BBE8>護盾</color>不会在<color=#7C5738>回合結束</color>時解除\n- <color=#ffffff>自身</color>解除[RougeIshmaelCocoon]状態時，解除以上效果獲得的<color=#81BBE8>護盾</color>\n\n<color=#ffffff>自身</color>処于[RougeIshmaelCocoon]状態時，僅可使用技能“順从那声音，我欣然地深入我之中”(无法使用E.G.O技能)\n\n<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[RougeIshmaelCocoon]層数為0層，則解除[RougeIshmaelCocoon]状態并進入[RougeIshmaelEclose]状態，使<color=#ffffff>自身</color>獲得5層[ChargeRougeAlly]",
+      "desc": "本場戦斗中，每当<color=#ffffff>自身</color>累計消耗10層[ChargeRougeAlly]時，使<color=#ffffff>自身</color>増加1級[ChargeRougeAlly]強度\n\n<color=#ffffff>自身</color>基礎技能的<color=#61DA61>体力</color>減少效果不会使<color=#ffffff>自身</color>陷入混乱或使<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于1点\n(<color=#ffffff>自身</color>的<color=#61DA61>体力</color>為1点時，<color=#ffffff>自身</color>基礎技能的消耗<color=#61DA61>体力</color>的效果也可触発)\n\n本場戦斗中，<color=#ffffff>自身</color>受到使<color=#ffffff>自身</color><color=#61DA61>体力</color>降至0点的<color=#ffffff>傷害</color>時，无視該<color=#ffffff>傷害</color>，并立即使<color=#ffffff>自身</color>獲得2層[RougeIshmaelCocoon]并進入[RougeIshmaelCocoon]状態(每場戦斗最多1次)\n- 若<color=#ffffff>自身</color>通過<color=#ffffff>自身</color>的守備技能效果進入[RougeIshmaelCocoon]状態，則以上效果在本場戦斗中不会触発\n\n<color=#ffffff>自身</color>進入[RougeIshmaelCocoon]状態時，使<color=#ffffff>自身</color>獲得相当于<color=#ffffff>自身</color><color=#61DA61>体力</color>上限的<color=#81BBE8>護盾</color>\n- 通過該效果獲得的<color=#81BBE8>護盾</color>不会在<color=#7C5738>回合結束</color>時解除\n- <color=#ffffff>自身</color>解除[RougeIshmaelCocoon]状態時，解除以上效果獲得的<color=#81BBE8>護盾</color>\n\n<color=#ffffff>自身</color>処于[RougeIshmaelCocoon]状態時，僅可使用技能“順从那声音，我欣然地深入我之中”(无法使用E.G.O技能)\n\n<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的[RougeIshmaelCocoon]層数為0層，則解除[RougeIshmaelCocoon]状態并進入[RougeIshmaelEclose]状態，使<color=#ffffff>自身</color>獲得5層[ChargeRougeAlly]",
       "flavor": "我要換件衣服，変得更像我自己！"
     },
     {
@@ -3396,7 +3396,7 @@
     {
       "id": 1101621,
       "name": "貪食",
-      "desc": "<color=#ffffff>戦斗開始</color>時，使現存<color=#61DA61>体力</color>最低的<color=#ffffff>友方単位</color>獲得2層[AttackUp]\n該<color=#ffffff>友方単位</color>的攻撃技能結束時，使其恢復其<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>(最少1点，<color=#7C5738>每回合</color>最多1次)"
+      "desc": "<color=#ffffff>戦斗開始</color>時，使<color=#61DA61>体力</color>最低的<color=#ffffff>友方単位</color>獲得2層[AttackUp]\n該<color=#ffffff>友方単位</color>的攻撃技能結束時，使其恢復其<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>(最少1点，<color=#7C5738>每回合</color>最多1次)"
     },
     {
       "id": 1071702,

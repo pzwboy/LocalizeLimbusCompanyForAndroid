@@ -503,7 +503,7 @@
                   "desc": "[OnSucceedAttack] 根据<color=#ffffff>目標</color>帯有的[Burst]強度，相應増加恢復的<color=#61DA61>体力</color>(每1級[Burst]強度額外恢復1点<color=#61DA61>体力</color>，最多20点)"
                 },
                 {
-                  "desc": "若現存<color=#61DA61>体力</color>低于<color=#61DA61>体力</color>上限的50%，則<color=#ffffff>重復使用</color>本硬幣1次"
+                  "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于<color=#61DA61>体力</color>上限的50%，則<color=#ffffff>重復使用</color>本硬幣1次"
                 }
               ]
             }
@@ -531,7 +531,7 @@
                   "desc": "[OnSucceedAttack] 根据<color=#ffffff>目標</color>帯有的[Burst]強度，相應増加恢復的<color=#61DA61>体力</color>(每1級[Burst]強度額外恢復2点<color=#61DA61>体力</color>，最多40点)"
                 },
                 {
-                  "desc": "若現存<color=#61DA61>体力</color>低于<color=#61DA61>体力</color>上限的50%，則<color=#ffffff>重復使用</color>本硬幣1次"
+                  "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于<color=#61DA61>体力</color>上限的50%，則<color=#ffffff>重復使用</color>本硬幣1次"
                 }
               ]
             }
@@ -1214,7 +1214,7 @@
         {
           "level": 1,
           "name": "笑声将帰于寂静",
-          "desc": "[DuelCounter]\n[StartBattle] 消耗最多50層[BloodDinner]，每消耗10層[BloodDinner]，使<color=#ffffff>自身</color>獲得1層[BloodArmorPersonalityFirst]\n- 若未消耗[BloodDinner]，則使<color=#ffffff>自身</color>増加10級[Laceration]強度\n[StartBattle] 每有50層[BloodDinner_Common_Accumulation]，使現存<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>獲得1層[SwirlingBloodPersonality](最多10層，<color=#7C5738>每回合</color>最多1次)",
+          "desc": "[DuelCounter]\n[StartBattle] 消耗最多50層[BloodDinner]，每消耗10層[BloodDinner]，使<color=#ffffff>自身</color>獲得1層[BloodArmorPersonalityFirst]\n- 若未消耗[BloodDinner]，則使<color=#ffffff>自身</color>増加10級[Laceration]強度\n[StartBattle] 每有50層[BloodDinner_Common_Accumulation]，使<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>獲得1層[SwirlingBloodPersonality](最多10層，<color=#7C5738>每回合</color>最多1次)",
           "coinlist": [
             {},
             {
@@ -1229,7 +1229,7 @@
         {
           "level": 4,
           "name": "笑声将帰于寂静",
-          "desc": "[DuelCounter]\n[StartBattle] 消耗最多50層[BloodDinner]，每消耗10層[BloodDinner]，使<color=#ffffff>自身</color>獲得1層[BloodArmorPersonalityFirst]\n- 若未消耗[BloodDinner]，則使<color=#ffffff>自身</color>増加10級[Laceration]強度\n[StartBattle] 每有50層[BloodDinner_Common_Accumulation]，使現存<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>獲得1層[SwirlingBloodPersonality](最多<style=\"highlight\">15</style>層，<color=#7C5738>每回合</color>最多1次)",
+          "desc": "[DuelCounter]\n[StartBattle] 消耗最多50層[BloodDinner]，每消耗10層[BloodDinner]，使<color=#ffffff>自身</color>獲得1層[BloodArmorPersonalityFirst]\n- 若未消耗[BloodDinner]，則使<color=#ffffff>自身</color>増加10級[Laceration]強度\n[StartBattle] 每有50層[BloodDinner_Common_Accumulation]，使<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>獲得1層[SwirlingBloodPersonality](最多<style=\"highlight\">15</style>層，<color=#7C5738>每回合</color>最多1次)",
           "coinlist": [
             {},
             {
@@ -1541,7 +1541,7 @@
         {
           "level": 1,
           "name": "桑丘変体硬血15式-落幕的准備",
-          "desc": "[DuelCounter]\n[StartBattle] 每有40層[BloodDinner_Common_Accumulation]，使現存<color=#61DA61>体力</color>最低的(3+最大<color=#7C5738>共鳴</color>数/2)名<color=#ffffff>友方単位</color>獲得(1+<color=#ffffff>自身</color>的[BloodArmorPersonalityFirst]層数/15)層[SwirlingBloodPersonality]，使<color=#ffffff>自身</color>的[BloodArmorPersonalityFirst]層数減半(每名<color=#ffffff>友方単位</color>最多1次，向下取整)",
+          "desc": "[DuelCounter]\n[StartBattle] 每有40層[BloodDinner_Common_Accumulation]，使<color=#61DA61>体力</color>最低的(3+最大<color=#7C5738>共鳴</color>数/2)名<color=#ffffff>友方単位</color>獲得(1+<color=#ffffff>自身</color>的[BloodArmorPersonalityFirst]層数/15)層[SwirlingBloodPersonality]，使<color=#ffffff>自身</color>的[BloodArmorPersonalityFirst]層数減半(每名<color=#ffffff>友方単位</color>最多1次，向下取整)",
           "coinlist": [
             {},
             {
@@ -1559,7 +1559,7 @@
         {
           "level": 4,
           "name": "桑丘変体硬血15式-落幕的准備",
-          "desc": "[DuelCounter]\n[StartBattle] 每有40層[BloodDinner_Common_Accumulation]，使現存<color=#61DA61>体力</color>最低的(3+最大<color=#7C5738>共鳴</color>数/2)名<color=#ffffff>友方単位</color>獲得(1+<color=#ffffff>自身</color>的[BloodArmorPersonalityFirst]層数/<style=\"highlight\">10</style>)層[SwirlingBloodPersonality]，使<color=#ffffff>自身</color>的[BloodArmorPersonalityFirst]層数減半(每名<color=#ffffff>友方単位</color>最多1次，向下取整)",
+          "desc": "[DuelCounter]\n[StartBattle] 每有40層[BloodDinner_Common_Accumulation]，使<color=#61DA61>体力</color>最低的(3+最大<color=#7C5738>共鳴</color>数/2)名<color=#ffffff>友方単位</color>獲得(1+<color=#ffffff>自身</color>的[BloodArmorPersonalityFirst]層数/<style=\"highlight\">10</style>)層[SwirlingBloodPersonality]，使<color=#ffffff>自身</color>的[BloodArmorPersonalityFirst]層数減半(每名<color=#ffffff>友方単位</color>最多1次，向下取整)",
           "coinlist": [
             {},
             {

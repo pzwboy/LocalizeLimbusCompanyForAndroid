@@ -604,7 +604,7 @@
         {
           "level": 1,
           "name": "環縫",
-          "desc": "若自身的速度値高于目標，則使本技能造成的傷害+20%\n自身每帯有2級[ChargeKhaki]強度，使本技能的硬幣威力+1(最多+2)\n[WhenUse] 消耗4層[ChargeKhaki]并使本技能的硬幣威力+2\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若自身的速度値高于目標或現存体力低于50%，則</color></mark></b></u>\n- 使本技能的所有硬幣轉化為[SuperCoin]\n- 使本技能造成的傷害+(速度値之差×15)%[TabExplain](最多+40%)\n<color=#ff6000><mark color=#ff000040><b><u>[DefeatDuel] 下回合対自身施加1層[Binding]</color></mark></b></u>",
+          "desc": "若自身的速度値高于目標，則使本技能造成的傷害+20%\n自身每帯有2級[ChargeKhaki]強度，使本技能的硬幣威力+1(最多+2)\n[WhenUse] 消耗4層[ChargeKhaki]并使本技能的硬幣威力+2\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若自身的速度値高于目標或自身的体力低于50%，則</color></mark></b></u>\n- 使本技能的所有硬幣轉化為[SuperCoin]\n- 使本技能造成的傷害+(速度値之差×15)%[TabExplain](最多+40%)\n<color=#ff6000><mark color=#ff000040><b><u>[DefeatDuel] 下回合対自身施加1層[Binding]</color></mark></b></u>",
           "coinlist": [
             {
               "coindescs": [
@@ -636,7 +636,7 @@
         {
           "level": 1,
           "name": "平縫",
-          "desc": "若自身的速度値高于目標，則使本技能造成的傷害+20%\n自身每帯有2級[ChargeKhaki]強度，使本技能的硬幣威力+1(最多+2)\n[WhenUse] 消耗4層[ChargeKhaki]并使本技能的硬幣威力+2\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若自身的速度値高于目標或現存体力低于50%，則</color></mark></b></u>\n- 使本技能的所有硬幣轉化為[SuperCoin]\n- 使本技能造成的傷害+(速度値之差×15)%[TabExplain](最多+40%)\n[WinDuel] 下回合使自身獲得1層[Agility]",
+          "desc": "若自身的速度値高于目標，則使本技能造成的傷害+20%\n自身每帯有2級[ChargeKhaki]強度，使本技能的硬幣威力+1(最多+2)\n[WhenUse] 消耗4層[ChargeKhaki]并使本技能的硬幣威力+2\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若自身的速度値高于目標或自身的体力低于50%，則</color></mark></b></u>\n- 使本技能的所有硬幣轉化為[SuperCoin]\n- 使本技能造成的傷害+(速度値之差×15)%[TabExplain](最多+40%)\n[WinDuel] 下回合使自身獲得1層[Agility]",
           "coinlist": [
             {
               "coindescs": [
@@ -1690,7 +1690,7 @@
         {
           "level": 1,
           "name": "大脳鞣制",
-          "desc": "无法改変<color=#ffffff>目標</color>\n本技能優先指定現存<color=#61DA61>体力</color>比例最低的<color=#ffffff>友方単位</color>\n\n若<color=#ffffff>自身</color>未能攻撃指定的<color=#ffffff>目標</color>，則取消本技能",
+          "desc": "无法改変<color=#ffffff>目標</color>\n本技能優先指定<color=#61DA61>体力</color>最低的<color=#ffffff>友方単位</color>\n\n若<color=#ffffff>自身</color>未能攻撃指定的<color=#ffffff>目標</color>，則取消本技能",
           "flavor": "用宰殺后的生皮的脳部脂肪進行鞣制処理。B3F的秘傳醤汁。",
           "coinlist": [
             {

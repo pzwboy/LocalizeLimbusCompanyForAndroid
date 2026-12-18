@@ -3,7 +3,7 @@
     {
       "id": 158001,
       "name": "黎明事務所-守護者",
-      "desc": "回合開始時，使現存体力比例最低的友方単位獲得2層[Protection]\n\n<color=#ff6000><mark color=#ff000040><b><u>若現存体力不高于30%，</color></mark></b></u>則与自身属于同一陣営的友方単位3技能命中時，対目標敵方単位使用技能“黎明閃光”(每回合最多1次)"
+      "desc": "回合開始時，使剩余体力比例最低的友方単位獲得2層[Protection]\n\n<color=#ff6000><mark color=#ff000040><b><u>若自身的体力不高于30%，</color></mark></b></u>則与自身属于同一陣営的友方単位3技能命中時，対目標敵方単位使用技能“黎明閃光”(每回合最多1次)"
     },
     {
       "id": 158002,
@@ -19,12 +19,12 @@
     {
       "id": 158004,
       "name": "黎明時分的收尾人",
-      "desc": "使<color=#ffffff>全体</color>罪人恢復20点<color=#81BBE8>理智値</color>(每場戦斗最多1次，減算硬幣人格改為失去<color=#81BBE8>理智値</color>)\n\n受到的[Combustion]<color=#ffffff>傷害</color>-50%(向下取整)\n- 若現存<color=#61DA61>体力</color>低于50%，則改為受到的[Combustion]<color=#ffffff>傷害</color>-75%\n\n适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点 "
+      "desc": "使<color=#ffffff>全体</color>罪人恢復20点<color=#81BBE8>理智値</color>(每場戦斗最多1次，減算硬幣人格改為失去<color=#81BBE8>理智値</color>)\n\n受到的[Combustion]<color=#ffffff>傷害</color>-50%(向下取整)\n- 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則改為受到的[Combustion]<color=#ffffff>傷害</color>-75%\n\n适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点 "
     },
     {
       "id": 158101,
       "name": "黎明事務所-前輩",
-      "desc": "回合開始時，使速度値最高的友方単位獲得2層[ParryingResultUp]\n- 速度値相同時，按菲利普、薩尓瓦多、尤娜的順序獲得\n\n<color=#ff6000><mark color=#ff000040><b><u>若現存体力不高于30%，</color></mark></b></u>則与自身属于同一陣営的友方単位3技能命中時，対目標敵方単位使用技能“<noparse>聯合</noparse>”(每回合最多1次)"
+      "desc": "回合開始時，使速度値最高的友方単位獲得2層[ParryingResultUp]\n- 速度値相同時，按菲利普、薩尓瓦多、尤娜的順序獲得\n\n<color=#ff6000><mark color=#ff000040><b><u>若自身的体力不高于30%，</color></mark></b></u>則与自身属于同一陣営的友方単位3技能命中時，対目標敵方単位使用技能“<noparse>聯合</noparse>”(每回合最多1次)"
     },
     {
       "id": 158102,
@@ -40,7 +40,7 @@
     {
       "id": 158104,
       "name": "孤独的收尾人",
-      "desc": "<color=#ff6000><mark color=#ff000040><b><u>回合結束時，若没有其他友方単位，則使自身獲得[LoneFixer]</color></mark></b></u>\n\n受到的[Combustion]傷害-50%(向下取整)\n- 若現存体力低于50%，則改為受到的[Combustion]傷害-75%\n\n适用于[PanicChangeLock]效果，回合結束時，若自身陷入恐慌，則使自身的理智値変為45点",
+      "desc": "<color=#ff6000><mark color=#ff000040><b><u>回合結束時，若没有其他友方単位，則使自身獲得[LoneFixer]</color></mark></b></u>\n\n受到的[Combustion]傷害-50%(向下取整)\n- 若自身的体力低于50%，則改為受到的[Combustion]傷害-75%\n\n适用于[PanicChangeLock]效果，回合結束時，若自身陷入恐慌，則使自身的理智値変為45点",
       "flavor": "“袮知道什么是孤独麼？重要的人去了很遠的地方，再也不能一起吃午飯了……于我而言，那就是孤独。若是可以的話……菲利普，希望袮能劬理解孤独的那一天永遠不会到来。”"
     },
     {
@@ -56,7 +56,7 @@
     {
       "id": 158203,
       "name": "黎明事務所-新人",
-      "desc": "受到的[Combustion]<color=#ffffff>傷害</color>-40%(向下取整)\n\n适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点\n\n若現存<color=#61DA61>体力</color>為0点…"
+      "desc": "受到的[Combustion]<color=#ffffff>傷害</color>-40%(向下取整)\n\n适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>為0点…"
     },
     {
       "id": 158301,
@@ -110,17 +110,17 @@
     {
       "id": 158602,
       "name": "激情",
-      "desc": "<color=#ff6000><mark color=#ff000040><b><u>若自身的理智値不低于20/40点，</color></mark></b></u>則使自身的硬幣威力+1/2\n\n<color=#ff6000><mark color=#ff000040><b><u>若現存体力不高于50%</color></mark></b></u>，則使自身的最終威力+1"
+      "desc": "<color=#ff6000><mark color=#ff000040><b><u>若自身的理智値不低于20/40点，</color></mark></b></u>則使自身的硬幣威力+1/2\n\n<color=#ff6000><mark color=#ff000040><b><u>若自身的体力不高于50%</color></mark></b></u>，則使自身的最終威力+1"
     },
     {
       "id": 158603,
       "name": "黎明事務所-新人",
-      "desc": "<color=#ffffff>自身</color>在関峠中首次登場時，使<color=#ffffff>自身</color>恢復45点<color=#81BBE8>理智値</color>\n受到的[Combustion]<color=#ffffff>傷害</color>-40%(向下取整)\n\n适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点\n\n若現存<color=#61DA61>体力</color>為10点…"
+      "desc": "<color=#ffffff>自身</color>在関峠中首次登場時，使<color=#ffffff>自身</color>恢復45点<color=#81BBE8>理智値</color>\n受到的[Combustion]<color=#ffffff>傷害</color>-40%(向下取整)\n\n适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>為10点…"
     },
     {
       "id": 158701,
       "name": "激情",
-      "desc": "回合結束時，若自身未陷入混乱，則使全体敵方単位増加2級[Combustion]強度\n\n<color=#ff6000><mark color=#ff000040><b><u>若自身的理智値不低于20/40/45点，</color></mark></b></u>則使自身的最終威力+1/2/3\n\n<color=#ff6000><mark color=#ff000040><b><u>若現存体力不高于50%</color></mark></b></u>，則使自身的最終威力+1"
+      "desc": "回合結束時，若自身未陷入混乱，則使全体敵方単位増加2級[Combustion]強度\n\n<color=#ff6000><mark color=#ff000040><b><u>若自身的理智値不低于20/40/45点，</color></mark></b></u>則使自身的最終威力+1/2/3\n\n<color=#ff6000><mark color=#ff000040><b><u>若自身的体力不高于50%</color></mark></b></u>，則使自身的最終威力+1"
     },
     {
       "id": 158702,
@@ -130,13 +130,13 @@
     {
       "id": 158703,
       "name": "不穏定綻放E.G.O::蝋翼",
-      "desc": "在関峠中首次登場時<color=#81BBE8>理智値</color>為45点并獲得[PhilipPower]\n\n受到的[Combustion]<color=#ffffff>傷害</color>-50%(向下取整)\n- 若現存<color=#61DA61>体力</color>低于50%，則改為受到的[Combustion]<color=#ffffff>傷害</color>-75%\n\n适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点",
+      "desc": "在関峠中首次登場時<color=#81BBE8>理智値</color>為45点并獲得[PhilipPower]\n\n受到的[Combustion]<color=#ffffff>傷害</color>-50%(向下取整)\n- 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則改為受到的[Combustion]<color=#ffffff>傷害</color>-75%\n\n适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点",
       "flavor": "尚未確定所敖翔的天空的、半成型的翅膀。"
     },
     {
       "id": 158704,
       "name": "既定的結局",
-      "desc": "若現存<color=#61DA61>体力</color>為10点…"
+      "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>為10点…"
     }
   ]
 }

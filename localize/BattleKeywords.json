@@ -1395,13 +1395,13 @@
     {
       "id": "ForwardToTheKing",
       "name": "御前",
-      "desc": "<color=#ffffff>攻撃容量</color>為1的<color=#ffffff>自身</color>攻撃命中時，対除<color=#ffffff>自身</color>攻撃<color=#ffffff>目標</color>外現存<color=#61DA61>体力</color>最低的2名<color=#ffffff>敵方単位</color>造成硬幣結果値50%且与本次攻撃属性相同的<color=#ffffff>傷害</color>。",
+      "desc": "<color=#ffffff>攻撃容量</color>為1的<color=#ffffff>自身</color>攻撃命中時，対除<color=#ffffff>自身</color>攻撃<color=#ffffff>目標</color>外<color=#61DA61>体力</color>最低的2名<color=#ffffff>敵方単位</color>造成硬幣結果値50%且与本次攻撃属性相同的<color=#ffffff>傷害</color>。",
       "summary": ""
     },
     {
       "id": "ForwardToTheBoundKing",
       "name": "縛王御前",
-      "desc": "<color=#ffffff>攻撃容量</color>為1的<color=#ffffff>自身</color>攻撃命中時，対除<color=#ffffff>自身</color>攻撃<color=#ffffff>目標</color>外現存<color=#61DA61>体力</color>最低的2名<color=#ffffff>敵方単位</color>造成硬幣結果値100%且与本次攻撃属性相同的<color=#ffffff>傷害</color>。",
+      "desc": "<color=#ffffff>攻撃容量</color>為1的<color=#ffffff>自身</color>攻撃命中時，対除<color=#ffffff>自身</color>攻撃<color=#ffffff>目標</color>外<color=#61DA61>体力</color>最低的2名<color=#ffffff>敵方単位</color>造成硬幣結果値100%且与本次攻撃属性相同的<color=#ffffff>傷害</color>。",
       "summary": ""
     },
     {
@@ -1419,7 +1419,7 @@
     {
       "id": "Hunger",
       "name": "飢餓",
-      "desc": "<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>未能<color=#7C5738>撃殺</color>帯有儲備粮 的<color=#ffffff>友方単位</color>，則使本效果層数増加1層\n若現存<color=#61DA61>体力</color>低于75%，則改為増加2層;若現存<color=#61DA61>体力</color>低于50%，則改為増加3層。\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color><color=#7C5738>撃殺</color>帯有儲備粮 的<color=#ffffff>友方単位</color>，則使本效果層数減少1層。\n本效果層数為0層時，対<color=#ffffff>自身</color>施加(<color=#7C5738>本回合</color>内<color=#7C5738>撃殺</color>的<color=#ffffff>友方単位</color>数×3)層虚弱 与破綻 ",
+      "desc": "<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>未能<color=#7C5738>撃殺</color>帯有儲備粮 的<color=#ffffff>友方単位</color>，則使本效果層数増加1層\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于75%，則改為増加2層;若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則改為増加3層。\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color><color=#7C5738>撃殺</color>帯有儲備粮 的<color=#ffffff>友方単位</color>，則使本效果層数減少1層。\n本效果層数為0層時，対<color=#ffffff>自身</color>施加(<color=#7C5738>本回合</color>内<color=#7C5738>撃殺</color>的<color=#ffffff>友方単位</color>数×3)層虚弱 与破綻 ",
       "summary": ""
     },
     {
@@ -1808,7 +1808,7 @@
     {
       "id": "GlowingLantern",
       "name": "誘餌精霊",
-      "desc": "- 最大値：5\n- <color=#7C5738>回合開始</color>時，使儀表盤上位于最左側的<color=#ffffff>行動槽</color>的挑釁値 +10\n- 使<color=#ffffff>自身</color>受到的<color=#ffffff>傷害</color>+50%\n- 受到攻撃時，使攻撃者増加1級破裂 強度(每个<color=#ffffff>目標</color>的技能最多3次)\n·若現存<color=#61DA61>体力</color>低于50%，則額外増加1級破裂 強度\n·若<color=#ffffff>目標</color>的破裂 強度不低于15級，則本效果不会増加破裂 強度\n- <color=#7C5738>回合結束</color>時本效果的層数減少1層"
+      "desc": "- 最大値：5\n- <color=#7C5738>回合開始</color>時，使儀表盤上位于最左側的<color=#ffffff>行動槽</color>的挑釁値 +10\n- 使<color=#ffffff>自身</color>受到的<color=#ffffff>傷害</color>+50%\n- 受到攻撃時，使攻撃者増加1級破裂 強度(每个<color=#ffffff>目標</color>的技能最多3次)\n·若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于<color=#61DA61>体力</color>上限的50%，則額外増加1級破裂 強度\n·若<color=#ffffff>目標</color>的破裂 強度不低于15級，則本效果不会増加破裂 強度\n- <color=#7C5738>回合結束</color>時本效果的層数減少1層"
     },
     {
       "id": "HoldingBreath",
@@ -1902,7 +1902,7 @@
     {
       "id": "VendettaMark",
       "name": "復仇対象",
-      "desc": "- 最大値：10\n- 被特定技能或被動消耗\n- 每帯有1層本效果，使<color=#ffffff>自身</color>受到来自属于中指的<color=#ffffff>敵方単位</color>的<color=#ffffff>傷害</color>+2%(最多+20%)\n- <color=#7C5738>回合結束</color>時，対本效果層数最高的単位在<color=#7C5738>下回合</color>施加1層兄弟姐妹們的報復対象 \n(与報復対象 分別計算，層数相同時対現存<color=#61DA61>体力</color>比例最高的単位施加)",
+      "desc": "- 最大値：10\n- 被特定技能或被動消耗\n- 每帯有1層本效果，使<color=#ffffff>自身</color>受到来自属于中指的<color=#ffffff>敵方単位</color>的<color=#ffffff>傷害</color>+2%(最多+20%)\n- <color=#7C5738>回合結束</color>時，対本效果層数最高的単位在<color=#7C5738>下回合</color>施加1層兄弟姐妹們的報復対象 \n(与報復対象 分別計算，層数相同時対剩余<color=#61DA61>体力</color>比例最高的単位施加)",
       "summary": "",
       "undefined": "-"
     },
@@ -4075,7 +4075,7 @@
     {
       "id": "SamjaeGeombeop",
       "name": "浪浪剣法",
-      "desc": "- 使<color=#ffffff>自身</color>的攻撃等級+2\n- 使<color=#ffffff>自身</color>的基礎技能造成的<color=#ffffff>傷害</color>+(60/硬幣数)%(向下取整)\n- <color=#7C5738>回合結束</color>時，解除本效果",
+      "desc": "- 攻撃等級+2\n- 使<color=#ffffff>自身</color>的基礎技能造成的<color=#ffffff>傷害</color>+(60/硬幣数)%(向下取整)\n- <color=#7C5738>回合結束</color>時，解除本效果",
       "summary": "",
       "undefined": "-"
     },

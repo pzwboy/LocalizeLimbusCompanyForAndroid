@@ -60,7 +60,7 @@
     {
       "id": 132001,
       "name": "最后的火種",
-      "desc": "若現存<color=#61DA61>体力</color>不高于30%，則令<color=#ffffff>自身</color>獲得的[MRcAiBa]層数額外+1層",
+      "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于30%，則令<color=#ffffff>自身</color>獲得的[MRcAiBa]層数額外+1層",
       "summary": "",
       "undefined": "-"
     },
@@ -116,7 +116,7 @@
     {
       "id": 132503,
       "name": "解放",
-      "desc": "回合結束時，若自身的[BlessingOfIndexPrescriptEnemy]層数為3層/6層/9層或現存体力不高于90%/75%/60%，\n- 使自身獲得[UnlockBuff_1]/[UnlockBuff_2]/[UnlockBuff_3]\n- 使自身理智値恢復為45点\n- <color=#ff6000><mark=#ff000040><b><u>消耗所有[PressureOfPrescript]</u></b></mark></color>并解除自身的混乱\n- 首次獲得[UnlockBuff_Base]的下回合，使自身獲得[BlessingOfIndexPrescriptEnemy]\n\n通過体力条件獲得[UnlockBuff_Base]時\n- 対自身施加(恢復的理智値/15)層[KarmaOfIndexStudent]\n- 若自身的[BlessingOfIndexPrescriptEnemy]層数低于3層/6層/9層，則使其層数変為3層/6層/9層，\n每獲得1層[BlessingOfIndexPrescriptEnemy]，下回合開始時対自身施加1層[DefenseDown]与2層[KarmaOfIndexStudent]\n\n自身使用強力攻撃的回合，使自身的最小与最大速度値+10",
+      "desc": "回合結束時，若自身的[BlessingOfIndexPrescriptEnemy]層数為3層/6層/9層或体力不高于90%/75%/60%，\n- 使自身獲得[UnlockBuff_1]/[UnlockBuff_2]/[UnlockBuff_3]\n- 使自身理智値恢復為45点\n- <color=#ff6000><mark=#ff000040><b><u>消耗所有[PressureOfPrescript]</u></b></mark></color>并解除自身的混乱\n- 首次獲得[UnlockBuff_Base]的下回合，使自身獲得[BlessingOfIndexPrescriptEnemy]\n\n通過体力条件獲得[UnlockBuff_Base]時\n- 対自身施加(恢復的理智値/15)層[KarmaOfIndexStudent]\n- 若自身的[BlessingOfIndexPrescriptEnemy]層数低于3層/6層/9層，則使其層数変為3層/6層/9層，\n每獲得1層[BlessingOfIndexPrescriptEnemy]，下回合開始時対自身施加1層[DefenseDown]与2層[KarmaOfIndexStudent]\n\n自身使用強力攻撃的回合，使自身的最小与最大速度値+10",
       "summary": "",
       "undefined": "-",
       "flavor": "“据説指令授予的剣与布只有在執行指令時才会解放并顕現其力量。”"
@@ -131,7 +131,7 @@
     {
       "id": 132505,
       "name": "抹殺姿態",
-      "desc": "韋斯帕登場時，\n- 若<color=#ffffff>自身</color>的[UnlockBuff_Base]階段低于2，則使<color=#ffffff>自身</color>獲得[UnlockBuff_3]，使<color=#ffffff>自身</color><color=#81BBE8>理智値</color>恢復至45点，并解除<color=#ffffff>自身</color>的混乱\n- 使<color=#ffffff>自身</color>獲得1層[Blandishment_Shin_Enemy]与<color=#61DA61>体力</color>上限50%的<color=#81BBE8>護盾</color>(該<color=#81BBE8>護盾</color>在本場戦斗期間維持)\n- 禁用被動“解放[TabExplain]”的[PressureOfPrescript]消耗效果\n- 使<color=#ffffff>自身</color>的[PressureOfPrescript]変為[PressureOfPrescript_2nd]并獲得至最大値\n- <color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得1層[PressureOfPrescript_2nd]\n- 此后<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>不会低于0点\n\n現存<color=#61DA61>体力</color>不高于20%時，使<color=#ffffff>自身</color>獲得[PressureOfPrescript_2nd]至最大値",
+      "desc": "韋斯帕登場時，\n- 若<color=#ffffff>自身</color>的[UnlockBuff_Base]階段低于2，則使<color=#ffffff>自身</color>獲得[UnlockBuff_3]，使<color=#ffffff>自身</color><color=#81BBE8>理智値</color>恢復至45点，并解除<color=#ffffff>自身</color>的混乱\n- 使<color=#ffffff>自身</color>獲得1層[Blandishment_Shin_Enemy]与<color=#61DA61>体力</color>上限50%的<color=#81BBE8>護盾</color>(該<color=#81BBE8>護盾</color>在本場戦斗期間維持)\n- 禁用被動“解放[TabExplain]”的[PressureOfPrescript]消耗效果\n- 使<color=#ffffff>自身</color>的[PressureOfPrescript]変為[PressureOfPrescript_2nd]并獲得至最大値\n- <color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得1層[PressureOfPrescript_2nd]\n- 此后<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>不会低于0点\n\n<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于20%時，使<color=#ffffff>自身</color>獲得[PressureOfPrescript_2nd]至最大値",
       "summary": "",
       "undefined": "-",
       "flavor": "“危、危険的人……指令或許没、没法執行。”"

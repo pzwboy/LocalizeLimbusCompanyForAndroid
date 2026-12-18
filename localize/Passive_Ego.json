@@ -23,7 +23,7 @@
     {
       "id": 2020211,
       "name": "液膜",
-      "desc": "<color=#7C5738>回合開始</color>時，使現存<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>(包括<color=#ffffff>自身</color>)獲得2層守護 。"
+      "desc": "<color=#7C5738>回合開始</color>時，使包括<color=#ffffff>自身</color>在内<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>獲得2層守護 。"
     },
     {
       "id": 2020311,
@@ -155,7 +155,7 @@
     {
       "id": 2120111,
       "name": "異形発作",
-      "desc": "<color=#7C5738>回合開始</color>時，若現存<color=#61DA61>体力</color>低于25%，則使<color=#ffffff>自身</color>恢復15点<color=#61DA61>体力</color>并獲得2層守護 。\n該效果触発時，随机使除<color=#ffffff>自身</color>以外的1名<color=#ffffff>友方単位</color>与1名<color=#ffffff>敵方単位</color><color=#81BBE8>理智値</color>減少效率 +2"
+      "desc": "<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于25%，則使<color=#ffffff>自身</color>恢復15点<color=#61DA61>体力</color>并獲得2層守護 。\n該效果触発時，随机使除<color=#ffffff>自身</color>以外的1名<color=#ffffff>友方単位</color>与1名<color=#ffffff>敵方単位</color><color=#81BBE8>理智値</color>減少效率 +2"
     },
     {
       "id": 2120211,
@@ -205,7 +205,7 @@
     {
       "id": 2080411,
       "name": "斗殺于喝彩之中",
-      "desc": "若攻撃<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于30%，則使<color=#ffffff>自身</color><color=#FE0100>暴怒</color>技能造成的<color=#ffffff>傷害</color>+20%"
+      "desc": "若攻撃<color=#ffffff>目標</color>的<color=#61DA61>体力</color>低于30%，則使<color=#ffffff>自身</color><color=#FE0100>暴怒</color>技能造成的<color=#ffffff>傷害</color>+20%"
     },
     {
       "id": 2110411,
@@ -215,7 +215,7 @@
     {
       "id": 2070311,
       "name": "神經質的放電",
-      "desc": "受到攻撃時，消耗1層充能 并使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限2.5%的<color=#61DA61>体力</color>\n若受到攻撃時現存<color=#61DA61>体力</color>低于40%，則在発動<color=#61DA61>体力</color>恢復效果前，使<color=#ffffff>自身</color>獲得1層充能 (<color=#7C5738>每回合</color>最多獲得10層充能 )"
+      "desc": "受到攻撃時，消耗1層充能 并使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限2.5%的<color=#61DA61>体力</color>\n若受到攻撃時<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于40%，則在触発<color=#61DA61>体力</color>恢復效果前，使<color=#ffffff>自身</color>獲得1層充能 (<color=#7C5738>每回合</color>最多獲得10層充能 )"
     },
     {
       "id": 2120411,
@@ -290,7 +290,7 @@
     {
       "id": 2080511,
       "name": "魯莽航行",
-      "desc": "<color=#7C5738>回合結束</color>時，使除<color=#ffffff>自身</color>以外現存<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>増加5級沈淪 強度，<color=#7C5738>下回合</color>使其獲得1層迅捷 与3層攻撃等級提升 "
+      "desc": "<color=#7C5738>回合結束</color>時，使除<color=#ffffff>自身</color>以外<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>増加5級沈淪 強度，<color=#7C5738>下回合</color>使其獲得1層迅捷 与3層攻撃等級提升 "
     },
     {
       "id": 2090411,

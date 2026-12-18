@@ -3,7 +3,7 @@
     {
       "id": 9209,
       "name": "献給熱愛都市的袮",
-      "desc": "若<color=#ffffff>友方単位</color>受到攻撃時現存<color=#61DA61>体力</color>低于30%，則<color=#7C5738>下回合</color>使其恢復80%的<color=#61DA61>体力</color>并使其他<color=#ffffff>友方単位</color>恢復40%的<color=#61DA61>体力</color>(每場戦斗最多1次)\n- 超過<color=#61DA61>体力</color>上限的溢出恢復量改為獲得相應的<color=#81BBE8>護盾</color>\n- 若通過該效果恢復了不低于50点<color=#61DA61>体力</color>，則使該<color=#ffffff>友方単位</color>獲得3層[AttackUp]并対其施加3層[DefenseDown]",
+      "desc": "若<color=#ffffff>友方単位</color>受到攻撃時其<color=#61DA61>体力</color>低于30%，則<color=#7C5738>下回合</color>使其恢復<color=#61DA61>体力</color>上限80%的<color=#61DA61>体力</color>并使其他<color=#ffffff>友方単位</color>恢復<color=#61DA61>体力</color>上限40%的<color=#61DA61>体力</color>(每場戦斗最多1次)\n- 超過<color=#61DA61>体力</color>上限的溢出恢復量改為獲得相應的<color=#81BBE8>護盾</color>\n- 若通過該效果恢復了不低于50点<color=#61DA61>体力</color>，則使該<color=#ffffff>友方単位</color>獲得3層[AttackUp]并対其施加3層[DefenseDown]",
       "simpleDesc": [
         {
           "abilityID": 9209,
@@ -111,7 +111,7 @@
     {
       "id": 9213,
       "name": "微型摩天輪",
-      "desc": "使<color=#ffffff>全体</color>属于血魔的<color=#ffffff>友方単位</color>基礎技能的<color=#ffffff>硬幣威力</color>+1，<color=#ffffff>自身</color>技能造成的<color=#ffffff>傷害</color>+(<color=#ffffff>自身</color>的[BloodDinner_Accumulation]/10)%\n\n<color=#7C5738>回合結束</color>時，使帯有[Laceration]的<color=#ffffff>友方単位</color>中現存<color=#61DA61>体力</color>最低的2名人格恢復其<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>并在<color=#7C5738>下回合</color>使其獲得10層[SwirlingBloodPersonality]\n\n<color=#7C5738>撃殺</color><color=#ffffff>敵方単位</color>時，獲得(其本体<color=#61DA61>体力</color>上限/10)層[BloodDinner](最多50層)\n\n<color=#7C5738>回合結束</color>時，若<color=#7C5738>本回合</color>有<color=#ffffff>友方単位</color>陣亡，則<color=#7C5738>下回合</color>使<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得2層[Enhancement]\n\n遭遇戦中新的<color=#ffffff>敵方単位</color>増援時，<color=#ffffff>戦斗開始</color>時使其増加5級[Laceration]強度并対其施加3層[Laceration]。\n若<color=#ffffff>友方単位</color>中存在<血魔>，則新的<color=#ffffff>敵方単位</color>増援時触発<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>的[Laceration]2次，并使<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>的[Laceration]層数減少2層",
+      "desc": "使<color=#ffffff>全体</color>属于血魔的<color=#ffffff>友方単位</color>基礎技能的<color=#ffffff>硬幣威力</color>+1，<color=#ffffff>自身</color>技能造成的<color=#ffffff>傷害</color>+(<color=#ffffff>自身</color>的[BloodDinner_Accumulation]/10)%\n\n<color=#7C5738>回合結束</color>時，使帯有[Laceration]的<color=#ffffff>友方単位</color>中<color=#61DA61>体力</color>最低的2名人格恢復其<color=#61DA61>体力</color>上限5%的<color=#61DA61>体力</color>并在<color=#7C5738>下回合</color>使其獲得10層[SwirlingBloodPersonality]\n\n<color=#7C5738>撃殺</color><color=#ffffff>敵方単位</color>時，獲得(其本体<color=#61DA61>体力</color>上限/10)層[BloodDinner](最多50層)\n\n<color=#7C5738>回合結束</color>時，若<color=#7C5738>本回合</color>有<color=#ffffff>友方単位</color>陣亡，則<color=#7C5738>下回合</color>使<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得2層[Enhancement]\n\n遭遇戦中新的<color=#ffffff>敵方単位</color>増援時，<color=#ffffff>戦斗開始</color>時使其増加5級[Laceration]強度并対其施加3層[Laceration]。\n若<color=#ffffff>友方単位</color>中存在<血魔>，則新的<color=#ffffff>敵方単位</color>増援時触発<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>的[Laceration]2次，并使<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>的[Laceration]層数減少2層",
       "simpleDesc": [
         {
           "abilityID": 9213,

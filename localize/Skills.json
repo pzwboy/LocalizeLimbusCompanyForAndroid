@@ -1367,7 +1367,7 @@
         {
           "level": 2,
           "name": "双撃",
-          "desc": "[WhenUse] 若現存<color=#61DA61>体力</color>低于50%，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得2層迅捷 ",
+          "desc": "[WhenUse] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得2層迅捷 ",
           "coinlist": [
             {
               "coindescs": [
@@ -1388,7 +1388,7 @@
         {
           "level": 4,
           "name": "双撃",
-          "desc": "[WhenUse] 若現存<color=#61DA61>体力</color>低于50%，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得4層迅捷 ",
+          "desc": "[WhenUse] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得4層迅捷 ",
           "coinlist": [
             {
               "coindescs": [
@@ -2877,7 +2877,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] 若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于25%，則使本硬幣在未<color=#7C5738>撃殺</color><color=#ffffff>目標</color>時<color=#ffffff>重復使用</color>1次\n正面命中時，使本硬幣造成的<color=#ffffff>傷害</color>+50%"
+                  "desc": "[OnSucceedAttackHead] 若<color=#ffffff>敵方単位</color>的<color=#61DA61>体力</color>低于25%，則使本硬幣在未<color=#7C5738>撃殺</color><color=#ffffff>目標</color>時<color=#ffffff>重復使用</color>1次\n正面命中時，使本硬幣造成的<color=#ffffff>傷害</color>+50%"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttackHead] 使本硬幣造成的<color=#ffffff>傷害</color>+50%"
@@ -2908,7 +2908,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] 若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于25%，則使本硬幣在未<color=#7C5738>撃殺</color><color=#ffffff>目標</color>時<color=#ffffff>重復使用</color>1次\n正面命中時，使本硬幣造成的<color=#ffffff>傷害</color>+50%"
+                  "desc": "[OnSucceedAttackHead] 若<color=#ffffff>敵方単位</color>的<color=#61DA61>体力</color>低于25%，則使本硬幣在未<color=#7C5738>撃殺</color><color=#ffffff>目標</color>時<color=#ffffff>重復使用</color>1次\n正面命中時，使本硬幣造成的<color=#ffffff>傷害</color>+50%"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttackHead] 使本硬幣造成的<color=#ffffff>傷害</color>+50%"
@@ -3107,7 +3107,7 @@
         {
           "level": 1,
           "name": "極剣",
-          "desc": "若現存<color=#61DA61>体力</color>低于25%，則使本技能威力+1",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于25%，則使本技能威力+1",
           "coinlist": [
             {}
           ]
@@ -3115,7 +3115,7 @@
         {
           "level": 2,
           "name": "極剣",
-          "desc": "若現存<color=#61DA61>体力</color>低于25%，則使本技能威力+2",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于25%，則使本技能威力+2",
           "coinlist": [
             {}
           ]
@@ -3123,7 +3123,7 @@
         {
           "level": 4,
           "name": "極剣",
-          "desc": "若現存<color=#61DA61>体力</color>低于50%，則使本技能威力+2\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層呼吸法 ",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能威力+2\n[WhenUse] 使<color=#ffffff>自身</color>獲得3層呼吸法 ",
           "coinlist": [
             {}
           ]
@@ -3136,7 +3136,7 @@
         {
           "level": 1,
           "name": "飛剣",
-          "desc": "若現存<color=#61DA61>体力</color>低于25%，則使本技能威力+1",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于25%，則使本技能威力+1",
           "coinlist": [
             {}
           ]
@@ -3144,7 +3144,7 @@
         {
           "level": 2,
           "name": "飛剣",
-          "desc": "若現存<color=#61DA61>体力</color>低于25%，則使本技能威力+2",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于25%，則使本技能威力+2",
           "coinlist": [
             {}
           ]
@@ -3152,7 +3152,7 @@
         {
           "level": 4,
           "name": "飛剣",
-          "desc": "若現存<color=#61DA61>体力</color>低于50%，則使本技能威力+2\n[WhenUse] 使<color=#ffffff>自身</color>増加3級呼吸法 強度",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能威力+2\n[WhenUse] 使<color=#ffffff>自身</color>増加3級呼吸法 強度",
           "coinlist": [
             {}
           ]
@@ -3165,7 +3165,7 @@
         {
           "level": 3,
           "name": "閃撃",
-          "desc": "若現存<color=#61DA61>体力</color>低于25%，則使本技能威力+2",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于25%，則使本技能威力+2",
           "coinlist": [
             {
               "coindescs": [
@@ -3186,7 +3186,7 @@
         {
           "level": 4,
           "name": "閃撃",
-          "desc": "若<color=#ffffff>自身</color>的呼吸法 層数不低于10層，則使本技能威力+2\n若現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
+          "desc": "若<color=#ffffff>自身</color>的呼吸法 層数不低于10層，則使本技能威力+2\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
           "coinlist": [
             {
               "coindescs": [
@@ -3797,7 +3797,7 @@
         {
           "level": 2,
           "name": "飛剣",
-          "desc": "若現存<color=#61DA61>体力</color>低于50%，則令本技能増加的呼吸法 強度額外+1級",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則令本技能増加的呼吸法 強度額外+1級",
           "keywords": [],
           "coinlist": [
             {
@@ -3819,7 +3819,7 @@
         {
           "level": 4,
           "name": "飛剣",
-          "desc": "若現存<color=#61DA61>体力</color>低于50%，則令本技能増加的呼吸法 強度額外+3級",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則令本技能増加的呼吸法 強度額外+3級",
           "keywords": [],
           "coinlist": [
             {
@@ -3868,7 +3868,7 @@
         {
           "level": 2,
           "name": "閃撃",
-          "desc": "[WhenUse] 若現存<color=#61DA61>体力</color>低于50%，則額外使用本技能的第1、2枚硬幣1次",
+          "desc": "[WhenUse] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則額外使用本技能的第1、2枚硬幣1次",
           "keywords": [],
           "coinlist": [
             {
@@ -3890,7 +3890,7 @@
         {
           "level": 4,
           "name": "閃撃",
-          "desc": "[WhenUse] 若現存<color=#61DA61>体力</color>低于50%，則額外使用本技能的第1、2枚硬幣1次",
+          "desc": "[WhenUse] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則額外使用本技能的第1、2枚硬幣1次",
           "keywords": [],
           "coinlist": [
             {
@@ -3930,7 +3930,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[CriticalOnSucceedAttack] 若現存<color=#61DA61>体力</color>低于25%，則使<color=#ffffff>自身</color>恢復本硬幣<color=#ffffff>傷害</color>量100%的<color=#61DA61>体力</color>"
+                  "desc": "[CriticalOnSucceedAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于25%，則使<color=#ffffff>自身</color>恢復本硬幣<color=#ffffff>傷害</color>量100%的<color=#61DA61>体力</color>"
                 }
               ]
             }
@@ -3952,7 +3952,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[CriticalOnSucceedAttack] 若現存<color=#61DA61>体力</color>低于25%，則使<color=#ffffff>自身</color>恢復本硬幣<color=#ffffff>傷害</color>量100%的<color=#61DA61>体力</color>"
+                  "desc": "[CriticalOnSucceedAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于25%，則使<color=#ffffff>自身</color>恢復本硬幣<color=#ffffff>傷害</color>量100%的<color=#61DA61>体力</color>"
                 }
               ]
             }
@@ -5687,7 +5687,7 @@
         {
           "level": 3,
           "name": "腰撃勢",
-          "desc": "若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于25%，則使本技能的<color=#ffffff>最終威力</color>+2",
+          "desc": "若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>低于25%，則使本技能的<color=#ffffff>最終威力</color>+2",
           "coinlist": [
             {},
             {
@@ -5702,7 +5702,7 @@
         {
           "level": 4,
           "name": "腰撃勢",
-          "desc": "若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>最終威力</color>+2",
+          "desc": "若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>最終威力</color>+2",
           "coinlist": [
             {},
             {
@@ -6531,7 +6531,7 @@
         {
           "level": 4,
           "name": "穿刺",
-          "desc": "[WhenUse] <color=#7C5738>下回合</color>使本技能対應<color=#ffffff>行動槽</color>的挑釁値 +4\n若現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>硬幣威力</color>+2",
+          "desc": "[WhenUse] <color=#7C5738>下回合</color>使本技能対應<color=#ffffff>行動槽</color>的挑釁値 +4\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>硬幣威力</color>+2",
           "coinlist": [
             {
               "coindescs": [
@@ -6680,7 +6680,7 @@
         {
           "level": 1,
           "name": "愚不可及…！",
-          "desc": "[StartBattle] 使<color=#ffffff>自身</color>獲得1層守護 \n若現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>最終威力</color>+2",
+          "desc": "[StartBattle] 使<color=#ffffff>自身</color>獲得1層守護 \n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>最終威力</color>+2",
           "coinlist": [
             {}
           ]

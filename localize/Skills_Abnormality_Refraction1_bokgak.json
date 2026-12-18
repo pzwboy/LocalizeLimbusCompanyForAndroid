@@ -1349,7 +1349,7 @@
         {
           "level": 1,
           "name": "尖釘洗礼",
-          "desc": "若現存<color=#61DA61>体力</color>低于50%，則令本技能施加的[Nail]層数額外+1層",
+          "desc": "若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則令本技能施加的[Nail]層数額外+1層",
           "coinlist": [
             {
               "coindescs": [
@@ -2919,7 +2919,7 @@
         {
           "level": 1,
           "name": "浄化",
-          "desc": "[WhenUse] 若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于60%，則使本技能的<color=#ffffff>基礎威力</color>+2\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
+          "desc": "[WhenUse] 若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>低于60%，則使本技能的<color=#ffffff>基礎威力</color>+2\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -3235,7 +3235,7 @@
         {
           "level": 1,
           "name": "栄耀執握",
-          "desc": "[WhenUse] 若<color=#ffffff>目標</color><color=#61DA61>体力</color>未満，則使本技能的<color=#ffffff>基礎威力</color>+2\n[WhenUse] 若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于60%，則使本技能造成的<color=#ffffff>傷害</color>+80%\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
+          "desc": "[WhenUse] 若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>未満，則使本技能的<color=#ffffff>基礎威力</color>+2\n[WhenUse] 若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>低于60%，則使本技能造成的<color=#ffffff>傷害</color>+80%\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -3243,7 +3243,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于30%，則直接<color=#7C5738>撃殺</color><color=#ffffff>目標</color>并使<color=#ffffff>自身</color>恢復50点<color=#61DA61>体力</color>"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>低于30%，則直接<color=#7C5738>撃殺</color><color=#ffffff>目標</color>并使<color=#ffffff>自身</color>恢復50点<color=#61DA61>体力</color>"
                 },
                 {
                   "desc": "[OnSucceedAttack] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得2層[Enhancement]"
@@ -3260,7 +3260,7 @@
         {
           "level": 1,
           "name": "給我懺悔！！",
-          "desc": "[WhenUse] 若<color=#ffffff>目標</color><color=#61DA61>体力</color>未満，則使本技能的<color=#ffffff>基礎威力</color>+2\n[WhenUse] 若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于60%，則使本技能造成的<color=#ffffff>傷害</color>+80%\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
+          "desc": "[WhenUse] 若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>未満，則使本技能的<color=#ffffff>基礎威力</color>+2\n[WhenUse] 若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>低于60%，則使本技能造成的<color=#ffffff>傷害</color>+80%\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
           "coinlist": [
             {
               "coindescs": [

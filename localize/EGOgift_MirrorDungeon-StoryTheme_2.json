@@ -63,7 +63,7 @@
     {
       "id": 9431,
       "name": "損坏的小提琴",
-      "desc": "[第5、第6順位人格専属]\n\n若現存<color=#61DA61>体力</color>不高于45%，則拼点勝利時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n若現存<color=#61DA61>体力</color>不高于20%，則改為使用技能時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)",
+      "desc": "[第5、第6順位人格専属]\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于45%，則拼点勝利時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于20%，則改為使用技能時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)",
       "simpleDesc": [
         {
           "abilityID": 9431,
@@ -78,7 +78,7 @@
     {
       "id": 19431,
       "name": "損坏的小提琴+",
-      "desc": "[第5、第6順位人格専属]\n\n若現存<color=#61DA61>体力</color>不高于<style=\"upgradeHighlight\">65%</style>，則拼点勝利時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n若現存<color=#61DA61>体力</color>不高于<style=\"upgradeHighlight\">40%</style>，則改為使用技能時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n<style=\"upgradeHighlight\">拼点勝利且拼点次数不低于5次時，使拼点勝利的技能造成的<color=#ffffff>傷害</color>+(拼点次数×2)%(最多+20%)</style>",
+      "desc": "[第5、第6順位人格専属]\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于<style=\"upgradeHighlight\">65%</style>，則拼点勝利時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于<style=\"upgradeHighlight\">40%</style>，則改為使用技能時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n<style=\"upgradeHighlight\">拼点勝利且拼点次数不低于5次時，使拼点勝利的技能造成的<color=#ffffff>傷害</color>+(拼点次数×2)%(最多+20%)</style>",
       "simpleDesc": [
         {
           "abilityID": 19431,
@@ -97,7 +97,7 @@
     {
       "id": 29431,
       "name": "損坏的小提琴++",
-      "desc": "[第5、第6順位人格専属]\n\n若現存<color=#61DA61>体力</color>不高于65%，則拼点勝利時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n若現存<color=#61DA61>体力</color>不高于40%，則改為使用技能時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n拼点勝利且拼点次数不低于5次時，使拼点勝利的技能造成的<color=#ffffff>傷害</color><style=\"upgradeHighlight\">+(拼点次数×3)%(最多+30%)</style>",
+      "desc": "[第5、第6順位人格専属]\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于65%，則拼点勝利時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于40%，則改為使用技能時使<color=#ffffff>自身</color>獲得1層[AttackUp]与1層[TakeHpHealIncrease](<color=#7C5738>每回合</color>每名単位最多2次)\n\n拼点勝利且拼点次数不低于5次時，使拼点勝利的技能造成的<color=#ffffff>傷害</color><style=\"upgradeHighlight\">+(拼点次数×3)%(最多+30%)</style>",
       "simpleDesc": [
         {
           "abilityID": 29431,
@@ -131,7 +131,7 @@
     {
       "id": 9435,
       "name": "管家式束縛法",
-      "desc": "<color=#7C5738>回合開始</color>時，対上回合解除混乱的<color=#ffffff>敵方単位</color>施加1層[Binding]\n\n現存<color=#61DA61>体力</color>比例最高的<color=#ffffff>友方単位</color>攻撃命中時，若<color=#ffffff>目標</color>陷入混乱，則每層混乱階段使造成的<color=#ffffff>傷害</color>+7.5%",
+      "desc": "<color=#7C5738>回合開始</color>時，対上回合解除混乱的<color=#ffffff>敵方単位</color>施加1層[Binding]\n\n<color=#61DA61>体力</color>比例最高的<color=#ffffff>友方単位</color>攻撃命中時，若<color=#ffffff>目標</color>陷入混乱，則每層混乱階段使造成的<color=#ffffff>傷害</color>+7.5%",
       "simpleDesc": [
         {
           "abilityID": 9435,
@@ -146,7 +146,7 @@
     {
       "id": 19435,
       "name": "管家式束縛法+",
-      "desc": "<color=#7C5738>回合開始</color>時，対上回合解除混乱的<color=#ffffff>敵方単位</color>施加<style=\"upgradeHighlight\">2</style>層[Binding]\n\n現存<color=#61DA61>体力</color>比例最高的<color=#ffffff>友方単位</color>攻撃命中時，若<color=#ffffff>目標</color>陷入混乱，則每層混乱階段使造成的<color=#ffffff>傷害</color>+<style=\"upgradeHighlight\">10%</style>",
+      "desc": "<color=#7C5738>回合開始</color>時，対上回合解除混乱的<color=#ffffff>敵方単位</color>施加<style=\"upgradeHighlight\">2</style>層[Binding]\n\n<color=#61DA61>体力</color>比例最高的<color=#ffffff>友方単位</color>攻撃命中時，若<color=#ffffff>目標</color>陷入混乱，則每層混乱階段使造成的<color=#ffffff>傷害</color>+<style=\"upgradeHighlight\">10%</style>",
       "simpleDesc": [
         {
           "abilityID": 19435,
@@ -161,7 +161,7 @@
     {
       "id": 29435,
       "name": "管家式束縛法++",
-      "desc": "<color=#7C5738>回合開始</color>時，対上回合解除混乱的<color=#ffffff>敵方単位</color>施加<style=\"upgradeHighlight\">3</style>層[Binding]\n\n現存<color=#61DA61>体力</color>比例最高的<color=#ffffff>友方単位</color>攻撃命中時，若<color=#ffffff>目標</color>陷入混乱，則每層混乱階段使造成的<color=#ffffff>傷害</color>+<style=\"upgradeHighlight\">12.5%</style>",
+      "desc": "<color=#7C5738>回合開始</color>時，対上回合解除混乱的<color=#ffffff>敵方単位</color>施加<style=\"upgradeHighlight\">3</style>層[Binding]\n\n<color=#61DA61>体力</color>比例最高的<color=#ffffff>友方単位</color>攻撃命中時，若<color=#ffffff>目標</color>陷入混乱，則每層混乱階段使造成的<color=#ffffff>傷害</color>+<style=\"upgradeHighlight\">12.5%</style>",
       "simpleDesc": [
         {
           "abilityID": 29435,

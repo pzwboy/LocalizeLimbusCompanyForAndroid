@@ -23,7 +23,7 @@
     {
       "id": 500105,
       "name": "親情",
-      "desc": "<color=#ff6000><mark=#ff000040><b><u>若現存体力不高于60%，則改変自身模式</u></b></mark></color>\n- 解除除自身固有状態以外的所有状態"
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>若自身的体力不高于60%，則改変自身模式</u></b></mark></color>\n- 解除除自身固有状態以外的所有状態"
     },
     {
       "id": 500106,
@@ -43,7 +43,7 @@
     {
       "id": 500109,
       "name": "梳理発型",
-      "desc": "适用于固定恐慌 效果，\n回合結束時，若自身陷入恐慌，則使自身的理智値変為0点\n\n<color=#ff6000><mark=#ff000040><b><u>若現存体力不高于50%，則改変自身模式</u></b></mark></color>\n- 解除除自身固有状態以外的所有状態"
+      "desc": "适用于固定恐慌 效果，\n回合結束時，若自身陷入恐慌，則使自身的理智値変為0点\n\n<color=#ff6000><mark=#ff000040><b><u>若自身的体力不高于50%，則改変自身模式</u></b></mark></color>\n- 解除除自身固有状態以外的所有状態"
     },
     {
       "id": 500110,
@@ -53,7 +53,7 @@
     {
       "id": 501401,
       "name": "場所型紐曲：顕影室",
-      "desc": "自身不会陣亡，且僅受到以自身為主要目標的技能的傷害，而不会受到其他傷害\n\n速度値固定為1\n\n関峠中登場的回合開始時，使自身獲得3層[PhotoTransitionChoiCamera]\n\n<color=#ff6000><mark color=#ff000040><b><u>若現存体力為1点或回合開始時自身的[PhotoTransitionChoiCamera]層数為0層</color></mark></b></u>，則触発以下效果\n- 移除N公司2級員工与自身\n- 使林慶業重返戦斗\n- 改変戦斗場地</color></mark></b></u>"
+      "desc": "自身不会陣亡，且僅受到以自身為主要目標的技能的傷害，而不会受到其他傷害\n\n速度値固定為1\n\n関峠中登場的回合開始時，使自身獲得3層[PhotoTransitionChoiCamera]\n\n<color=#ff6000><mark color=#ff000040><b><u>若自身的体力為1点或回合開始時自身的[PhotoTransitionChoiCamera]層数為0層</color></mark></b></u>，則触発以下效果\n- 移除N公司2級員工与自身\n- 使林慶業重返戦斗\n- 改変戦斗場地</color></mark></b></u>"
     },
     {
       "id": 501201,
@@ -64,7 +64,7 @@
     {
       "id": 501202,
       "name": "布面甲[肉]-鉄壁",
-      "desc": "受到的[[Laceration]、[Burst]与[Sinking]傷害-30%(向下取整)\n\n适用于[PanicChangeLock]效果，回合結束時，若自身陷入恐慌，則使自身的理智値変為45点\n\n関峠中首次登場時，使自身獲得5層[ChoiSwordsmanshipShield]\n\n<color=#ff6000><mark color=#ff000040><b><u>自身的[ChoiSwordsmanshipShield]被解除后，下回合使自身陷入混乱\n因該效果而陷入混乱的回合結束時，改変自身階段</color></mark></b></u>\n- 第1階段内自身的体力不会<color=#ff6000><mark color=#ff000040><b><u>低于70%</color></mark></b></u>\n- 現存体力低于70%時，<color=#ff6000><mark color=#ff000040><b><u>立即結束</color></mark></b></u>本回合并改変自身階段\n- 改変階段的回合開始時，使自身的理智値恢復至45点",
+      "desc": "受到的[[Laceration]、[Burst]与[Sinking]傷害-30%(向下取整)\n\n适用于[PanicChangeLock]效果，回合結束時，若自身陷入恐慌，則使自身的理智値変為45点\n\n関峠中首次登場時，使自身獲得5層[ChoiSwordsmanshipShield]\n\n<color=#ff6000><mark color=#ff000040><b><u>自身的[ChoiSwordsmanshipShield]被解除后，下回合使自身陷入混乱\n因該效果而陷入混乱的回合結束時，改変自身階段</color></mark></b></u>\n- 第1階段内自身的体力不会<color=#ff6000><mark color=#ff000040><b><u>低于70%</color></mark></b></u>\n- 自身的体力低于70%時，<color=#ff6000><mark color=#ff000040><b><u>立即結束</color></mark></b></u>本回合并改変自身階段\n- 改変階段的回合開始時，使自身的理智値恢復至45点",
       "flavor": "東部的騎乘甲是一種比起“穿着”更接近于“搭乘”這一概念的武具，S公司的布面甲也是騎乘甲的一種。就像R公司的動力装甲和西部騎士們的全身板甲一様，布面甲能令使用者的攻防能力得到飛躍性的提升。\n但性能如此優異的騎乘甲并不容易提供，令外，每種甲胄的操作方式也有不同，還存在需要加入額外燃料的制約。\n\n但可以確定的是，像動力装甲和全身板甲以及其他騎乘甲一様，当騎乘者習慣了布面甲所帯来的攻撃距离増加与輸出強化的瞬間，其在戦場上的殺傷力将得到飛躍性的提升。"
     },
     {
@@ -97,7 +97,7 @@
     {
       "id": 501301,
       "name": "本国剣術[肉]-斬肉[Sal]于箭[Sal]",
-      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>獲得5層[ChoiSwordsmanship]\n\n每3回合改変<color=#ffffff>自身</color>的本国姿態\n\n<color=#ffffff>斬撃</color>技能命中時，使<color=#ffffff>自身</color>増加1級[Breath]強度(每个技能最多1次)\n\n満足以下条件時，使用包括“本国弓-放箭”的模式\n- 連續2回合<color=#ffffff>自身</color>所有拼点均失敗時(不計入単方面攻撃)\n- 陷入混乱的<color=#7C5738>下回合</color>\n- 士气低落或陷入恐慌時\n\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的[ChoiSwordsmanship]層数為最小値或最大値，則使用強力技能\n若上回合<color=#ffffff>自身</color>使用了“本国弓-放箭”，則无視<color=#ffffff>自身</color>的[ChoiSwordsmanship]層数使用強力技能\n若現存<color=#61DA61>体力</color>不高于66%，則无視<color=#ffffff>自身</color>的[ChoiSwordsmanship]層数使用強力技能",
+      "desc": "<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>獲得5層[ChoiSwordsmanship]\n\n每3回合改変<color=#ffffff>自身</color>的本国姿態\n\n<color=#ffffff>斬撃</color>技能命中時，使<color=#ffffff>自身</color>増加1級[Breath]強度(每个技能最多1次)\n\n満足以下条件時，使用包括“本国弓-放箭”的模式\n- 連續2回合<color=#ffffff>自身</color>所有拼点均失敗時(不計入単方面攻撃)\n- 陷入混乱的<color=#7C5738>下回合</color>\n- 士气低落或陷入恐慌時\n\n<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>的[ChoiSwordsmanship]層数為最小値或最大値，則使用強力技能\n若上回合<color=#ffffff>自身</color>使用了“本国弓-放箭”，則无視<color=#ffffff>自身</color>的[ChoiSwordsmanship]層数使用強力技能\n若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于66%，則无視<color=#ffffff>自身</color>的[ChoiSwordsmanship]層数使用強力技能",
       "flavor": "肉党所用的本国剣，其本質并不在于殺戮。\n到使敵人流出鮮血、露出骨頭為止，不断地去<color=#ffffff>斬撃</color>并削落肉片。這才是“肉”之本国剣。"
     },
     {
@@ -160,17 +160,17 @@
     {
       "id": 501906,
       "name": "雷横",
-      "desc": "<color=#7C5738>回合結束</color>時現存<color=#61DA61>体力</color>不高于85%或第2<color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>改変<color=#ffffff>自身</color>模式\n- 使用強力攻撃(“快刀乱麻”)，每3回合重復該效果。使用該技能的回合使<color=#ffffff>自身</color>的最小与最大<color=#7C5737>速度値</color>+10\n- 該<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得25層[BattleSense]\n- 若<color=#ffffff>自身</color>陷入混乱，則解除<color=#ffffff>自身</color>的混乱"
+      "desc": "<color=#7C5738>回合結束</color>時<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于85%或第2<color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>改変<color=#ffffff>自身</color>模式\n- 使用強力攻撃(“快刀乱麻”)，每3回合重復該效果。使用該技能的回合使<color=#ffffff>自身</color>的最小与最大<color=#7C5737>速度値</color>+10\n- 該<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得25層[BattleSense]\n- 若<color=#ffffff>自身</color>陷入混乱，則解除<color=#ffffff>自身</color>的混乱"
     },
     {
       "id": 501907,
       "name": "天退星",
-      "desc": "若戦斗中現存<color=#61DA61>体力</color>不高于66%，則<color=#7C5738>下回合</color>改変階段与<color=#ffffff>自身</color>模式\n- 該<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得1層[Irritation]\n- 該<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得18発[BulletPropellantSpecial]并立刻装填\n· 若<color=#ffffff>自身</color>消耗了所有[BulletPropellantSpecial]，則使其轉化為[BulletPropellant]并在<color=#7C5738>下回合</color>召喚2名厳格的拇指士兵為<color=#ffffff>自身</color>補給[BulletPropellantSpecial]\n- 若<color=#ffffff>自身</color>陷入混乱，則解除<color=#ffffff>自身</color>的混乱"
+      "desc": "若戦斗中<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于66%，則<color=#7C5738>下回合</color>改変階段与<color=#ffffff>自身</color>模式\n- 該<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得1層[Irritation]\n- 該<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>獲得18発[BulletPropellantSpecial]并立刻装填\n· 若<color=#ffffff>自身</color>消耗了所有[BulletPropellantSpecial]，則使其轉化為[BulletPropellant]并在<color=#7C5738>下回合</color>召喚2名厳格的拇指士兵為<color=#ffffff>自身</color>補給[BulletPropellantSpecial]\n- 若<color=#ffffff>自身</color>陷入混乱，則解除<color=#ffffff>自身</color>的混乱"
     },
     {
       "id": 501908,
       "name": "小指 天退星雷横",
-      "desc": "若<color=#7C5738>回合結束</color>時現存<color=#61DA61>体力</color>不高于50%，則<color=#7C5738>下回合</color>改変<color=#ffffff>自身</color>模式\n- 強力攻撃“快刀乱麻”改為“超絶猛虎殺撃乱斬”。使用該技能的回合使<color=#ffffff>自身</color>的最小与最大<color=#7C5737>速度値</color>+15\n- 使<color=#ffffff>自身</color>的[BattleSense]轉化為[RestoredBattleSense]\n- 使<color=#ffffff>自身</color>的[Irritation]轉化為[HugeIrritation]\n- 若<color=#ffffff>自身</color>陷入混乱，則解除<color=#ffffff>自身</color>的混乱"
+      "desc": "若<color=#7C5738>回合結束</color>時<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于50%，則<color=#7C5738>下回合</color>改変<color=#ffffff>自身</color>模式\n- 強力攻撃“快刀乱麻”改為“超絶猛虎殺撃乱斬”。使用該技能的回合使<color=#ffffff>自身</color>的最小与最大<color=#7C5737>速度値</color>+15\n- 使<color=#ffffff>自身</color>的[BattleSense]轉化為[RestoredBattleSense]\n- 使<color=#ffffff>自身</color>的[Irritation]轉化為[HugeIrritation]\n- 若<color=#ffffff>自身</color>陷入混乱，則解除<color=#ffffff>自身</color>的混乱"
     },
     {
       "id": 502001,
@@ -179,72 +179,72 @@
     },
     {
       "id": 502101,
-      "name": "蛇はまず頭を狙うものじゃというに",
-      "desc": "一定ターンごとに、生存している<color=#ff6000><mark color=#ff000040><b><u>黒獣 - 巳</color></mark></b></u>の味方1名をターゲットに<color=#ff6000><mark color=#ff000040><b><u>「蛇を捕らえる支度をしなされ」スキルを使用する</color></mark></b></u>\n\n該当ターン終了時、<color=#ff6000><mark color=#ff000040><b><u>指定した黒獣 - 巳が死亡しているなら</color></mark></b></u>、酔手夜客が[DrunkTeacher]1を得る\n- ターン開始時、自分の[DrunkTeacher]の数値分、[DrunkTeaching]を保有していない囚人に[DrunkTeaching]を付与\n\n<color=#ff6000><mark color=#ff000040><b><u>倒せなかったなら、次のターンに該当する黒獣 - 巳が「巳の薙ぎ払い」を使用する</color></mark></b></u>\n- ターン終了時、該当する黒獣 - 巳が混乱状態なら、次のターン開始時に混乱状態を解除\n\n体力が60%以下なら、フェーズ変更\n- 混乱状態なら、混乱を解除\n- フェーズ1で得た[DrunkTeaching]はフェーズが変更されても維持される",
-      "flavor": "授業でないからと、もう緩んでしもうたか？"
+      "name": "都説打蛇就得先打頭",
+      "desc": "每過一定回合数，以1名存活的友方<color=#ff6000><mark color=#ff000040><b><u>黑獣 - 巳</color></mark></b></u>為目標，<color=#ff6000><mark color=#ff000040><b><u>使用技能“做好捕蛇的准備”</color></mark></b></u>\n\n該回合結束時，<color=#ff6000><mark color=#ff000040><b><u>若指定的黑獣-巳処于陣亡状態</color></mark></b></u>，則使醉手夜客獲得1層[DrunkTeacher]\n- 回合開始時，使(自身的[DrunkTeacher]層数)名未帯有[DrunkTeaching]的罪人獲得[DrunkTeaching]\n\n<color=#ff6000><mark color=#ff000040><b><u>若未能撃殺，則下回合該黑獣-巳使用技能“蛇横掃”</color></mark></b></u>\n- 回合結束時，若該黑獣-巳処于混乱状態，則下回合開始時其解除混乱\n\n若自身体力低于60%，則改変階段\n- 若自身処于混乱状態，則解除混乱\n- 第1階段獲得的[DrunkTeaching]保留至改変階段后",
+      "flavor": "没在上課時間，袮就這么松懈麼？"
     },
     {
       "id": 502102,
       "name": "血滴成河",
-      "desc": "ターン終了時、[Laceration]が10以上の囚人が1名でもいる場合、下記効果が発動\n- [Laceration]を保有している囚人の[Laceration]威力を5ずつ消耗して、[DrunkBlood]1を付与\n(囚人ごとに1ターンにつき3回、対象の[DrunkBlood]が最大値なら発動しない。[Laceration]威力が多い順に適用)"
+      "desc": "<color=#7C5738>回合結束</color>時，若有1名罪人的[Laceration]強度不低于10級，則触発以下效果\n- 消耗帯有[Laceration]的罪人的5級[Laceration]強度并対其施加1層[DrunkBlood]\n(每名罪人<color=#7C5738>每回合</color>最多3次;若<color=#ffffff>目標</color>的[DrunkBlood]層数為最大値，則不会触発該效果;按[Laceration]強度由高到低的順序适用)"
     },
     {
       "id": 502103,
-      "name": "酔手夜客 - 元東部十剣",
-      "desc": "[Combustion], [Laceration], [Vibration], [Sinking]による被ダメージ量 -30%\n\n精神力が-15未満に減少しない\n\n[PanicChangeLock]効果が適用され、ターン終了時に精神力が-15なら精神力が45に変更される"
+      "name": "醉手夜客-前東部十剣",
+      "desc": "受到的[Combustion]、[Laceration]、[Vibration]与[Sinking]<color=#ffffff>傷害</color>-30%\n\n<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>不会低于-15点\n\n适用于固定恐慌 效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>為-15点，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点"
     },
     {
       "id": 502104,
-      "name": "射影戦闘",
-      "desc": "同じ対象とのマッチ回数が10以上になると、マッチ威力が現在の(マッチ回数÷10)だけランダムに増減 (小数点切り捨て)"
+      "name": "映射戦斗",
+      "desc": "若与同一<color=#ffffff>目標</color>拼点不低于10次，則随机使<color=#ffffff>自身</color>的<color=#ffffff>拼点威力</color>増加或減少(拼点次数/10)(向下取整)"
     },
     {
       "id": 502201,
-      "name": "機会捕捉",
-      "desc": "体力が最も少ない囚人を優先してターゲットに指定 (体力が同じ場合、速度が高い対象を優先)\n\n酔手夜客の<color=#ff6000><mark color=#ff000040><b><u>「蛇を捕らえる支度をしなされ」スキルのターゲットになった次のターンに</color></mark></b></u>囚人へ「巳の薙ぎ払い」を使用する",
-      "flavor": "蛇は機をうかがう。その機が訪れる前に、首を刎ねねばならぬ。"
+      "name": "把握机会",
+      "desc": "優先指定体力最低的罪人(体力相同時，優先指定速度値最高的目標)\n\n醉手夜客的<color=#ff6000><mark color=#ff000040><b><u>技能“做好捕蛇的准備”的目標在下回合</color></mark></b></u>対罪人使用“蛇横掃”",
+      "flavor": "蛇伺机而動。必須在那机会到来之前，将其頭顱割下。"
     },
     {
       "id": 502202,
-      "name": "黒獣",
-      "desc": "[Combustion], [Laceration], [Vibration], [Sinking]による被ダメージ量 -30%\n\n[PanicChangeLock]効果が適用され、ターン終了時にパニック状態なら精神力が0に変更される"
+      "name": "黑獣",
+      "desc": "受到的[Combustion]、[Laceration]、[Vibration]与[Sinking]<color=#ffffff>傷害</color>-30%\n\n适用于[PanicChangeLock]效果，<color=#7C5738>回合結束</color>時，若陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為0点"
     },
     {
       "id": 502301,
       "name": "血滴成河",
-      "desc": "ターン終了時、[Laceration]が10以上の囚人が1名でもいる場合、下記効果が発動\n- [Laceration]を保有している囚人の[Laceration]威力を5ずつ消耗して、[DrunkBlood]1を付与 (囚人ごとに1ターンにつき3回、対象の[DrunkBlood]が最大値なら発動しない。[Laceration]威力が多い順に適用)"
+      "desc": "<color=#7C5738>回合結束</color>時，若有1名罪人的[Laceration]強度不低于10級，則触発以下效果\n- 消耗帯有[Laceration]的罪人的5級[Laceration]強度并対其施加1層[DrunkBlood](每名罪人<color=#7C5738>每回合</color>最多3次;若<color=#ffffff>目標</color>的[DrunkBlood]層数為最大値，則不会触発該效果;按[Laceration]強度由高到低的順序适用)"
     },
     {
       "id": 502302,
-      "name": "酔手夜客 - 元東部十剣",
-      "desc": "[Combustion], [Laceration], [Vibration], [Sinking]による被ダメージ量 -30%\n\n精神力が-15未満に減少しない\n\n[PanicChangeLock]効果が適用され、ターン終了時に精神力が-15なら精神力が45に変更される"
+      "name": "醉手夜客-前東部十剣",
+      "desc": "受到的[Combustion]、[Laceration]、[Vibration]与[Sinking]<color=#ffffff>傷害</color>-30%\n\n<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>不会低于-15点\n\n适用于固定恐慌 效果，<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>為-15点，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点"
     },
     {
       "id": 502303,
-      "name": "射影戦闘",
-      "desc": "同じ対象とのマッチ回数が10以上になると、マッチ威力が現在の(マッチ回数÷10)だけランダムに増減 (小数点切り捨て)"
+      "name": "映射戦斗",
+      "desc": "若与同一<color=#ffffff>目標</color>拼点不低于10次，則随机使<color=#ffffff>自身</color>的<color=#ffffff>拼点威力</color>増加或減少(拼点次数/10)(向下取整)"
     },
     {
       "id": 502304,
-      "name": "旨い酒",
-      "desc": "ターン開始時、自分の[SipOfAlcoholJin]が最大値なら、[SipOfAlcoholJin]3を消耗して[DrunkAwakeningHard]を獲得し、<color=#ff6000><mark color=#ff000040><b><u>自分の失った体力10%につき精神力を10回復</color></mark></b></u>"
+      "name": "美酒",
+      "desc": "回合開始時，若自身的[SipOfAlcoholJin]層数為最大値，則消耗3層[SipOfAlcoholJin]并使自身獲得[DrunkAwakeningHard]，<color=#ff6000><mark color=#ff000040><b><u>自身每失去10%的体力，使自身恢復10点理智値</color></mark></b></u>"
     },
     {
       "id": 502305,
-      "name": "酔睡浪浪",
-      "desc": "フェーズ変更時およびステージ開始時、精神力を30まで回復し、<color=#ff6000><mark color=#ff000040><b><u>「酔靠」スキルを装着する</color></mark></b></u>\n\n[DrunkShieldTurn]が0なら、<color=#ff6000><mark color=#ff000040><b><u>「酔靠」スキルを装着する</color></mark></b></u>\n- 該当スキルを使用した<color=#ff6000><mark color=#ff000040><b><u>次のターン終了時までバリアが維持</color></mark></b></u>された後、該当ターン終了時にバリアが残っているなら<color=#ff6000><mark color=#ff000040><b><u>[DrunkIntoxication]1を得て、バリアが除去される</color></mark></b></u>\n- 該当スキルで得た<color=#ff6000><mark color=#ff000040><b><u>バリアが全て破壊</color></mark></b></u>されたなら、<color=#ff6000><mark color=#ff000040><b><u>次のターンに[Vulnerable]2を得て、該当ターンを終了する</color></mark></b></u>\n\nバリアが除去されたなら、次のターンに[DrunkShieldTurn]3, [DrunkEmpty]1を得る\n\n[DrunkEmpty]を得たターンの終了時、[DrunkEmpty]を除去し、<color=#ff6000><mark color=#ff000040><b><u>次のターンは速度が1に固定され、「真 - 真鎮終斬」をジア・シーチュンへ優先して使用する</color></mark></b></u>\n- 該当スキルのターゲットが<color=#ff6000><mark color=#ff000040><b><u>ジア・シーチュンなら、ターゲットを変更できない</color></mark></b></u>",
-      "flavor": "急ごしらえの名にしては、風情があるのう。"
+      "name": "醉睡浪浪",
+      "desc": "改変階段与関峠開始時，使自身的理智値恢復至30点，并<color=#ff6000><mark color=#ff000040><b><u>装備技能“醉靠”</color></mark></b></u>\n\n若自身的[DrunkShieldTurn]為0層，則<color=#ff6000><mark color=#ff000040><b><u>装備技能“醉靠”</color></mark></b></u>\n- 使用該技能后，<color=#ff6000><mark color=#ff000040><b><u>護盾将保留至下回合結束</color></mark></b></u>，若下回合結束時仍帯有護盾，則<color=#ff6000><mark color=#ff000040><b><u>使自身獲得1層[DrunkIntoxication]并移除護盾</color></mark></b></u>\n- 若該技能獲得的<color=#ff6000><mark color=#ff000040><b><u>護盾被全部破坏</color></mark></b></u>，則<color=#ff6000><mark color=#ff000040><b><u>結束本回合，下回合対自身施加2層[Vulnerable]</color></mark></b></u>\n\n若護盾被移除，則下回合使自身獲得3層[DrunkShieldTurn]与1層[DrunkEmpty]\n\n獲得[DrunkEmpty]的回合結束時，解除[DrunkEmpty]，<color=#ff6000><mark color=#ff000040><b><u>下回合使自身的速度値固定為1，并優先対賈惜春使用“真-真鎮終斬”</color></mark></b></u>\n- 若該技能指定了<color=#ff6000><mark color=#ff000040><b><u>賈惜春，則使其无法改変目標</color></mark></b></u>",
+      "flavor": "就一个倉促起出的名字而言，倒算得上有韵味。"
     },
     {
       "id": 40004401,
       "name": "家主",
-      "desc": "精神力が45に固定される\n\n<color=#ff6000><mark color=#ff000040><b><u>特定のパターンを除き、酔手夜客のターゲットにならない</color></mark></b></u>",
-      "flavor": "人を導く者は、それぞれのやり方で人を導きます。情で小さな群れを導く者もいれば、精神的信念のもとに導く者も、宗教的信仰によって導く者もいるでしょう。中でも、誰より多くのものを背負い、政をもって世を治めようとする者を「治める者」と呼びます。ゆえに、家主を「治める者」と言うのです。"
+      "desc": "理智値固定為45点\n\n<color=#ff6000><mark color=#ff000040><b><u>除特定模式外，不会被醉手夜客指定為目標</color></mark></b></u>",
+      "flavor": "引領他人者各有各的手段。有人以情誼来帯領一小群人，有人靠精神信念来引領他人，也有人以宗教信仰来統領他人。在他們之中，背負着比任何人都要多的責任、以政治世之人，便被称為統治者。家主就是這様的統治者。"
     },
     {
       "id": 40004402,
-      "name": "酔睡浪浪 - 春",
-      "desc": "ステージ初登場時、速度の最小値・最大値が15増加し、<color=#ff6000><mark color=#ff000040><b><u>「調息」</color></mark></b></u>を追加で装着する\n\n酔手夜客が<color=#ff6000><mark color=#ff000040><b><u>バリア</color></mark></b></u>獲得スキルを装着しているか、酔手夜客に<color=#ff6000><mark color=#ff000040><b><u>バリア</color></mark></b></u>があるなら<color=#ff6000><mark color=#ff000040><b><u>「破解」</color></mark></b></u>を装着する\n\n酔手夜客が<color=#ff6000><mark color=#ff000040><b><u>「真 - 真鎮終斬」を装着した場合</color></mark></b></u>、自分の速度が1に固定され、<color=#ff6000><mark color=#ff000040><b><u>「酔睡浪浪」</color></mark></b></u>を装着する"
+      "name": "醉睡浪浪-春",
+      "desc": "関峠開始時，自身的最小与最大速度値+15，并額外装備<color=#ff6000><mark color=#ff000040><b><u>“調息”</color></mark></b></u>\n\n若醉手夜客装備了獲得<color=#ff6000><mark color=#ff000040><b><u>護盾</color></mark></b></u>的技能，或其擁有<color=#ff6000><mark color=#ff000040><b><u>護盾</color></mark></b></u>，則装備<color=#ff6000><mark color=#ff000040><b><u>“破毀”</color></mark></b></u>\n\n醉手夜客<color=#ff6000><mark color=#ff000040><b><u>装備真-真鎮終斬時</color></mark></b></u>，使自身的速度値固定為1，并装備<color=#ff6000><mark color=#ff000040><b><u>“醉睡浪浪”</color></mark></b></u>"
     }
   ]
 }

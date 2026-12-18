@@ -1236,7 +1236,7 @@
         {
           "level": 1,
           "name": "不覚得很熱乎麼？！",
-          "desc": "[WhenUse] 若<color=#ffffff>自身</color>帯有[ReinforcedTattooSpider]，則使本技能的硬幣命中時対<color=#ffffff>目標</color>額外造成10点<color=#ffffff>打撃</color><color=#ffffff>傷害</color>\n[BeforeAttack] 若現存<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+40%",
+          "desc": "[WhenUse] 若<color=#ffffff>自身</color>帯有[ReinforcedTattooSpider]，則使本技能的硬幣命中時対<color=#ffffff>目標</color>額外造成10点<color=#ffffff>打撃</color><color=#ffffff>傷害</color>\n[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -1287,7 +1287,7 @@
         {
           "level": 1,
           "name": "犯規",
-          "desc": "受到攻撃時，<color=#ff6000><mark=#ff000040><b><u>自身每帯有1層[ReinforcedTattooSpider]，重復使用本技能1次</u></b></mark></color>(最多1次)\n[WhenUse] 若自身帯有[ReinforcedTattooSpider]，則令本技能的硬幣命中時対目標施加1層[Laceration]\n[BeforeAttack] 若現存体力不高于50%，則使本技能造成的傷害+40%",
+          "desc": "受到攻撃時，<color=#ff6000><mark=#ff000040><b><u>自身每帯有1層[ReinforcedTattooSpider]，重復使用本技能1次</u></b></mark></color>(最多1次)\n[WhenUse] 若自身帯有[ReinforcedTattooSpider]，則令本技能的硬幣命中時対目標施加1層[Laceration]\n[BeforeAttack] 若自身的体力不高于50%，則使本技能造成的傷害+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -1520,7 +1520,7 @@
         {
           "level": 1,
           "name": "紫羅蘭破坏猛撃！",
-          "desc": "<color=#ffffff>自身</color>処于[HeatingWireOnSpider]状態時，本技能适用熱絲[TabExplain]效果\n[WhenUse] 若<color=#ffffff>自身</color>帯有[ReinforcedTattooSpiderDaughter]，則令本技能的硬幣命中時対<color=#ffffff>目標</color>施加1層[Laceration]\n[WhenUse] 若現存<color=#61DA61>体力</color>不高于40%，則使本技能造成的<color=#ffffff>傷害</color>+60%\n[WhenUse] 若<color=#ffffff>自身</color>的[GotACompliment]層数不低于5層，則令本技能的硬幣命中時以50%的概率対<color=#ffffff>目標</color>施加1層[Paralysis]\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱\n[EndSkill] 消耗<color=#ffffff>自身</color>所有[ResentmentSpiderDaughter]并使<color=#ffffff>自身</color>獲得1層[GotACompliment]",
+          "desc": "<color=#ffffff>自身</color>処于[HeatingWireOnSpider]状態時，本技能适用熱絲[TabExplain]效果\n[WhenUse] 若<color=#ffffff>自身</color>帯有[ReinforcedTattooSpiderDaughter]，則令本技能的硬幣命中時対<color=#ffffff>目標</color>施加1層[Laceration]\n[WhenUse] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于40%，則使本技能造成的<color=#ffffff>傷害</color>+60%\n[WhenUse] 若<color=#ffffff>自身</color>的[GotACompliment]層数不低于5層，則令本技能的硬幣命中時以50%的概率対<color=#ffffff>目標</color>施加1層[Paralysis]\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱\n[EndSkill] 消耗<color=#ffffff>自身</color>所有[ResentmentSpiderDaughter]并使<color=#ffffff>自身</color>獲得1層[GotACompliment]",
           "coinlist": [
             {
               "coindescs": [
@@ -1585,7 +1585,7 @@
         {
           "level": 1,
           "name": "給我等着",
-          "desc": "自身処于[HeatingWireOnSpider]状態時，本技能适用熱絲[TabExplain]效果\n受到攻撃時，<color=#ff6000><mark=#ff000040><b><u>自身每帯有1層[ReinforcedTattooSpiderDaughter]，重復使用本技能1次</u></b></mark></color>(最多2次)\n[WhenUse] 若自身帯有[ReinforcedTattooSpiderDaughter]，則令本技能的硬幣命中時使目標増加1級[Laceration]強度\n[WhenUse] 若現存体力不高于40%，則使本技能造成的傷害+40%",
+          "desc": "自身処于[HeatingWireOnSpider]状態時，本技能适用熱絲[TabExplain]效果\n受到攻撃時，<color=#ff6000><mark=#ff000040><b><u>自身每帯有1層[ReinforcedTattooSpiderDaughter]，重復使用本技能1次</u></b></mark></color>(最多2次)\n[WhenUse] 若自身帯有[ReinforcedTattooSpiderDaughter]，則令本技能的硬幣命中時使目標増加1級[Laceration]強度\n[WhenUse] 若自身的体力不高于40%，則使本技能造成的傷害+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -1727,7 +1727,7 @@
         {
           "level": 1,
           "name": "該到融化而死的時間了",
-          "desc": "[WhenUse] 若<color=#ffffff>自身</color>帯有[ReinforcedTattooSpider]，則使本技能的硬幣命中時対<color=#ffffff>目標</color>額外造成10点<color=#ffffff>斬撃</color><color=#ffffff>傷害</color>\n[BeforeAttack] 若現存<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+40%",
+          "desc": "[WhenUse] 若<color=#ffffff>自身</color>帯有[ReinforcedTattooSpider]，則使本技能的硬幣命中時対<color=#ffffff>目標</color>額外造成10点<color=#ffffff>斬撃</color><color=#ffffff>傷害</color>\n[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -1778,7 +1778,7 @@
         {
           "level": 1,
           "name": "犯規！",
-          "desc": "受到攻撃時，<color=#ff6000><mark=#ff000040><b><u>自身每帯有1層[ReinforcedTattooSpider]，重復使用本技能1次</u></b></mark></color>(最多1次)\n[WhenUse] 若自身帯有[ReinforcedTattooSpider]，則令本技能的硬幣命中時対目標施加1層[Laceration]\n[BeforeAttack] 若現存体力不高于50%，則使本技能造成的傷害+40%",
+          "desc": "受到攻撃時，<color=#ff6000><mark=#ff000040><b><u>自身每帯有1層[ReinforcedTattooSpider]，重復使用本技能1次</u></b></mark></color>(最多1次)\n[WhenUse] 若自身帯有[ReinforcedTattooSpider]，則令本技能的硬幣命中時対目標施加1層[Laceration]\n[BeforeAttack] 若自身的体力不高于50%，則使本技能造成的傷害+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -1891,7 +1891,7 @@
         {
           "level": 1,
           "name": "穿腹[莱瓦汀]",
-          "desc": "[BeforeUse] 使<color=#ffffff>自身</color>失去10点<color=#81BBE8>理智値</color>\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱\n[BeforeAttack] 若現存<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+40%\n[BeforeAttack] 使<color=#ffffff>自身</color>増加(本技能的硬幣数×2)級[Combustion]強度",
+          "desc": "[BeforeUse] 使<color=#ffffff>自身</color>失去10点<color=#81BBE8>理智値</color>\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱\n[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+40%\n[BeforeAttack] 使<color=#ffffff>自身</color>増加(本技能的硬幣数×2)級[Combustion]強度",
           "coinlist": [
             {
               "coindescs": [
@@ -1953,7 +1953,7 @@
         {
           "level": 1,
           "name": "…即刻処刑[莱瓦汀]",
-          "desc": "[BeforeUse] 使<color=#ffffff>自身</color>失去10点<color=#81BBE8>理智値</color>\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱\n[BeforeAttack] 若現存<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+60%\n[BeforeAttack] 使<color=#ffffff>自身</color>増加(本技能的硬幣数×2)級[Combustion]強度",
+          "desc": "[BeforeUse] 使<color=#ffffff>自身</color>失去10点<color=#81BBE8>理智値</color>\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱\n[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+60%\n[BeforeAttack] 使<color=#ffffff>自身</color>増加(本技能的硬幣数×2)級[Combustion]強度",
           "coinlist": [
             {
               "coindescs": [
@@ -2027,7 +2027,7 @@
         {
           "level": 1,
           "name": "犯規！！",
-          "desc": "受到攻撃時，<color=#ffffff>自身</color>每帯有1層[ReinforcedTattooSpider]，<color=#ffffff>重復使用</color>本技能1次(最多1次)\n[BeforeUse] 使<color=#ffffff>自身</color>失去10点<color=#81BBE8>理智値</color>\n[BeforeAttack] 若現存<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+40%\n[BeforeAttack] 使<color=#ffffff>自身</color>増加(本技能的硬幣数×2)級[Combustion]強度",
+          "desc": "受到攻撃時，<color=#ffffff>自身</color>每帯有1層[ReinforcedTattooSpider]，<color=#ffffff>重復使用</color>本技能1次(最多1次)\n[BeforeUse] 使<color=#ffffff>自身</color>失去10点<color=#81BBE8>理智値</color>\n[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不高于50%，則使本技能造成的<color=#ffffff>傷害</color>+40%\n[BeforeAttack] 使<color=#ffffff>自身</color>増加(本技能的硬幣数×2)級[Combustion]強度",
           "coinlist": [
             {
               "coindescs": [

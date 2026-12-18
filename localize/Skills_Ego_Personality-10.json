@@ -25,7 +25,7 @@
           "level": 3,
           "name": "提灯",
           "abName": "精霊提灯",
-          "desc": "[BeforeAttack] 若現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
+          "desc": "[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
           "coinlist": [
             {
               "coindescs": [
@@ -43,7 +43,7 @@
           "level": 4,
           "name": "提灯",
           "abName": "精霊提灯",
-          "desc": "[BeforeAttack] 若現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+2",
+          "desc": "[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+2",
           "coinlist": [
             {
               "coindescs": [
@@ -84,7 +84,7 @@
           "level": 3,
           "name": "提灯",
           "abName": "精霊提灯",
-          "desc": "[CantIdentify]\n指定<color=#61DA61>体力</color>最高的単位\n[BeforeAttack] 若現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
+          "desc": "[CantIdentify]\n指定<color=#61DA61>体力</color>最高的単位\n[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
           "coinlist": [
             {
               "coindescs": [
@@ -105,7 +105,7 @@
           "level": 4,
           "name": "提灯",
           "abName": "精霊提灯",
-          "desc": "[CantIdentify]\n指定<color=#61DA61>体力</color>最高的単位\n[BeforeAttack] 若現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+2",
+          "desc": "[CantIdentify]\n指定<color=#61DA61>体力</color>最高的単位\n[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+2",
           "coinlist": [
             {
               "coindescs": [
@@ -793,7 +793,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] 若現存<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到4~8点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 并<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
+                  "desc": "[OnSucceedAttackHead] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到4~8点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 并<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
                   "summary": "[OnSucceedAttackHead] 消耗<color=#ffffff>自身</color><color=#61DA61>体力</color>后，<color=#ffffff>重復使用</color>本硬幣"
                 },
                 {
@@ -832,7 +832,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] 若現存<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到4~8点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 并<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
+                  "desc": "[OnSucceedAttackHead] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到4~8点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 并<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
                   "summary": "[OnSucceedAttackHead] 消耗<color=#ffffff>自身</color><color=#61DA61>体力</color>后，<color=#ffffff>重復使用</color>本硬幣"
                 },
                 {
@@ -871,7 +871,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] 若現存<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到4~8点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 并<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
+                  "desc": "[OnSucceedAttackHead] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到4~8点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 并<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
                   "summary": "[OnSucceedAttackHead] 消耗<color=#ffffff>自身</color><color=#61DA61>体力</color>后，<color=#ffffff>重復使用</color>本硬幣"
                 },
                 {
@@ -924,7 +924,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若現存<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到10~20点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 若<color=#ffffff>自身</color>因該效果消耗的<color=#61DA61>体力</color>低于50点，則<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到10~20点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 若<color=#ffffff>自身</color>因該效果消耗的<color=#61DA61>体力</color>低于50点，則<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
                   "summary": "[OnSucceedAttack] 消耗<color=#ffffff>自身</color><color=#61DA61>体力</color>\n満足条件時<color=#ffffff>重復使用</color>本硬幣"
                 },
                 {
@@ -972,7 +972,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若現存<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到10~20点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 若<color=#ffffff>自身</color>因該效果消耗的<color=#61DA61>体力</color>低于50点，則<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到10~20点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 若<color=#ffffff>自身</color>因該效果消耗的<color=#61DA61>体力</color>低于50点，則<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
                   "summary": "[OnSucceedAttack] 消耗<color=#ffffff>自身</color><color=#61DA61>体力</color>\n満足条件時<color=#ffffff>重復使用</color>本硬幣"
                 },
                 {
@@ -1020,7 +1020,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若現存<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到10~20点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 若<color=#ffffff>自身</color>因該效果消耗的<color=#61DA61>体力</color>低于50点，則<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于10%，則使<color=#ffffff>自身</color>受到10~20点<color=#61DA61>体力</color><color=#ffffff>傷害</color>(每个硬幣最多1次)\n- 若<color=#ffffff>自身</color>因該效果消耗的<color=#61DA61>体力</color>低于50点，則<color=#ffffff>重復使用</color>本硬幣(每个技能最多4次)\n- <color=#ffffff>自身</color>不会因該<color=#ffffff>傷害</color>而陷入混乱或使<color=#61DA61>体力</color>降至1点以下",
                   "summary": "[OnSucceedAttack] 消耗<color=#ffffff>自身</color><color=#61DA61>体力</color>\n満足条件時<color=#ffffff>重復使用</color>本硬幣"
                 },
                 {

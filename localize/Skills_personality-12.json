@@ -890,7 +890,7 @@
         {
           "level": 1,
           "name": "為家族的犠牲",
-          "desc": "[WhenUse] <color=#7C5738>下回合</color>使本技能対應<color=#ffffff>行動槽</color>的[Aggro]+3\n[WhenUse] 使<color=#ffffff>自身</color>増加10級[Laceration]強度\n- 若現存<color=#61DA61>体力</color>不低于50%，則使<color=#ffffff>自身</color>額外増加15級[Laceration]強度",
+          "desc": "[WhenUse] <color=#7C5738>下回合</color>使本技能対應<color=#ffffff>行動槽</color>的[Aggro]+3\n[WhenUse] 使<color=#ffffff>自身</color>増加10級[Laceration]強度\n- 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于50%，則使<color=#ffffff>自身</color>額外増加15級[Laceration]強度",
           "coinlist": [
             {
               "coindescs": [
@@ -914,7 +914,7 @@
         {
           "level": 2,
           "name": "為家族的犠牲",
-          "desc": "[WhenUse] <color=#7C5738>下回合</color>使本技能対應<color=#ffffff>行動槽</color>的[Aggro]+3\n<style=\"highlight\">[WhenUse] 若<color=#ffffff>目標</color>的[Laceration]強度不低于6級，則使本技能的<color=#ffffff>硬幣威力</color>+1</style>\n[WhenUse] 使<color=#ffffff>自身</color>増加10級[Laceration]強度\n- 若現存<color=#61DA61>体力</color>不低于50%，則使<color=#ffffff>自身</color>額外増加15級[Laceration]強度",
+          "desc": "[WhenUse] <color=#7C5738>下回合</color>使本技能対應<color=#ffffff>行動槽</color>的[Aggro]+3\n<style=\"highlight\">[WhenUse] 若<color=#ffffff>目標</color>的[Laceration]強度不低于6級，則使本技能的<color=#ffffff>硬幣威力</color>+1</style>\n[WhenUse] 使<color=#ffffff>自身</color>増加10級[Laceration]強度\n- 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于50%，則使<color=#ffffff>自身</color>額外増加15級[Laceration]強度",
           "coinlist": [
             {
               "coindescs": [
@@ -938,7 +938,7 @@
         {
           "level": 4,
           "name": "為家族的犠牲",
-          "desc": "[WhenUse] <color=#7C5738>下回合</color>使本技能対應<color=#ffffff>行動槽</color>的[Aggro]+3\n<style=\"highlight\">[WhenUse] <color=#ffffff>目標</color>每帯有6級[Laceration]強度，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)</style>\n[WhenUse] 使<color=#ffffff>自身</color>増加10級[Laceration]強度\n- 若現存<color=#61DA61>体力</color>不低于50%，則使<color=#ffffff>自身</color>額外増加15級[Laceration]強度",
+          "desc": "[WhenUse] <color=#7C5738>下回合</color>使本技能対應<color=#ffffff>行動槽</color>的[Aggro]+3\n<style=\"highlight\">[WhenUse] <color=#ffffff>目標</color>每帯有6級[Laceration]強度，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)</style>\n[WhenUse] 使<color=#ffffff>自身</color>増加10級[Laceration]強度\n- 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不低于50%，則使<color=#ffffff>自身</color>額外増加15級[Laceration]強度",
           "coinlist": [
             {
               "coindescs": [
@@ -1799,7 +1799,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%，則対其使用“慈悲”",
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%，則対其使用“慈悲”",
                   "summary": "[OnSucceedAttack] 使用“慈悲”"
                 }
               ]
@@ -1831,7 +1831,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%或<style=\"highlight\"><color=#ffffff>目標</color>帯有[HorrHurtNightStiletto]</style>，則対其使用“慈悲”",
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%或<style=\"highlight\"><color=#ffffff>目標</color>帯有[HorrHurtNightStiletto]</style>，則対其使用“慈悲”",
                   "summary": "[OnSucceedAttack] 使用“慈悲”"
                 }
               ]
@@ -1878,7 +1878,7 @@
                   "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>[VibrationExplosion]，并使其[Vibration]層数減少1層"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若<color=#ffffff>目標</color>陷入混乱、<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%或<color=#ffffff>目標</color>帯有[HorrHurtNightStiletto]，則対其使用“慈悲”",
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>目標</color>陷入混乱、<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%或<color=#ffffff>目標</color>帯有[HorrHurtNightStiletto]，則対其使用“慈悲”",
                   "summary": "[OnSucceedAttack] 使用“慈悲”"
                 }
               ]
@@ -1920,7 +1920,7 @@
                   "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>[VibrationExplosion]，并使其[Vibration]層数減少1層"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若<color=#ffffff>目標</color>陷入混乱、<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%或<color=#ffffff>目標</color>帯有[HorrHurtNightStiletto]，則対其使用“慈悲”",
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>目標</color>陷入混乱、<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%或<color=#ffffff>目標</color>帯有[HorrHurtNightStiletto]，則対其使用“慈悲”",
                   "summary": "[OnSucceedAttack] 使用“慈悲”"
                 }
               ]
@@ -1968,7 +1968,7 @@
         {
           "level": 2,
           "name": "慈悲",
-          "desc": "[CantDuel]\n本技能不会触発守備技能且不会獲得E.G.O資源\n<color=#ffffff>敵方単位</color>(本体)每失去20%的<color=#61DA61>体力</color>，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)\n若<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%，則使本技能造成的<color=#ffffff>傷害</color>+80%",
+          "desc": "[CantDuel]\n本技能不会触発守備技能且不会獲得E.G.O資源\n<color=#ffffff>敵方単位</color>(本体)每失去20%的<color=#61DA61>体力</color>，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)\n若<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%，則使本技能造成的<color=#ffffff>傷害</color>+80%",
           "coinlist": [
             {
               "coindescs": [
@@ -1982,7 +1982,7 @@
         {
           "level": 4,
           "name": "慈悲",
-          "desc": "[CantDuel]\n本技能不会触発守備技能且不会獲得E.G.O資源\n<color=#ffffff>敵方単位</color>(本体)每失去20%的<color=#61DA61>体力</color>，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+<style=\"highlight\">4</style>)\n<style=\"highlight\"><color=#ffffff>敵方単位</color>(本体)每失去1%的<color=#61DA61>体力</color>，使本技能造成的<color=#ffffff>傷害</color>+1%</style>\n- 若<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%，則<style=\"highlight\">改為</style>使本技能造成的<color=#ffffff>傷害</color>+<style=\"highlight\">120</style>%\n<style=\"highlight\">[WhenUse] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility](<color=#7C5738>每回合</color>最多1次)</style>",
+          "desc": "[CantDuel]\n本技能不会触発守備技能且不会獲得E.G.O資源\n<color=#ffffff>敵方単位</color>(本体)每失去20%的<color=#61DA61>体力</color>，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+<style=\"highlight\">4</style>)\n<style=\"highlight\"><color=#ffffff>敵方単位</color>(本体)每失去1%的<color=#61DA61>体力</color>，使本技能造成的<color=#ffffff>傷害</color>+1%</style>\n- 若<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%，則<style=\"highlight\">改為</style>使本技能造成的<color=#ffffff>傷害</color>+<style=\"highlight\">120</style>%\n<style=\"highlight\">[WhenUse] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility](<color=#7C5738>每回合</color>最多1次)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2007,7 +2007,7 @@
         {
           "level": 3,
           "name": "夜錐",
-          "desc": "<color=#ffffff>自身</color>的[Agility]層数与<color=#ffffff>目標</color>的[Binding]層数之和每有1層，使本技能造成的<color=#ffffff>傷害</color>+10%(最多+40%)\n若<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%，則使本技能造成的<color=#ffffff>傷害</color>+50%\n[WhenUse] <color=#ffffff>目標</color>的[Laceration]強度与[Vibration]強度之和每有4級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)\n[WinDuel] 使<color=#ffffff>目標</color>[VibrationExplosion]",
+          "desc": "<color=#ffffff>自身</color>的[Agility]層数与<color=#ffffff>目標</color>的[Binding]層数之和每有1層，使本技能造成的<color=#ffffff>傷害</color>+10%(最多+40%)\n若<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%，則使本技能造成的<color=#ffffff>傷害</color>+50%\n[WhenUse] <color=#ffffff>目標</color>的[Laceration]強度与[Vibration]強度之和每有4級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+2)\n[WinDuel] 使<color=#ffffff>目標</color>[VibrationExplosion]",
           "coinlist": [
             {
               "coindescs": [
@@ -2060,7 +2060,7 @@
         {
           "level": 4,
           "name": "夜錐",
-          "desc": "<color=#ffffff>自身</color>的[Agility]層数与<color=#ffffff>目標</color>的[Binding]層数之和每有1層，使本技能造成的<color=#ffffff>傷害</color>+<style=\"highlight\">15</style>%(最多+<style=\"highlight\">60</style>%)\n<style=\"highlight\">若<color=#ffffff>目標</color>帯有<color=#81BBE8>護盾</color>，則使本技能造成的<color=#ffffff>傷害</color>+30%(若是<color=#ffffff>集中遭遇戦</color>，則改為本体或<color=#ffffff>部位</color>)</style>\n<style=\"highlight\"><color=#ffffff>敵方単位</color>(本体)每失去1%的<color=#61DA61>体力</color>，使本技能造成的<color=#ffffff>傷害</color>+1%</style>\n- 若<color=#ffffff>敵方単位</color>(本体)現存<color=#61DA61>体力</color>不高于20%，則<style=\"highlight\">改為</style>使本技能造成的<color=#ffffff>傷害</color>+<style=\"highlight\">100</style>%\n<style=\"highlight\">[WhenUse] 対<color=#ffffff>目標</color>施加5層[DefenseDown]</style>\n[WhenUse] <color=#ffffff>目標</color>的[Laceration]強度与[Vibration]強度之和每有4級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+<style=\"highlight\">3</style>)\n[WinDuel] <style=\"highlight\">使<color=#ffffff>目標</color>増加4級[Vibration]強度</style>并使其[VibrationExplosion]",
+          "desc": "<color=#ffffff>自身</color>的[Agility]層数与<color=#ffffff>目標</color>的[Binding]層数之和每有1層，使本技能造成的<color=#ffffff>傷害</color>+<style=\"highlight\">15</style>%(最多+<style=\"highlight\">60</style>%)\n<style=\"highlight\">若<color=#ffffff>目標</color>帯有<color=#81BBE8>護盾</color>，則使本技能造成的<color=#ffffff>傷害</color>+30%(若是<color=#ffffff>集中遭遇戦</color>，則改為本体或<color=#ffffff>部位</color>)</style>\n<style=\"highlight\"><color=#ffffff>敵方単位</color>(本体)每失去1%的<color=#61DA61>体力</color>，使本技能造成的<color=#ffffff>傷害</color>+1%</style>\n- 若<color=#ffffff>敵方単位</color>(本体)的<color=#61DA61>体力</color>不高于20%，則<style=\"highlight\">改為</style>使本技能造成的<color=#ffffff>傷害</color>+<style=\"highlight\">100</style>%\n<style=\"highlight\">[WhenUse] 対<color=#ffffff>目標</color>施加5層[DefenseDown]</style>\n[WhenUse] <color=#ffffff>目標</color>的[Laceration]強度与[Vibration]強度之和每有4級，使本技能的<color=#ffffff>硬幣威力</color>+1(最多+<style=\"highlight\">3</style>)\n[WinDuel] <style=\"highlight\">使<color=#ffffff>目標</color>増加4級[Vibration]強度</style>并使其[VibrationExplosion]",
           "coinlist": [
             {
               "coindescs": [

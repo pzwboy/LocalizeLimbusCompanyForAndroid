@@ -1026,19 +1026,19 @@
         {
           "level": 1,
           "name": "前旋斬",
-          "desc": "[WhenUse] [Breath]5を得る",
+          "desc": "[WhenUse] 使<color=#ffffff>自身</color>増加5級[Breath]強度",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Laceration]"
                 }
               ]
             }
@@ -1052,19 +1052,19 @@
         {
           "level": 1,
           "name": "咽道酒",
-          "desc": "[WhenUse] [Breath]回数を3得る",
+          "desc": "[WhenUse] 使<color=#ffffff>自身</color>獲得3層[Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 }
               ]
             }
@@ -1078,7 +1078,7 @@
         {
           "level": 1,
           "name": "落酒",
-          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大3)\n[WhenUse] [Breath]5を得る\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "desc": "[WhenUse] <color=#ffffff>目標</color>的[Laceration]強度与<color=#ffffff>自身</color>的[Breath]強度之和每有3級，使本技能的<color=#ffffff>最終威力</color>+1(最多+3)\n[WhenUse] 使<color=#ffffff>自身</color>増加5級[Breath]強度\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -1086,7 +1086,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 }
               ]
             },
@@ -1096,7 +1096,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 }
               ]
             },
@@ -1106,10 +1106,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]回数が3増加"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対<color=#ffffff>目標</color>施加3層[Laceration]"
                 }
               ]
             }
@@ -1123,7 +1123,7 @@
         {
           "level": 1,
           "name": "取",
-          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大3)\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "desc": "[WhenUse] <color=#ffffff>目標</color>的[Laceration]強度与<color=#ffffff>自身</color>的[Breath]強度之和每有3級，使本技能的<color=#ffffff>最終威力</color>+1(最多+3)\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -1131,7 +1131,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Laceration]"
                 }
               ]
             },
@@ -1141,7 +1141,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 }
               ]
             },
@@ -1151,10 +1151,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "対象の([Laceration] + [Laceration]回数)1につきダメージ量 +1%(最大20%)"
+                  "desc": "<color=#ffffff>目標</color>的[Laceration]強度与[Laceration]層数之和每有1点，使本硬幣造成的<color=#ffffff>傷害</color>+1%(最多+20%)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>このコインを1回再使用</color></mark></b></u> (スキルごとに1回)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>重復使用本硬幣1次</color></mark></b></u>(每个技能最多1次)"
                 }
               ]
             }
@@ -1168,18 +1168,18 @@
         {
           "level": 1,
           "name": "真鎮終斬",
-          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>メインターゲットに[DrunkBlood]があるなら</color></mark></b></u>、このスキルの全コインが[SuperCoin]に変更される\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "desc": "[WhenUse] 目標的[Laceration]強度与自身的[Breath]強度之和每有3級，使本技能的最終威力+1(最多+4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若主要目標帯有[DrunkBlood]</color></mark></b></u>，則使本技能的所有硬幣轉化為[SuperCoin]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不会使目標陷入混乱",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "メインターゲットの([Laceration] + [Laceration]回数)1につきダメージ量 +1% (最大100%)"
+                  "desc": "主要<color=#ffffff>目標</color>的[Laceration]強度与[Laceration]層数之和每有1点，使本硬幣造成的<color=#ffffff>傷害</color>+1%(最多+100%)"
                 },
                 {
-                  "desc": "対象の[DrunkBlood]1につき、ダメージ量 +10% (最大50%)"
+                  "desc": "<color=#ffffff>目標</color>每帯有1層[DrunkBlood]，使本硬幣造成的<color=#ffffff>傷害</color>+10%(最多+50%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] このコインの最終ダメージ量の(対象の[DrunkBlood] × 5)%だけ色欲ダメージ"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量(其[DrunkBlood]層数×5)%的<color=#FE6E00>色欲</color><color=#ffffff>傷害</color>"
                 }
               ]
             }
@@ -1192,8 +1192,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "酔影歩",
-          "desc": "[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>現時点で生き残った自分以外の味方1名につき</color></mark></b></u>、基本威力 +3 (最大12)\n[OnSucceedEvade] [Breath]3を得る\n[EndBattle] [Breath]回数を2得る",
+          "name": "醉影步",
+          "desc": "[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>除自身以外每有1名友方単位存活</color></mark></b></u>，使本技能的基礎威力+3(最多+12)\n[OnSucceedEvade] 使自身増加3級[Breath]強度\n[EndBattle] 使自身獲得2層[Breath]",
           "coinlist": [
             {}
           ]
@@ -1205,8 +1205,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "蛇を捕らえる支度をしなされ",
-          "desc": "[SupportAlly]\n体力が最も少ない<color=#ff6000><mark color=#ff000040><b><u>黒獣 - 巳</color></mark></b></u>をターゲットにする (対象がいないならスキルをキャンセル)\n[CantChangeTarget]\n[EndSkill] 対象が味方なら、<color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]5を付与</color></mark></b></u>",
+          "name": "做好捕蛇的准備",
+          "desc": "[SupportAlly]\n指定体力最低的<color=#ff6000><mark color=#ff000040><b><u>黑獣 - 巳</color></mark></b></u>(若没有目標，則取消本技能)\n[CantChangeTarget]\n[EndSkill] 若目標為友方単位，<color=#ff6000><mark color=#ff000040><b><u>則対其施加5層[Vulnerable]</color></mark></b></u>",
           "coinlist": [
             {}
           ]
@@ -1219,19 +1219,19 @@
         {
           "level": 1,
           "name": "前旋斬",
-          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大4)\n[WhenUse] [SipOfAlcoholJin]1を得る",
+          "desc": "[WhenUse] <color=#ffffff>目標</color>的[Laceration]強度与<color=#ffffff>自身</color>的[Breath]強度之和每有3級，使本技能的<color=#ffffff>最終威力</color>+1(最多+4)\n[WhenUse] 使<color=#ffffff>自身</color>獲得1層[SipOfAlcoholJin]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 }
               ]
             }
@@ -1245,7 +1245,7 @@
         {
           "level": 1,
           "name": "落酒",
-          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大4)\n[WhenUse] [SipOfAlcoholJin]1を得る\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "desc": "[WhenUse] <color=#ffffff>目標</color>的[Laceration]強度与<color=#ffffff>自身</color>的[Breath]強度之和每有3級，使本技能的<color=#ffffff>最終威力</color>+1(最多+4)\n[WhenUse] 使<color=#ffffff>自身</color>獲得1層[SipOfAlcoholJin]\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -1253,7 +1253,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 }
               ]
             },
@@ -1263,7 +1263,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 }
               ]
             },
@@ -1273,10 +1273,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]回数が3増加"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対<color=#ffffff>目標</color>施加3層[Laceration]"
                 }
               ]
             }
@@ -1290,7 +1290,7 @@
         {
           "level": 1,
           "name": "取",
-          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大4)\n[WhenUse] [SipOfAlcoholJin]1を得る\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "desc": "[WhenUse] <color=#ffffff>目標</color>的[Laceration]強度与<color=#ffffff>自身</color>的[Breath]強度之和每有3級，使本技能的<color=#ffffff>最終威力</color>+1(最多+4)\n[WhenUse] 使<color=#ffffff>自身</color>獲得1層[SipOfAlcoholJin]\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-80%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -1298,7 +1298,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Laceration]"
                 }
               ]
             },
@@ -1308,7 +1308,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Laceration]強度"
                 }
               ]
             },
@@ -1318,10 +1318,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "対象の[Laceration]威力と[Laceration]回数の合計1につき、ダメージ量 +1% (最大40%)"
+                  "desc": "<color=#ffffff>目標</color>的[Laceration]強度与[Laceration]層数之和每有1点，使本硬幣造成的<color=#ffffff>傷害</color>+1%(最多+40%)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>このコインを1回再使用</color></mark></b></u> (スキルごとに1回)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>重復使用本硬幣1次</color></mark></b></u>(每个技能最多1次)"
                 }
               ]
             }
@@ -1335,18 +1335,18 @@
         {
           "level": 1,
           "name": "真鎮終斬",
-          "desc": "[WhenUse] 対象の[Laceration]威力と自分の[Breath]威力の合計3につき、最終威力 +1 (最大6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>メインターゲットに[DrunkBlood]があるなら</color></mark></b></u>、このスキルの全コインが[SuperCoin]に変更される\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "desc": "[WhenUse] 目標的[Laceration]強度与自身的[Breath]強度之和每有3級，使本技能的最終威力+1(最多+6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若主要目標帯有[DrunkBlood]</color></mark></b></u>，則使本技能的所有硬幣轉化為[SuperCoin]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不会使目標陷入混乱",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "メインターゲットの([Laceration] + [Laceration]回数)1につきダメージ量 +1% (最大100%)"
+                  "desc": "主要<color=#ffffff>目標</color>的[Laceration]強度与[Laceration]層数之和每有1点，使本硬幣造成的<color=#ffffff>傷害</color>+1%(最多+100%)"
                 },
                 {
-                  "desc": "対象の[DrunkBlood]1につき、ダメージ量 +10% (最大50%)"
+                  "desc": "<color=#ffffff>目標</color>每帯有1層[DrunkBlood]，使本硬幣造成的<color=#ffffff>傷害</color>+10%(最多+50%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] このコインの最終ダメージ量の(対象の[DrunkBlood] × 5)%だけ色欲ダメージ"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量(其[DrunkBlood]層数×5)%的<color=#FE6E00>色欲</color><color=#ffffff>傷害</color>"
                 }
               ]
             }
@@ -1359,8 +1359,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "真 - 真鎮終斬",
-          "desc": "<color=#ff6000><mark color=#ff000040><b><u>このスキルはジア・シーチュンを優先してターゲットにする</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>このスキルを装着したターンに攻撃スキルを受けたとき、[ResultReduction]1を得る (最大7)</color></mark></b></u>\n[WhenUse] 自分に[DrunkIntoxication]があるなら、最終威力 +1, ダメージ量 +30%\n[DefeatDuel] ダメージ量が80%だけ減少し、このスキルのダメージによって対象が混乱しない\n[EndSkill] 自分の[DrunkIntoxication]を除去し、このターンを終了",
+          "name": "真-真鎮終斬",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>本技能優先指定賈惜春</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>装備本技能的回合内，自身受到攻撃技能攻撃時，対自身施加1層[ResultReduction](最多7層)</color></mark></b></u>\n[WhenUse] 若自身帯有[DrunkIntoxication]，則使本技能的最終威力+1，造成的傷害+30%\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不会使目標陷入混乱\n[EndSkill] 解除自身的[DrunkIntoxication]并結束本回合",
           "coinlist": [
             {
               "coindescs": [
@@ -1368,16 +1368,16 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "メインターゲットの([Laceration] + [Laceration]回数)1につきダメージ量 +1% (最大100%)"
+                  "desc": "主要<color=#ffffff>目標</color>的[Laceration]強度与[Laceration]層数之和每有1点，使本硬幣造成的<color=#ffffff>傷害</color>+1%(最多+100%)"
                 },
                 {
-                  "desc": "対象の[DrunkBlood]1につき、ダメージ量 +10% (最大50%)"
+                  "desc": "<color=#ffffff>目標</color>每帯有1層[DrunkBlood]，使本硬幣造成的<color=#ffffff>傷害</color>+10%(最多+50%)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]10 を付与"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使<color=#ffffff>目標</color>増加10級[Laceration]強度"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] このコインの最終ダメージ量の(対象の[DrunkBlood] × 10)%だけ色欲ダメージ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量(其[DrunkBlood]層数×10)%的<color=#FE6E00>色欲</color><color=#ffffff>傷害</color>"
                 }
               ]
             }
@@ -1390,8 +1390,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "酔靠",
-          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>バリア1300を得て</color></mark></b></u>[DrunkShieldTurn]を除去\n(この効果で得たバリアはターン終了時にも消滅しない)\n[WhenUse] [Breath]6を得る、自分の[Breath]回数が6増加",
+          "name": "醉靠",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>使自身獲得1300点護盾</color></mark></b></u>并解除[DrunkShieldTurn]\n(通過該效果獲得的護盾不会在回合結束時解除)\n[WhenUse] 使自身増加6級[Breath]強度并使自身獲得6層[Breath]",
           "coinlist": [
             {}
           ]
@@ -1403,20 +1403,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "酔回攻",
-          "desc": "[DuelCounter]\n[WhenUse] 対象に[DrunkBlood]があれば、ダメージ量 +50%",
+          "name": "醉回攻",
+          "desc": "[DuelCounter]\n[WhenUse] 若<color=#ffffff>目標</color>帯有[DrunkBlood]，則使本技能造成的<color=#ffffff>傷害</color>+50%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 次のターンに[SlashResistDown]2を付与"
+                  "desc": "[OnSucceedAttack] <color=#7C5738>下回合</color>対<color=#ffffff>目標</color>施加2層[SlashResistDown]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] このコインの最終ダメージ量の(対象の[DrunkBlood] × 5)%だけ色欲ダメージ"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>造成本硬幣最終<color=#ffffff>傷害</color>量(其[DrunkBlood]層数×5)%的<color=#FE6E00>色欲</color><color=#ffffff>傷害</color>"
                 }
               ]
             }
@@ -1429,16 +1429,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "伸長腕",
-          "desc": "[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、最終威力 +1 (最大2)\n[WhenUse] 自分の[Breath]回数が4増加",
+          "name": "伸長臂",
+          "desc": "[WhenUse] <color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和每有6級，使本技能的<color=#ffffff>最終威力</color>+1(最多+2)\n[WhenUse] 使<color=#ffffff>自身</color>獲得4層[Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]4を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加4級[Burst]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 対象へ[BurstPoison]があれば、[Burst]回数が2増加"
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>目標</color>帯有[BurstPoison]，則対其施加2層[Burst]"
                 }
               ]
             }
@@ -1451,20 +1451,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "巳噛腕",
-          "desc": "[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、最終威力 +1 (最大3)\n[WhenUse] [Breath]威力4を得る",
+          "name": "蛇噛臂",
+          "desc": "[WhenUse] <color=#ffffff>自身</color>的[Breath]強度与<color=#ffffff>目標</color>的[Burst]強度之和每有6級，使本技能的<color=#ffffff>最終威力</color>+1(最多+3)\n[WhenUse] 使<color=#ffffff>自身</color>増加4級[Breath]強度",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が3増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加3層[Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 対象に[BurstPoison]があれば、[Burst]2を付与"
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>目標</color>帯有[BurstPoison]，則使其増加2級[Burst]強度"
                 }
               ]
             }
@@ -1477,22 +1477,22 @@
       "levelList": [
         {
           "level": 1,
-          "name": "陰撃貫巳",
-          "desc": "<color=#ff6000><mark color=#ff000040><b><u>自分に[SnakeStance]、対象に[BurstPoison]があるならマッチ不可スキルになる</color></mark></b></u>\n[WhenUse] 自分の[Breath]威力と対象の[Burst]威力の合計6につき、最終威力 +2 (最大10)\n[WinDuel] 対象の[Burst]回数が2、自分の[Breath]回数が2増加",
+          "name": "陰撃貫蛇",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>若自身帯有[SnakeStance]且目標帯有[BurstPoison]，則使本技能轉化為无法拼点的技能</color></mark></b></u>\n[WhenUse] 自身的[Breath]強度与目標的[Burst]強度之和每有6級，使本技能的最終威力+2(最多+10)\n[WinDuel] 対目標施加2層[Burst]并使自身獲得2層[Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "自分の[SnakeStance]1につき、ダメージ量 +25% (最大50%)"
+                  "desc": "<color=#ffffff>自身</color>每帯有1層[SnakeStance]，使本硬幣造成的<color=#ffffff>傷害</color>+25%(最多+50%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]8を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加8級[Burst]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 自分の[SnakeStance]1につき、[BurstPoison]を3消耗"
+                  "desc": "[OnSucceedAttack] <color=#ffffff>自身</color>每帯有1層[SnakeStance]，消耗<color=#ffffff>目標</color>的3層[BurstPoison]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]"
                 }
               ]
             }
@@ -1505,8 +1505,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "機会を探すぞ",
-          "desc": "[CanDuelGuard]\n[StartBattle] [SnakeStance]3を得る (スキルごとに1回)\n[WhenUse] 対象の[Burst]4につき、最終威力 +1 (最大2)",
+          "name": "探机而動",
+          "desc": "[CanDuelGuard]\n[StartBattle] 使<color=#ffffff>自身</color>獲得3層[SnakeStance](每个技能最多1次)\n[WhenUse] <color=#ffffff>目標</color>每帯有4級[Burst]強度，使本技能的<color=#ffffff>最終威力</color>+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -1524,8 +1524,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "巳の薙ぎ払い",
-          "desc": "[WhenUse] 全攻撃対象の[Burst]威力の合計4につき、最終威力 +1, ダメージ量 +15% (最大5/75%)\n[DefeatDuel] ダメージ量が75%だけ減少し、このスキルのダメージによって対象が混乱しない",
+          "name": "蛇横掃",
+          "desc": "[WhenUse] <color=#ffffff>全体</color>攻撃<color=#ffffff>目標</color>的[Burst]強度之和每有4級，使本技能的<color=#ffffff>最終威力</color>+1，造成的<color=#ffffff>傷害</color>+15%(最多+5/+75%)\n[DefeatDuel] 使本技能造成的<color=#ffffff>傷害</color>-75%，且本技能造成的<color=#ffffff>傷害</color>不会使<color=#ffffff>目標</color>陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -1533,10 +1533,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が2増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加2層[Burst]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] [Burst]15を付与"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使<color=#ffffff>目標</color>増加15級[Burst]強度"
                 }
               ]
             },
@@ -1546,10 +1546,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加[BurstPoison]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [BurstPoison]を全て消耗"
+                  "desc": "[OnSucceedAttack] 消耗<color=#ffffff>目標</color>所有[BurstPoison]"
                 }
               ]
             }
@@ -1563,12 +1563,12 @@
         {
           "level": 1,
           "name": "調息",
-          "desc": "[WhenUse] 対象の[Burst]回数が2増加\n[WhenUse] 全囚人に[Breath]5を付与、[Breath]回数が3増加",
+          "desc": "[WhenUse] 対<color=#ffffff>目標</color>施加2層[Burst]\n[WhenUse] 使<color=#ffffff>全体</color>罪人増加5級[Breath]強度并使其獲得3層[Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]6を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加6級[Burst]強度"
                 }
               ]
             }
@@ -1582,7 +1582,7 @@
         {
           "level": 1,
           "name": "助力",
-          "desc": "[SupportAlly]\n[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>編成順が早い行動可能な囚人</color></mark></b></u>をターゲットに指定\n[EndSkill] 対象が味方なら、[AttackDmgUp]2, [AttackUp]3を付与",
+          "desc": "[SupportAlly]\n[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>指定可行動的罪人中最先編入的罪人</color></mark></b></u>\n[EndSkill] 若目標為友方単位，則使其獲得2層[AttackDmgUp]与3層[AttackUp]",
           "coinlist": [
             {}
           ]
@@ -1594,16 +1594,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "破解",
-          "desc": "[WhenUse] 対象の[Burst]回数が2増加\n[WhenUse] 全囚人に[Breath]5を付与、[Breath]回数が3増加",
+          "name": "破毀",
+          "desc": "[WhenUse] 対<color=#ffffff>目標</color>施加2層[Burst]\n[WhenUse] 使<color=#ffffff>全体</color>罪人増加5級[Breath]強度并使其獲得3層[Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]6を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加6級[Burst]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [VulnerableShieldChun]4を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加4層[VulnerableShieldChun]"
                 }
               ]
             }
@@ -1616,19 +1616,19 @@
       "levelList": [
         {
           "level": 1,
-          "name": "酔睡浪浪",
-          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>このスキルは酔手夜客をターゲットにする</color></mark></b></u>\n[WhenUse] 対象の[Burst]回数が2増加\n[WhenUse] [Breath]10を得る、[Breath]回数が2増加\n[StartDuel] 自分のコインの表面確率を100%に固定",
+          "name": "醉睡浪浪",
+          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>本技能指定醉手夜客</color></mark></b></u>\n[WhenUse] 対目標施加2層[Burst]\n[WhenUse] 使自身増加10級[Breath]強度并使自身獲得2層[Breath]\n[StartDuel] 自身硬幣朝向正面的概率固定為100%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]7を付与、[Burst]回数が2増加"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加7級[Burst]強度并対其施加2層[Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 次のターンに[Vulnerable]4を付与"
+                  "desc": "[OnSucceedAttack] <color=#7C5738>下回合</color>対<color=#ffffff>目標</color>施加4層[Vulnerable]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] ダメージ量 +300%"
+                  "desc": "[CriticalOnSucceedAttack] 使本硬幣造成的<color=#ffffff>傷害</color>+300%"
                 }
               ]
             }

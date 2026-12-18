@@ -1175,7 +1175,7 @@
         {
           "level": 1,
           "name": "汝依旧无能為力",
-          "desc": "[WhenUse] 使<color=#ffffff>自身</color>獲得[OutpouringAnger]\n[WhenUse] 使<color=#ffffff>自身</color>恢復8点<color=#81BBE8>理智値</color>\n[WhenUse] 若主要<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>低于50%，或主要<color=#ffffff>目標</color>的[Burst]与[Laceration]強度之和不低于10級，則使本技能的所有硬幣轉化為[SuperCoin]\n[DefeatDuel] 対<color=#ffffff>自身</color>施加1層[Vulnerable]\n- 与鴻璐拼点失敗時，改為施加2層",
+          "desc": "[WhenUse] 使<color=#ffffff>自身</color>獲得[OutpouringAnger]\n[WhenUse] 使<color=#ffffff>自身</color>恢復8点<color=#81BBE8>理智値</color>\n[WhenUse] 若主要<color=#ffffff>目標</color>的<color=#61DA61>体力</color>低于50%，或主要<color=#ffffff>目標</color>的[Burst]与[Laceration]強度之和不低于10級，則使本技能的所有硬幣轉化為[SuperCoin]\n[DefeatDuel] 対<color=#ffffff>自身</color>施加1層[Vulnerable]\n- 与鴻璐拼点失敗時，改為施加2層",
           "coinlist": [
             {
               "coindescs": [
@@ -1313,12 +1313,12 @@
         {
           "level": 1,
           "name": "化作史弥胤之助力叭！",
-          "desc": "若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>硬幣威力</color>+1",
+          "desc": "若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>硬幣威力</color>+1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使未帯有[ImperfectEternalLife]的<color=#ffffff>友方単位</color>中現存<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>恢復其<color=#61DA61>体力</color>上限15%的<color=#61DA61>体力</color>"
+                  "desc": "[OnSucceedAttack] 使未帯有[ImperfectEternalLife]的<color=#ffffff>友方単位</color>中<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>恢復其<color=#61DA61>体力</color>上限15%的<color=#61DA61>体力</color>"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加3級[Burst]強度"
@@ -1328,7 +1328,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使未帯有[ImperfectEternalLife]的<color=#ffffff>友方単位</color>中現存<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>恢復其<color=#61DA61>体力</color>上限15%的<color=#61DA61>体力</color>"
+                  "desc": "[OnSucceedAttack] 使未帯有[ImperfectEternalLife]的<color=#ffffff>友方単位</color>中<color=#61DA61>体力</color>最低的1名<color=#ffffff>友方単位</color>恢復其<color=#61DA61>体力</color>上限15%的<color=#61DA61>体力</color>"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加3級[Laceration]強度"
@@ -1439,7 +1439,7 @@
         {
           "level": 1,
           "name": "予吾生命",
-          "desc": "若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>硬幣威力</color>+1",
+          "desc": "若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>硬幣威力</color>+1",
           "coinlist": [
             {
               "coindescs": [
@@ -1471,7 +1471,7 @@
         {
           "level": 1,
           "name": "賜吾歓愉",
-          "desc": "若<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>拼点威力</color>+2\n[WhenUse] 使賈母恢復10点<color=#81BBE8>理智値</color>",
+          "desc": "若<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>拼点威力</color>+2\n[WhenUse] 使賈母恢復10点<color=#81BBE8>理智値</color>",
           "coinlist": [
             {
               "coindescs": [

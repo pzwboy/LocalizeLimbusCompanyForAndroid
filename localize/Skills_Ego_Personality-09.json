@@ -25,7 +25,7 @@
           "level": 3,
           "name": "沸騰腐蝕",
           "abName": "陸行珍珠",
-          "desc": "[BeforeAttack] 若主要<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
+          "desc": "[BeforeAttack] 若主要<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不低于<color=#61DA61>体力</color>上限的50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
           "coinlist": [
             {
               "coindescs": [
@@ -46,7 +46,7 @@
           "level": 4,
           "name": "沸騰腐蝕",
           "abName": "陸行珍珠",
-          "desc": "[BeforeAttack] 若主要<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1;若主要<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不低于75%，則使本技能的<color=#ffffff>攻撃容量</color>額外+1",
+          "desc": "[BeforeAttack] 若主要<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不低于<color=#61DA61>体力</color>上限的50%，則使本技能的<color=#ffffff>攻撃容量</color>+1;若主要<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不低于<color=#61DA61>体力</color>上限的75%，則使本技能的<color=#ffffff>攻撃容量</color>額外+1",
           "coinlist": [
             {
               "coindescs": [
@@ -90,7 +90,7 @@
           "level": 3,
           "name": "沸騰腐蝕",
           "abName": "陸行珍珠",
-          "desc": "[CantIdentify]\n随机指定<color=#ffffff>目標</color>\n[BeforeAttack] 若主要<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
+          "desc": "[CantIdentify]\n随机指定<color=#ffffff>目標</color>\n[BeforeAttack] 若主要<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不低于<color=#61DA61>体力</color>上限的50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
           "coinlist": [
             {
               "coindescs": [
@@ -111,7 +111,7 @@
           "level": 4,
           "name": "沸騰腐蝕",
           "abName": "陸行珍珠",
-          "desc": "[CantIdentify]\n随机指定<color=#ffffff>目標</color>\n[BeforeAttack] 若主要<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1;若主要<color=#ffffff>目標</color>現存<color=#61DA61>体力</color>不低于75%，則使本技能的<color=#ffffff>攻撃容量</color>額外+1",
+          "desc": "[CantIdentify]\n随机指定<color=#ffffff>目標</color>\n[BeforeAttack] 若主要<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不低于<color=#61DA61>体力</color>上限的50%，則使本技能的<color=#ffffff>攻撃容量</color>+1;若主要<color=#ffffff>目標</color>的<color=#61DA61>体力</color>不低于<color=#61DA61>体力</color>上限的75%，則使本技能的<color=#ffffff>攻撃容量</color>額外+1",
           "coinlist": [
             {
               "coindescs": [
@@ -220,7 +220,7 @@
           "level": 3,
           "name": "執行",
           "abName": "天之執行官的輔佐",
-          "desc": "[CantIdentify]\n随机指定<color=#ffffff>目標</color>\n[BeforeAttack] 若現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
+          "desc": "[CantIdentify]\n随机指定<color=#ffffff>目標</color>\n[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+1",
           "coinlist": [
             {
               "coindescs": [
@@ -241,7 +241,7 @@
           "level": 4,
           "name": "執行",
           "abName": "天之執行官的輔佐",
-          "desc": "[CantIdentify]\n随机指定<color=#ffffff>目標</color>\n[BeforeAttack] 若現存<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+2",
+          "desc": "[CantIdentify]\n随机指定<color=#ffffff>目標</color>\n[BeforeAttack] 若<color=#ffffff>自身</color>的<color=#61DA61>体力</color>低于50%，則使本技能的<color=#ffffff>攻撃容量</color>+2",
           "coinlist": [
             {
               "coindescs": [
