@@ -71,6 +71,54 @@
       "desc": "- 陷入恐慌\n- 所有攻撃的<color=#ffffff>目標</color>指定最先編入的人格\n- 使用技能時，若主要<color=#ffffff>目標</color>為最先編入的人格，則使該技能的<color=#ffffff>拼点威力</color>+3\n- <color=#ffffff>戦斗開始</color>時，使<color=#ffffff>自身</color>技能的所有硬幣轉化為[不可摧毀的硬幣]\n- 受到攻撃時，対攻撃者施加1層纏結 (每个技能最多6次)",
       "summary": "",
       "flavor": ""
+    },
+    {
+      "id": "BuffetSwordMirror",
+      "name": "ル・コール・モルスレ(le corps morcelé)",
+      "excludeAutoLink": true,
+      "desc": "- 最大値：10\n- 数値1につき、出血による被ダメージ +5%\n- 数値5につき、貫通脆弱1を得る",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "BirdFree",
+      "name": "自由な声",
+      "excludeAutoLink": true,
+      "desc": "- 最大値：1\n- 守備スキル使用時、(自分の防御レベル × 3)だけバリアを得て、次のターンに傾聴への感謝1を得る (1ターンにつき1回)\n- 攻撃スキル使用終了時、またはこの効果を保有している味方が死亡した場合、次のターン開始時にこの効果を保有していた味方を除くランダムな味方1名に「自由な声」を付与",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "ReliefSenseMirror",
+      "name": "傾聴への感謝",
+      "excludeAutoLink": true,
+      "desc": "- 最大値：3\n- ターン終了時、数値が1増加\n- 充電威力、充電回数または特殊充電を獲得または消耗するスキル3または強化反撃スキルに以下の効果を適用\n・与ダメージ量 +(数値 × 25)%\n・最後のコイン的中時、数値1につき振動爆発。振動回数が1減少\n- 該当スキルが的中した場合、スキル終了時に消滅",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "UnresolvedFeelingsMirror",
+      "name": "リニューアルパッチワーク",
+      "excludeAutoLink": true,
+      "desc": "- 最大値：30\n- 数値だけ防御レベルが増加\n- 的中時または被撃時、数値が1減少\n- ターン終了時、数値が5減少",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "WarinessMirror",
+      "name": "警戒心",
+      "excludeAutoLink": true,
+      "desc": "- 最大値：10\n- 数値だけ攻撃レベル、防御レベルが減少\n- このキャラクターがマッチ敗北時、数値が3減少",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "RestrictDeniedExtreme",
+      "name": "規則違反：原皮損傷",
+      "excludeAutoLink": true,
+      "desc": "- 最大値：3\n- 数値1につき、スキルによる被ダメージ量 +5%",
+      "summary": "",
+      "undefined": "-"
     }
   ]
 }

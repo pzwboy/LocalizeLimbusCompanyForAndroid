@@ -286,6 +286,102 @@
           "simpleDesc": "随机対<color=#ffffff>敵方単位</color>造成<color=#A6FE00>暴食</color><color=#ffffff>傷害</color>"
         }
       ]
+    },
+    {
+      "id": 9314,
+      "name": "統制に従ってください",
+      "desc": "味方が使用するスキルのコイン威力 +(8 ÷ コイン数) (加算コインの場合), 最終威力 +(8 ÷ コイン数) (減算コインの場合) (最小増加値1, 小数点切り捨て、E.G.Oスキルを含む)\n\n打撃スキル的中時、[DefenseDown]1を付与\n打撃スキルが敵のバリアに与えるダメージ量 +50%\n\n戦闘終了時、ランダムな敵1名になめされた罪人を発射し、30～120の打撃ダメージ\n- この効果は現在のターン数だけ繰り返される (最大6回)\n\n戦闘終了時、味方に最も多くのダメージを与えた敵1名に[RestrictDeniedExtreme]1を付与\n戦闘終了時、全ての敵の[RestrictDeniedExtreme]の合計が3以上なら、統制者が出現して全ての敵に360～1080の打撃ダメージを与え、次のターンに[Vulnerable]2を付与。全ての対象の[RestrictDeniedExtreme]が消滅 (戦闘につき2回)",
+      "simpleDesc": [
+        {
+          "abilityID": 9314,
+          "simpleDesc": "[DefenseDown]を付与"
+        },
+        {
+          "abilityID": 93141,
+          "simpleDesc": "バリアに与えるダメージ量が増加"
+        },
+        {
+          "abilityID": 93142,
+          "simpleDesc": "なめされた罪人を発射"
+        },
+        {
+          "abilityID": 93143,
+          "simpleDesc": "[RestrictDeniedExtreme]を付与"
+        },
+        {
+          "abilityID": 93144,
+          "simpleDesc": "統制者が出現"
+        }
+      ]
+    },
+    {
+      "id": 9315,
+      "name": "赤き神の蛇腹剣",
+      "desc": "味方が使用するスキルのコイン威力 +(8 ÷ コイン数) (加算コインの場合), 最終威力 +(8 ÷ コイン数) (減算コインの場合) (最小増加値1, 小数点切り捨て、E.G.Oスキルを含む)\n\n<ル・ルージュ>所属の味方が以下の効果を得る\n- 減少した体力1%につき、被ダメージ量 -1% (最大-80%)、基本攻撃スキルによる与ダメージ量 +1%\n- [BuffetSinclair]があるなら、基本スキルの最終威力 +1\n- 色欲完全共鳴を発動すると、体力が10%減少し、最終威力 +2\n\n編成順が最も早い人格が以下の効果を得る\n- [Charge]回数または特殊充電を獲得または消耗する貫通基本攻撃スキル的中時、[BuffetSwordMirror]1を付与\n・[Laceration]威力、[Laceration]回数または特殊出血を付与するスキルなら、代わりに2を付与\n- このスキルの最後のコイン的中時、メインターゲットの[BuffetSwordMirror]が最大値なら、最終ダメージ量の(10 + [Laceration]威力 ÷ 2)%分の色欲ダメージを与えた後、[BuffetSwordMirror]が消滅 (小数点切り上げ)\n\n[オートクチュール::ル・ルージュ 赤き神 シンクレア専用効果]\n- ステージに初めて登場時、[BuffetSinclair]3を得る",
+      "simpleDesc": [
+        {
+          "abilityID": 9315,
+          "simpleDesc": "被ダメージ量が減少、与ダメージ量が増加"
+        },
+        {
+          "abilityID": 93151,
+          "simpleDesc": "体力が減少、最終威力が増加"
+        },
+        {
+          "abilityID": 93152,
+          "simpleDesc": "[BuffetSwordMirror]を付与"
+        },
+        {
+          "abilityID": 93153,
+          "simpleDesc": "メインターゲットに色欲ダメージ"
+        },
+        {
+          "abilityID": 93154,
+          "simpleDesc": "[BuffetSinclair]を得る"
+        }
+      ]
+    },
+    {
+      "id": 9316,
+      "name": "解放された声",
+      "desc": "味方が使用するスキルのコイン威力 +(8 ÷ コイン数) (加算コインの場合), 最終威力 +(8 ÷ コイン数) (減算コインの場合) (最小増加値1, 小数点切り捨て、E.G.Oスキルを含む)\n\nステージ開始時、味方全体に[UnresolvedFeelingsMirror]30を付与 (待機人員を含む)\n\n戦場にいるランダムな味方1名に[BirdFree]1を付与\n\n全ての敵に[WarinessMirror]6を付与",
+      "simpleDesc": [
+        {
+          "abilityID": 9316,
+          "simpleDesc": "[UnresolvedFeelingsMirror]を付与"
+        },
+        {
+          "abilityID": 93161,
+          "simpleDesc": "[BirdFree]を付与"
+        },
+        {
+          "abilityID": 93162,
+          "simpleDesc": "[WarinessMirror]を付与"
+        }
+      ]
+    },
+    {
+      "id": 9317,
+      "name": "シーシュポスバイブル",
+      "desc": "味方が使用するスキルのコイン威力 +(8 ÷ コイン数) (加算コインの場合), 最終威力 +(8 ÷ コイン数) (減算コインの場合) (最小増加値1, 小数点切り捨て、E.G.Oスキルを含む)\n\n敵に[Vibration]威力、[Vibration]回数または特殊振動を付与する基本スキルでマッチ勝利時、メインターゲットの振動を[VibrationFocusing]へ[Switch_Vibration]し、[VibrationExplosion]。対象の[Vibration]回数が1減少 (対象ごとに1ターンにつき最大1回)\n- 対象に[VibrationFocusing]以外の特殊振動がある場合、この効果は発動しない (ただし、[FusionVibration]の場合は発動する)\n\n[Charge]回数または特殊充電を消耗または獲得する基本スキルでマッチ勝利時、[VibrationExplosion]が1回発動 (スキルごとに1回、1ターンにつき最大3回)\n\n<シーシュポス>所属の味方が以下の効果を得る\n- 完全共鳴したスキルによる与ダメージ量 +(完全共鳴したスキル数 × 4)% (最大28%)\n・<ル・ノワール>所属の味方なら、代わりに与ダメージ量 +(完全共鳴したスキル数 × 7)% (最大49%)\n\n<ル・ノワール>所属の味方が以下の効果を得る\n- スキル使用時、自分の[ChargeNoirAlly]威力2につき最終威力 +1、ダメージ量 +8% (最大5、40%)\n- この戦闘で初めて体力が33%以下になるダメージを受けると、体力が33%以下に下がらず、即座に自分の体力最大値の25%だけバリアを得る (人格ごとに戦闘につき1回)",
+      "simpleDesc": [
+        {
+          "abilityID": 9317,
+          "simpleDesc": "[VibrationFocusing]へ[Switch_Vibration]し、[VibrationExplosion]"
+        },
+        {
+          "abilityID": 93171,
+          "simpleDesc": "[VibrationExplosion]"
+        },
+        {
+          "abilityID": 93172,
+          "simpleDesc": "ダメージ量が増加"
+        },
+        {
+          "abilityID": 93173,
+          "simpleDesc": "最終威力、ダメージ量が増加、バリアを得る"
+        }
+      ]
     }
   ]
 }

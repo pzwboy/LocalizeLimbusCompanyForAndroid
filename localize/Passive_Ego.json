@@ -685,6 +685,29 @@
       "name": "龍泪成涛",
       "desc": "(3)属于<統治者>或<輔佐者>的人格基礎技能<color=#ffffff>最終威力</color>+1\n\n協同(2)效果的戦斗中混乱解除次数上限+1\n\n属于<統治者>或<輔佐者>的<color=#ffffff>全体</color>人格通過協同(2)防止混乱的次数与本場戦斗中的混乱次数之和總計每有3次，使属于<統治者>或<輔佐者>的<color=#ffffff>全体</color>人格獲得1層[YesdragonEnhance](不包括強制混乱;包括待命人員)\n\n若<color=#ffffff>自身</color>為属于<東部>的人格，則<color=#ffffff>自身</color>使用“汚血泣泪”E.G.O技能攻撃前，使<color=#ffffff>自身</color>獲得1層[YesdragonEnhanceHead]",
       "summary": ""
+    },
+    {
+      "id": 2031111,
+      "name": "残業に必要な反芻の習慣",
+      "desc": "戦闘開始時、自分と同じ所属で編成順が最も早い味方人格3名が以下の効果を得る\n- [Breath]威力2、[Breath]回数1、各自の体力最大値の10%分のバリアを得る\n- 最大共鳴数が3以上なら、[OvertimePayDonQuixote]1、[IndigoResultUp]1を得る\n- この戦闘で初めて混乱したとき、自分の体力最大値の40%だけバリアを得る (強制混乱を除く)"
+    },
+    {
+      "id": 50011,
+      "name": "クリスマスプレゼントとクリスマスツリーと泣く子供",
+      "desc": "[SynergyActivationConditions]\n[SynergyActivationConditions_OvertimeReindeer]を満たした「ホリデイ」E.G.O、「クリスマスの悪夢」E.G.O、「特別編成：クリスマスの労働」E.G.Oの編成数に応じて以下の効果が発動 (戦闘に参加していない人格を含む)\n\n[SynergyActivationEffect]\n(2)\n[SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.Oスキルの編成数1につき、該当E.G.Oスキルによるメインターゲットへの与ダメージ量 +(40÷コイン数)% (最大(200÷コイン数)%、小数点切り捨て)",
+      "summary": "(2) [SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.Oスキルのダメージ量が増加[TabExplain]"
+    },
+    {
+      "id": 50012,
+      "name": "クリスマスプレゼントとクリスマスツリーと泣く子供",
+      "desc": "(3)\n[SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.Oスキルの攻撃終了時、そのスキルを使用した味方人格が次のターン開始時に[ChristmasGiftBox]1を得る (人格ごとに1ターンにつき1回)\n\nターン開始時、味方に[ChristmasGiftBox]があれば、対象に指定できる敵のうち体力最大値が最も高い1名に[ChristmasCryingChild]を付与 (1ターンにつき1回、集中戦闘の場合は部位で判定)",
+      "summary": "(3) [SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.Oスキルの攻撃終了時、そのスキルを使用した味方人格に次のターン開始時に[ChristmasGiftBox]を付与。ターン開始時、味方に[ChristmasGiftBox]があれば、体力最大値が最も高い敵1名に[ChristmasCryingChild]を付与"
+    },
+    {
+      "id": 50013,
+      "name": "クリスマスプレゼントとクリスマスツリーと泣く子供",
+      "desc": "(5)\nシナジー(3)の効果で得る[ChristmasGiftBox]が1から2に増加\n\n[ChristmasGiftBox]を保有する味方人格の、[ChristmasCryingChild]がある対象へのスキル3(E.G.Oスキルを含む)による与ダメージ量 +(60÷コイン数)% (小数点切り捨て)\n- その味方が[PersonalityVibration]、[PersonalitySinking]、[PersonalityBreath]のいずれかに該当するなら、代わりにダメージ量 +(120÷コイン数)% (小数点切り捨て)\n\n[SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.O覚醒スキルを戦闘で初めて使用時、精神力消耗量と必要なE.G.O資源が半分に減少 (小数点切り捨て)",
+      "summary": "(5) [ChristmasCryingChild]がある対象へのスキル3(E.G.Oスキルを含む)による与ダメージ量が増加[TabExplain]、初めて使用するE.G.O覚醒スキルの精神力消耗量と必要なE.G.O資源が半分に減少"
     }
   ]
 }

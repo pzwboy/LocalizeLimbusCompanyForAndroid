@@ -302,6 +302,1495 @@
           ]
         }
       ]
+    },
+    {
+      "id": 164101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "皮剥ぎ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が3増加"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が3増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "肉面除去",
+          "desc": "戦場で<color=#ff6000><mark=#ff000040><b><u>生存しているなめされた罪人1体につきダメージ量+10%</u></b></mark></color>\n[DefeatDuel] このスキルのダメージ量-80%。このスキルのダメージでは混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]3を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]3を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[Vulnerable]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ブレイン・タンニング",
+          "desc": "[CantChangeTarget]\nこのスキルは体力が最も低い味方を優先して指定する\n\n指定した対象を攻撃できなければ、スキルがキャンセルされる",
+          "flavor": "解体された原皮の脳油で処理するなめし。地下3階の秘伝ソース。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 対象が味方なら下記の効果を適用\n- 対象を背中へ戻す\n- 自分の体力を最大値の1%だけ回復\n- 精神力を20回復\n- 今回のターンと次のターンに[AttackDmgUp]2を得る"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "スプリッティング",
+          "desc": "[EndBattle] 次のターンになめされた罪人を最大2体召喚し、[B3FreshMob]を付与\n\n- 戦場で生存しているなめされた罪人が6体を超えるようには召喚できない。\n- 召喚したなめされた罪人1体につき、体力最大値の0.5%を消耗\n- <color=#ff6000><mark=#ff000040><b><u>下記の条件を満たすと、この効果が無効になる</u></b></mark></color>\n・ このスキルを使用するスロットをメインターゲットに指定した攻撃スキルが2つ以上\n・ 戦場で生存しているなめされた罪人が6体以上",
+          "flavor": "原罪と原皮を分割する作業",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "マッシブ・スプリッティング",
+          "desc": "[EndBattle] 次のターンになめされた罪人を最大4体召喚し、[B3FreshMob]を付与\n- 戦場で生存しているなめされた罪人が6体を超えるようには召喚できない。\n- 召喚したなめされた罪人1体につき、体力最大値の0.5%を消耗\n\n[StartBattle] 全ての味方に次のターンに[AttackDmgUp]1を付与",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "原罪的脳油タンブリング",
+          "desc": "戦場で<color=#ff6000><mark=#ff000040><b><u>生存しているなめされた罪人1体につきダメージ量+10%</u></b></mark></color>\n[StartBattle] 自分を除く全ての味方に[Enhancement]2を付与\n[WhenUse] 自分の現体力が最大値の50%未満なら、戦場に存在するなめされた罪人1体につき最終威力+1\n[DefeatDuel] このスキルのダメージ量-80%。このスキルのダメージでは混乱しない",
+          "flavor": "その脳の中で罪人たちの脳が揺れ、混ざり合い、脳油とともになめされた皮が撒き散らされる。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]3を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]3を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst]3を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "パニッシング・バーニッシング・フィニッシング",
+          "desc": "[CantDuel]\nこのスキルは守備スキルを発動させない (マッチ可能守備スキルを含む)\n\n[EndSkill] ランダムななめされた罪人3体に、対象へランダムなスキルを使用するよう命令 (混乱していない味方を優先)",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ダメージ量+100%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Vibration]10を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Vibration]回数が3増加"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion]。[Vibration]回数が1減少"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion]。[Vibration]回数が1減少"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion]。[Vibration]回数が1減少"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "脳油撒き",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[Reduction]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "脳油塗り込み",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[DefenseDown]5を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[Paralysis]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "贖罪的エンボッシング",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 統制者の部位および本体の体力を、統制者の体力最大値の1%だけ回復"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 統制者の部位および本体の体力を、統制者の体力最大値の1%だけ回復"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164607,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ドン！ドン！ドカーン！",
+          "desc": "速度に関係なく、このスキルとマッチ可能\n[StartBattle] 体力最大値の20%だけバリアを得る\n- 攻撃開始前、残りのバリアがこのスキルで得たバリアの50%に相当するごとに、最終コインを1回再使用 (最大2回)\n- 残りのバリアの数値は、保有するバリアの総量を基準とする (制約など、他の効果で得たバリアを含む)\n[WhenUse] メインターゲットの[Vibration]と[Sinking]の合計6につき、最終威力 +1, コイン威力 +1 (それぞれ最大4)\n[DefeatDuel] 下記の効果を適用\n- 最終ダメージ量 -75%\n- このスキルのダメージでは対象が混乱せず、的中時に対象の[Sinking]効果が発動しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] ([UnresolvedFeelings]÷3)だけ[Sinking]を付与 (最大10)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] 対象に[ReliefSense]がないなら、[Wariness]1を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164608,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "フロアを揺るがす",
+          "desc": "[CantChangeTarget]\nパニック状態の対象を優先して指定\n[ReliefSense]を保有する囚人の場合、対象を変更可能\nこのスキルは対象の守備スキルを発動させない\n速度に関係なく、このスキルとマッチ可能\n[WhenUse] 攻撃加重値 +3\n- メインターゲットの[ReliefSense]1につき、増加する攻撃加重値が1ずつ減少\n[WhenUse] 下記の効果を適用\n- メインターゲットの[Vibration]と[Sinking]の合計4につき、最終威力 +1 (最大4)\n- メインターゲットの[Wariness]3につき、マッチ威力 +1 (最大3)\n- ダメージ量 +(対象の[Wariness] × 10)% (最大100%, ターゲットごとに適用)\n[DefeatDuel] 下記の効果を適用\n- 最終ダメージ量 -50%\n- このスキルのダメージでは対象が混乱せず、的中時に対象の[Sinking]効果が発動しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]回数が3増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [UnresolvedFeelings]だけ[Sinking]を付与 (最大15)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [UnresolvedFeelings]だけ[Sinking]を付与 (最大15)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164609,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ドン！ドン！ドカン！ドカーーーン！！！",
+          "desc": "このスキルは対象の守備スキルを発動させない\n速度に関係なく、このスキルとマッチ可能\n[StartBattle] 体力最大値の30%だけバリアを得る\n- 攻撃開始前、残りのバリアがこのスキルで得たバリアの25%に相当するごとに、最終コインを1回再使用 (最大3回)\n- 残りのバリアの数値は、保有するバリアの総量を基準とする (制約など、他の効果で得たバリアを含む)\n[WhenUse] 下記の効果を適用\n- メインターゲットの[Vibration]と[Sinking]の合計6につき、最終威力 +1, コイン威力 +1 (それぞれ最大4)\n- メインターゲットの[Wariness]2につき、マッチ威力 +1 (最大5)\n- ダメージ量 +(対象の[Wariness] × 10)% (最大100%, ターゲットごとに適用)\n[DefeatDuel] 下記の効果を適用\n- 最終ダメージ量 -75%\n- このスキルのダメージでは対象が混乱せず、的中時に対象の[Sinking]効果が発動しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] ([UnresolvedFeelings]÷2)だけ[Sinking]を付与 (最大15)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] 対象に[ReliefSense]がないなら、[Wariness]1を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ラ・ジュイサンス(la jouissance)",
+          "desc": "速度と関係なく、このスキルとマッチできる\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>戦場のル・ルージュ 上級スタッフ1名につき、精神力15回復、マッチ威力 +2</u></b></mark></color>\n[WhenUse] ル・ルージュ 上級スタッフが<color=#ff6000><mark=#ff000040><b><u>全て死亡した状態</u></b></mark></color>なら、マッチ威力 -3\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>[BuffetDream]1を得る。</u></b></mark></color>最終ダメージ量 -80%、このスキルのダメージで対象が混乱しない\n[EndSkill] メインターゲットの[BuffetScruple]を[BuffetResolve]に変更",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対象の[Laceration]が3回発動。対象の[Laceration]回数が3減少"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164308,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ル・ノン・デュ・ペール(le Nom-du-Père)",
+          "desc": "[StartBattle] <color=#ff6000><mark=#ff000040><b><u>[BuffetRouge]があれば</u></b></mark></color>、このスキルの全コインが[SuperCoin]に変更される\n[WhenUse] メインターゲットの[Laceration]4につき、コイン威力 +1 (最大2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>メインターゲットに[BuffetScruple]があれば</u></b></mark></color>、加重値 -2\n[DefeatDuel] 最終ダメージ量 -80%、このスキルのダメージで対象が混乱しない\n[EndSkill] メインターゲットの[BuffetScruple]を除去",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BoneNail]2を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [BoneNail]1を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [BoneNail]1を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [BoneNail]1を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164309,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ラ・カストラシオン(la castration)",
+          "desc": "速度と関係なく、このスキルとマッチできる\nこのスキルを使用するまで混乱しない\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>[BuffetDream]が5未満なら、このスキルの全コインが[SuperCoin]に変更される</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>メインターゲットに[BuffetScruple]があれば</u></b></mark></color>、コイン威力 -3\n[WhenUse] メインターゲットの[Laceration]6につき、最終威力 +2 (最大6)\n[DefeatDuel] 最終ダメージ量 -80%、このスキルのダメージで対象が混乱せず、<color=#ff6000><mark=#ff000040><b><u>[BuffetDream]1を得る</u></b></mark></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対象の[Laceration]が1回発動。対象の[Laceration]回数が1減少"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対象の[Laceration]が2回発動。対象の[Laceration]回数が2減少"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164310,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ル・トレ・ユネール(le trait unaire)",
+          "desc": "[DuelCounter]\n[WhenUse] メインターゲットの[Laceration]4につき、コイン威力 +1 (最大2)\n[WhenUse] 全ての敵が保有する<color=#ff6000><mark=#ff000040><b><u>[BoneNail]の合計5につき、加重値 +1</u></b></mark></color> (最大4)\n[DefeatDuel] 最終ダメージ量 -80%、このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]1を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>全ての敵の[BoneNail]を消耗</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] このコインの最終ダメージ量の(消耗した[BoneNail]の数値 × 10)%だけ対象に色欲ダメージ"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 消耗した[BoneNail]4につき、[Laceration]回数が1増加 (最大5)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164313,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ラ・ジュイサンス(la jouissance)",
+          "desc": "速度と関係なく、このスキルとマッチできる\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>メインターゲットに[BuffetScruple]があれば</u></b></mark></color>、自分の精神力が20減少、コイン威力 -3\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>[BuffetDream]1を得る</u></b></mark></color>。最終ダメージ量 -80%、このスキルのダメージで対象が混乱しない\n[EndSkill] メインターゲットの[BuffetScruple]を[BuffetResolve]に変更",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対象の[Laceration]が3回発動。対象の[Laceration]回数が3減少"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "断罪",
+          "desc": "速度と関係なく、このスキルとマッチできる\n[BeforeAttack] 戦場の<color=#ff6000><mark=#ff000040><b><u>刑罰の燭台の数だけ攻撃加重値が増加 (最大2)</u></b></mark></color>\n[WhenUse]\n- メインターゲットの<color=#ff6000><mark=#ff000040><b><u>速度が1</u></b></mark></color>なら、ダメージ量 +50%\n- 戦場の<color=#ff6000><mark=#ff000040><b><u>刑罰の燭台1つにつき、最終威力 +3 (最大12)</u></b></mark></color>\n- 自分の[ChargeNoir]回数が15以上なら、10消耗してコイン威力 +1\n[DefeatDuel] [Paralysis]3を得る。最終ダメージ量 -70%、このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking]2を付与、[Sinking]回数が1増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking]3を付与、[Sinking]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに<color=#ff6000><mark=#ff000040><b><u>[Binding]2を付与</u></b></mark></color>\n- メインターゲットなら、代わりに<color=#ff6000><mark=#ff000040><b><u>[Binding]4を付与</u></b></mark></color>",
+                  "summary": "次のターンに[Binding]2を付与、メインターゲットなら代わりに4を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]3を付与、[Sinking]回数が3増加"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "罪悪感がそなたを締め付ける",
+          "desc": "速度と関係なく、このスキルとマッチできる\n[BeforeAttack] 戦場の刑罰の燭台の数だけ攻撃加重値が増加 (最大4)\n[WhenUse]\n- メインターゲットの<color=#ff6000><mark=#ff000040><b><u>速度が1</u></b></mark></color>なら、ダメージ量 +100%\n- 戦場の<color=#ff6000><mark=#ff000040><b><u>刑罰の燭台1つにつき、最終威力 +3 (最大12)</u></b></mark></color>\n- 戦場に刑罰の燭台がなければ、マッチ威力 -6\n- 自分の[ChargeNoir]回数が15以上なら、10消耗して最終威力 +1、コイン威力 +1\n[DefeatDuel] [Paralysis]4を得る。最終ダメージ量 -70%、このスキルのダメージで対象が混乱しない",
+          "flavor": "「マネキンたちはさえずり…。」",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに<color=#ff6000><mark=#ff000040><b><u>[Binding]1を付与</u></b></mark></color>\n- メインターゲットなら、代わりに<color=#ff6000><mark=#ff000040><b><u>[Binding]3を付与</u></b></mark></color>",
+                  "summary": "次のターンに[Binding]1を付与、メインターゲットなら代わりに3を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに<color=#ff6000><mark=#ff000040><b><u>[Binding]1を付与</u></b></mark></color>\n- メインターゲットなら、代わりに<color=#ff6000><mark=#ff000040><b><u>[Binding]3を付与</u></b></mark></color>",
+                  "summary": "次のターンに[Binding]1を付与、メインターゲットなら代わりに3を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]2を付与、[Sinking]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[BlackStigmata]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "懲罰",
+          "desc": "速度と関係なく、このスキルとマッチできる\n[WhenUse]\n- メインターゲットの<color=#ff6000><mark=#ff000040><b><u>速度が1</u></b></mark></color>なら、ダメージ量 +100%\n- 戦場の<color=#ff6000><mark=#ff000040><b><u>刑罰の燭台1つにつき、最終威力 +2 (最大8)</u></b></mark></color>\n- 戦場に刑罰の燭台がなければ、マッチ威力 -5\n- 自分に[ChargeNoir]回数があれば、全て消耗してコイン威力 +2\n[DefeatDuel] [Paralysis]4を得る。最終ダメージ量 -70%、このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "審判",
+          "desc": "速度と関係なく、このスキルとマッチできる\nメインターゲットの<color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]が3/6/9以上</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>最終威力 +2/+3/+5</u></b></mark></color>\n[BeforeAttack] メインターゲットの<color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]が5/9以上</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>攻撃加重値 +1/+3</u></b></mark></color>\n[WhenUse] 自分に[ChargeNoir]回数があれば、全て消耗してコイン威力 +2\n[DefeatDuel] [Paralysis]3を得る。最終ダメージ量 -70%、このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットのみを攻撃する</u></b></mark></color>"
+                },
+                {
+                  "desc": "ダメージ量 +(自分の失った体力の比率)% (最大100%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>[ExecutionNailSecondPhase]4を付与</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164909,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Shift + Delete",
+          "desc": "対象の守備スキルを発動させない\n対象に<color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase]または[GoldenFabricWarderThirdPhase]があれば、</u></b></mark></color>マッチ威力 -20\nこのスキルを使用するまで混乱しない\n[DefeatDuel] このターンと次のターンに[Vulnerable]10を得る。このスキルのダメージで対象が混乱せず、体力が1未満にならない\n[EndSkill] 司祭がマッチに敗北したなら、<color=#ff6000><mark=#ff000040><b><u>司祭の現在のバリアが50%減少</u></b></mark></color> (最小0)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象の<color=#ff6000><mark=#ff000040><b><u>現体力の50%だけ固定ダメージ</u></b></mark></color>を与える (最小0)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象の<color=#ff6000><mark=#ff000040><b><u>現体力の50%だけ固定ダメージ</u></b></mark></color>を与える (最小0)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対象の<color=#ff6000><mark=#ff000040><b><u>体力最大値の200%だけ固定ダメージ</u></b></mark></color>を与える"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164807,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "審判…！宣告…！断罪…！",
+          "desc": "速度と関係なく、このスキルとマッチできる\n対象の守備スキルを発動させない\nこのスキルを使用するまで混乱しない\nメインターゲットの<color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]が3/6/9以上</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>最終威力 +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>メインターゲットに[GoldenFabricWarderSecondPhase]があれば、</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- 最終威力 -10、マッチ威力 -10</u></b></mark></color>\n[WhenUse] [SpreadingVoiceSecondPhase]を最大40消耗\n- 最終威力 +3, ダメージ量 +50%\n[WhenUse] ダメージ量 +(保有する[SpreadingVoiceSecondPhase])%。攻撃終了時、保有する[SpreadingVoiceSecondPhase]を全て消耗\n- <color=#ff6000><mark=#ff000040><b><u>マッチ敗北時、この効果は発動しない</u></b></mark></color>\n[WhenUse] 自分に[ChargeNoir]回数があれば、全て消耗してコイン威力 +2\n[DefeatDuel] [Paralysis]5を得る。最終ダメージ量 -75%、このスキルのダメージで対象が混乱しない\n[EndSkill]\n- 次のターンに[Vulnerable]2を得る\n- このターンが終了",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>対象が保有する[ConfessionSecondPhase]の効果を発動させ、全て消耗</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>マッチに敗北</u></b></mark></color>したなら、このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットのみを攻撃</u></b></mark></color>する\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailSecondPhase]9を付与</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] メインターゲットなら、[BlackStigmata]3を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "「審判」",
+          "desc": "速度と関係なく、このスキルとマッチできる\nメインターゲットの<color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]が3/6/9以上</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>最終威力 +2/+3/+5</u></b></mark></color>\n[BeforeAttack] メインターゲットの<color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]が5/9以上</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>攻撃加重値 +1/+3</u></b></mark></color>\n[WhenUse] 自分に[ChargeNoir]回数があれば、全て消耗してコイン威力 +2\n[DefeatDuel] [Paralysis]3を得る。最終ダメージ量 -75%、このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットのみを攻撃する</u></b></mark></color>"
+                },
+                {
+                  "desc": "ダメージ量 +(自分の失った体力の比率)% (最大100%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>[ExecutionNailThirdPhase]4を付与</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164907,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "シーシュポスシステムを本当に壊す気か？",
+          "desc": "速度と関係なく、このスキルとマッチできる\n対象の守備スキルを発動させない\nこのスキルを使用するまで混乱しない\n対象の<color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]1につき、ダメージ量 +5%</u></b></mark></color> (対象別に判定)\nメインターゲットの<color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]が3/6/9以上</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>最終威力 +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>メインターゲットに[GoldenFabricWarderThirdPhase]があれば、\n- 最終威力 -10、マッチ威力 -10</u></b></mark></color>\n- このスキルでターゲットに指定された全対象が<color=#ff6000><mark=#ff000040><b><u>体力最大値の50%だけバリアを得る。</u></b></mark></color>攻撃終了時、この効果で得たバリアの数値だけ、囚人が保有するバリアから差し引く\n[WhenUse] [SpreadingVoiceThirdPhase]を最大40消耗\n- 最終威力 +3, ダメージ量 +50%\n[WhenUse] ダメージ量 +(保有する[SpreadingVoiceThirdPhase])%。攻撃終了時、保有する[SpreadingVoiceThirdPhase]を全て消耗\n- <color=#ff6000><mark=#ff000040><b><u>マッチ敗北時、この効果は発動しない</u></b></mark></color>\n[WhenUse] 自分に[ChargeNoir]回数があれば、全て消耗してコイン威力 +2\n[DefeatDuel] [Paralysis]5を得る。最終ダメージ量 -90%、このスキルのダメージで対象が混乱しない\n[EndSkill]\n- 次のターンに[Vulnerable]2を得る\n- このターンが終了",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>[VibrationFocusing]へ[Switch_Vibration]</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>対象が保有する[ConfessionThirdPhase]の効果を発動させ、全て消耗</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>マッチに敗北</u></b></mark></color>したなら、このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットのみを攻撃</u></b></mark></color>する\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailThirdPhase]9を付与</u></b></mark></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion]2回。対象の[Vibration]回数が2減少"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "返して…",
+          "desc": "対象が守備スキルを装着しているなら、ダメージ量-90%\n自分の[HeavyBlackYarn]の数値1につき、マッチ威力+1\n[WhenUse] 対象の[TangleBlackYarn]5につき、基本威力+1 (最大2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "よこせ…。",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>速度に関係なく、このスキルとマッチ可能</u></b></mark></color>\n自分の[HeavyBlackYarn]の数値1につき、マッチ威力+1\n[WhenUse] メインターゲットの[TangleBlackYarn]3につき、マッチ威力+1 (最大8)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]3を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対象の<color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]が15以上なら、対象が混乱</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "奪わないで…。",
+          "desc": "自分の[HeavyBlackYarn]の数値1につき、マッチ威力+1\n[WhenUse] メインターゲットの[TangleBlackYarn]5につき、基本威力+1 (最大2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が3増加"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]3を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "絡まりに絡まった",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>速度に関係なく、このスキルとマッチ可能</u></b></mark></color>\n自分の[HeavyBlackYarn]の数値1につき、マッチ威力+1\n[WhenUse] 対象の[TangleBlackYarn]3につき、マッチ威力+1 (最大8)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が4増加"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]2を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [TangleBlackYarn]1を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]2を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [TangleBlackYarn]1を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]2を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対象の<color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]が15以上なら、対象が混乱</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "古きものの身悶え",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>速度に関係なく、このスキルとマッチ可能</u></b></mark></color>\n自分の[HeavyBlackYarn]の数値1につき、マッチ威力-1\n[WhenUse] メインターゲットの[TangleBlackYarn]3につき、基本威力+1 (最大3)\n[WhenUse] メインターゲットの[TangleBlackYarn]が15以上なら、基本威力+3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]3を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 対象の<color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]が15以上なら、対象が混乱</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "絡まり",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>速度に関係なく、このスキルとマッチ可能</u></b></mark></color>\n自分の[HeavyBlackYarn]の数値1につき、マッチ威力-1\n[WhenUse] メインターゲットの[TangleBlackYarn]3につき、基本威力+1 (最大3)\n[WhenUse] メインターゲットの[TangleBlackYarn]が15以上なら、基本威力+3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]回数が2増加"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]5を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]3を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn]5を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163707,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "奈落の顎門",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>速度に関係なく、このスキルとマッチ可能</u></b></mark></color>\n[StartBattle] 対象の[TangleBlackYarn]2につき、基本威力+1, ダメージ量+10%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [TangleBlackYarn]5を付与"
+                },
+                {
+                  "desc": "[DefeatDuelAttack] 対象の<color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]10を除去</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象が<color=#ff6000><mark=#ff000040><b><u>混乱状態</u></b></mark></color>または対象の<color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]が20以上</u></b></mark></color>なら、このコインを再使用 (スキルごとに1回)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>対象の体力最大値の150%だけ固定ダメージ</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163708,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "洗い流す",
+          "desc": "[DuelCounter]\n[WhenUse] 対象の[TangleBlackYarn]2につき、基本威力+1\n[WinDuel] 対象の<color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]を全て除去</u></b></mark></color>し、このスキルを使用した部位の[SickBlackYarn]を全て除去\n[DefeatDuel] 対象の<color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]を全て除去</u></b></mark></color>し、このスキルを使用した部位の[SickBlackYarn]が半減 (小数点切り上げ)",
+          "flavor": "しかし百貨店の時代に、古き時代の残滓は洗い流されない。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst]3を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[Binding]3を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "罪を犯したな…。",
+          "desc": "[WhenUse]\n- 戦場の<color=#ff6000><mark=#ff000040><b><u>刑罰の燭台1つにつき、最終威力 +2 (最大8)</u></b></mark></color>\n- 自分の[ChargeNoir]回数が10以上なら、マッチ威力 +1\n[WhenUse] 自分の[ChargeNoir]回数が3増加\n[DefeatDuel] このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "悔い改めよ",
+          "desc": "[WhenUse]\n- 戦場の<color=#ff6000><mark=#ff000040><b><u>刑罰の燭台1つにつき、最終威力 +3 (最大12)</u></b></mark></color>\n- 自分の[ChargeNoir]回数が15以上なら、5消耗して最終威力 +2\n[WhenUse] 自分の[ChargeNoir]回数が5増加\n[DefeatDuel] このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking]回数が3増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに<color=#ff6000><mark=#ff000040><b><u>[Binding]1を付与</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "贖罪せよ",
+          "desc": "対象の<color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]が9</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>最終威力 +2</u></b></mark></color>\n[WhenUse] [SpreadingVoiceSecondPhase]を最大15消耗\n- 最終威力 +1、ダメージ量 +15%\n[WhenUse] 自分の[ChargeNoir]回数が4増加\n[DefeatDuel] 最終ダメージ量 -70%、このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [MarkingNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [MarkingNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]3を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [MarkingNail]1を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "刑罰を受けよ",
+          "desc": "対象の<color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]が6/9以上</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>最終威力 +2/+3</u></b></mark></color>\n[WhenUse] [SpreadingVoiceSecondPhase]を最大15消耗\n- 最終威力 +2、ダメージ量 +30%\n[WhenUse] 自分の[ChargeNoir]回数が4増加\n[DefeatDuel] 最終ダメージ量 -70%、このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [CeremonialNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [CeremonialNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking]回数が3増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [CeremonialNail]1を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "「贖罪せよ」",
+          "desc": "対象の<color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]が9</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>最終威力 +2</u></b></mark></color>\n[WhenUse] [SpreadingVoiceThirdPhase]を最大15消耗\n- 最終威力 +1、ダメージ量 +15%\n[WhenUse] 自分の[ChargeNoir]回数が5増加\n[DefeatDuel] 最終ダメージ量 -70%、このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Vibration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Vibration]3を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion]。対象の[Vibration]回数が1減少"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164906,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "「刑罰を受けよ」",
+          "desc": "対象の<color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]が6/9以上</u></b></mark></color>なら、<color=#ff6000><mark=#ff000040><b><u>最終威力 +2/+3</u></b></mark></color>\n[WhenUse] [SpreadingVoiceThirdPhase]を最大15消耗\n- 最終威力 +2、ダメージ量 +30%\n[WhenUse] 自分の[ChargeNoir]回数が6増加\n[DefeatDuel] 最終ダメージ量 -70%、このスキルのダメージで対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Vibration]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Vibration]回数が3増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail]1を付与"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion]。対象の[Vibration]回数が1減少"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164908,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "強制退場",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase]を保有した囚人</u></b></mark></color>は、速度と関係なく<color=#ff6000><mark=#ff000040><b><u>このスキルとマッチ</u></b></mark></color>できる\n[RestrainingNailThirdPhase]を保有した囚人を優先して指定\n対象の守備スキルを発動させない\nこのスキルを使用するまで混乱しない\n[WhenUse] 対象に<color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase]があれば、マッチ威力 -25</u></b></mark></color>\n[DefeatDuel] 次のターンに[Vulnerable]5を得る\n[EndBattle] [SpreadingVoiceThirdPhase]を全て消耗",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象の<color=#ff6000><mark=#ff000040><b><u>体力最大値の200%だけ固定ダメージ</u></b></mark></color>を与える"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
