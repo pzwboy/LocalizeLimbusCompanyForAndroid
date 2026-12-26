@@ -2469,7 +2469,7 @@
     {
       "id": "WideAreaRampage",
       "name": "广域乱射",
-      "desc": "- 本技能擲出硬幣時，随机対其<color=#ffffff>目標</color>之一的1名単位進行攻撃\n· 第一枚硬幣必定命中主要<color=#ffffff>目標</color>\n· 每枚硬幣的所有“命中時”效果与所有造成的<color=#ffffff>傷害</color>僅対以上效果中選擇的単位生效",
+      "desc": "- 本技能擲出硬幣時，随机対其<color=#ffffff>目標</color>之一的1名単位進行攻撃\n· 第一枚硬幣必定攻撃主要<color=#ffffff>目標</color>\n· 每枚硬幣的所有“命中時”效果与所有造成的<color=#ffffff>傷害</color>僅対以上效果中選擇的単位生效",
       "summary": "随机対攻撃<color=#ffffff>目標</color>之一的1名単位進行攻撃",
       "undefined": "-"
     },
@@ -4728,49 +4728,49 @@
     },
     {
       "id": "SpreadingDyeAlly",
-      "name": "グロスメディウム",
+      "name": "亮光媒介剤",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 5\n- 基本スキル使用時、メインターゲットに束縛または染色糸があれば、そのスキルが以下の効果を得る\n・ダメージ量 +20%\n・振動回数を付与するとき、振動回数の付与量 +1\n\n- ターン終了時、数値が1減少し、次のターンにクイック1を得る",
+      "desc": "- 最大値：5\n- 使用基礎技能時，若主要<color=#ffffff>目標</color>帯有束縛 或染色綫 ，則使該技能獲得以下效果\n· 造成的<color=#ffffff>傷害</color>+20%\n· 施加震顫 層数時，令施加的震顫 層数額外+1層\n\n- <color=#7C5738>回合結束</color>時，本效果層数減少1層，<color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層迅捷 ",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ThreadDyeAlly",
-      "name": "染色糸",
+      "name": "染色綫",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 4\n- 振動 - 保存の効果による体力被ダメージ量 +(数値 × 3)% (最大12%)\n- ターン終了時、次のターンに得るクイックが1減少\n- ターン終了時、次のターンに束縛1を得て、この効果の数値が1減少",
+      "desc": "- 最大値：4\n- 受到来自震顫-保存 的<color=#61DA61>体力</color><color=#ffffff>傷害</color>+(本效果層数×3)%(最多+12%)\n- <color=#7C5738>回合結束</color>時，使<color=#7C5738>下回合</color><color=#ffffff>自身</color>獲得的迅捷 層数減少1層\n- <color=#7C5738>回合結束</color>時，<color=#7C5738>下回合</color>対<color=#ffffff>自身</color>施加1層束縛 ，本效果層数減少1層",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "CompressedCylinderIgnition",
-      "name": "縫い目調節装置の加速",
+      "name": "加速針数調節装置",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 20\n- 攻撃レベル +(数値÷10) (最大2、小数点切り捨て)\n- 1ターンにつき最大4まで獲得できる",
+      "desc": "- 最大値：20\n- 攻撃等級+(本效果層数/10)(最多+2，向下取整)\n- <color=#7C5738>每回合</color>最多獲得4層本效果",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "OvertimePayDonQuixote",
-      "name": "休日労働手当",
+      "name": "節假日加班津貼",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 3\n- この効果を付与したキャラクターが味方なら、ターン終了時に\n・自分の精神力を(数値 × 3)だけ回復 (最大6)\n・自分の体力を最大値の(数値 × 4)%だけ回復 (最大8%)\n\n- この効果を付与したキャラクターが敵なら、ターン終了時に自分の振動回数と火傷回数がそれぞれ数値だけ増加 (最大3)\n\n- ターン終了時に消滅",
+      "desc": "- 最大値：3\n- 若施加本效果的単位為<color=#ffffff>友方単位</color>，則<color=#7C5738>回合結束</color>時\n· 使<color=#ffffff>自身</color>恢復(本效果層数×3)点<color=#81BBE8>理智値</color>(最多6点)\n· 使<color=#ffffff>自身</color>恢復<color=#61DA61>体力</color>上限(本效果層数×4)%的<color=#61DA61>体力</color>(最多8%)\n\n- 若施加本效果的単位為<color=#ffffff>敵方単位</color>，則<color=#7C5738>回合結束</color>時対<color=#ffffff>自身</color>施加層数相当于本效果層数的震顫 与焼傷 (最多3層)\n\n- <color=#7C5738>回合結束</color>時，解除本效果",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ChristmasGiftBox",
-      "name": "プレゼントの箱",
+      "name": "礼物盒",
       "excludeAutoLink": true,
-      "desc": "- 最大値: 10\n- 泣き虫があるメインターゲットにスキル3(E.G.Oスキルを含む)を使用時、以下の効果が発動 (1ターンにつき1回)\n・マッチ威力 +(数値) (最大2)\n・加算コインなら精神力を15回復\n・減算コインなら精神力を15減少 (この効果で精神力が-40未満にならない)\n\n- 泣き虫がある対象にスキル3(E.G.Oスキルを含む)が的中した場合、攻撃終了時にこの効果を全て消耗し、消耗した数値だけ対象にプレゼントの箱を付与",
+      "desc": "- 最大値：10\n- 対帯有愛哭鬼 的主要<color=#ffffff>目標</color>使用3技能(包括E.G.O技能)時，触発以下效果(<color=#7C5738>每回合</color>最多1次)\n· <color=#ffffff>拼点威力</color>+(本效果層数)(最多+2)\n· 若是加算硬幣技能，則使<color=#ffffff>自身</color>恢復15点<color=#81BBE8>理智値</color>\n· 若是減算硬幣技能，則使<color=#ffffff>自身</color>失去15点<color=#81BBE8>理智値</color>(該效果不会使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>低于-40点)\n\n- 通過3技能(包括E.G.O技能)攻撃命中帯有愛哭鬼 的<color=#ffffff>目標</color>時，攻撃后消耗所有本效果并対<color=#ffffff>目標</color>施加層数相当于消耗量的礼物盒 ",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ChristmasCryingChild",
-      "name": "泣き虫",
+      "name": "愛哭鬼",
       "excludeAutoLink": true,
-      "desc": "- プレゼントの箱がある敵から被撃時、自分の火傷回数が2増加 (スキルごとに1回、1ターンにつき2回)\n- 自分が混乱状態、精神力が0未満、または自分にパニックタイプを変更する効果がある場合、被ダメージ量 +10%\n- ターン終了時、自分のプレゼントの箱1につき、次のターンに以下の効果からランダムに1つを得て、プレゼントの箱を全て消耗\n・攻撃レベル減少1\n・防御レベル減少1\n・火傷威力3\n・出血威力3\n・振動威力3\n・破裂威力3\n・沈潜威力3\n\n- ターン終了時に消滅",
+      "desc": "- 受到帯有礼物盒 的<color=#ffffff>敵方単位</color>攻撃時，対<color=#ffffff>自身</color>施加2層焼傷 (每个技能最多1次，<color=#7C5738>每回合</color>最多2次)\n- 若<color=#ffffff>自身</color>陷入混乱，<color=#81BBE8>理智値</color>低于0点或帯有改変恐慌類型的状態效果，則使<color=#ffffff>自身</color>受到的<color=#ffffff>傷害</color>+10%\n- <color=#7C5738>回合結束</color>時，<color=#ffffff>自身</color>每帯有1層礼物盒 ，<color=#7C5738>下回合</color>随机対<color=#ffffff>自身</color>施加1種状態效果并消耗所有礼物盒 \n· 1層攻撃等級降低 \n· 1層防御等級降低 \n· 3級焼傷 強度\n· 3級流血 強度\n· 3級震顫 強度\n· 3級破裂 強度\n· 3級沈淪 強度\n\n- <color=#7C5738>回合結束</color>時，解除本效果",
       "summary": "",
       "undefined": "-"
     }

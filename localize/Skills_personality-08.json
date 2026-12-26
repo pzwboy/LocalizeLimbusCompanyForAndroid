@@ -3103,20 +3103,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "糸掛け",
-          "desc": "[WhenUse] 自分の[ChargeNoirAlly]回数を3消耗し、最終威力 +1\n[WhenUse] 自分の[ChargeNoirAlly]回数が6増加 (1ターンにつき2回)",
+          "name": "引綫",
+          "desc": "[WhenUse] 消耗<color=#ffffff>自身</color>3層[ChargeNoirAlly]并使本技能的<color=#ffffff>最終威力</color>+1\n[WhenUse] 使<color=#ffffff>自身</color>獲得6層[ChargeNoirAlly](<color=#7C5738>每回合</color>最多2次)",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]1を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加1級[Vibration]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [ThreadDyeAlly]1を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[ThreadDyeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 自分の[Agility]を4消耗し、このコインを再使用 (スキルごとに1回)"
+                  "desc": "[OnSucceedAttack] 消耗<color=#ffffff>自身</color>4層[Agility]并<color=#ffffff>重復使用</color>本硬幣(每个技能最多1次)"
                 }
               ]
             }
@@ -3124,20 +3124,20 @@
         },
         {
           "level": 2,
-          "name": "糸掛け",
-          "desc": "<style=\"highlight\">自分の速度が対象より高ければ、マッチ威力 +(速度差÷2) (最大3、小数点切り捨て)</style>\n\n[WhenUse] 自分の[ChargeNoirAlly]回数を3消耗し、最終威力 +1\n[WhenUse] 自分の[ChargeNoirAlly]回数が6増加 (1ターンにつき2回)",
+          "name": "引綫",
+          "desc": "<style=\"highlight\">若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>，則使本技能的<color=#ffffff>拼点威力</color>+(<color=#7C5737>速度値</color>之差/2)(最多+3，向下取整)</style>\n\n[WhenUse] 消耗<color=#ffffff>自身</color>3層[ChargeNoirAlly]并使本技能的<color=#ffffff>最終威力</color>+1\n[WhenUse] 使<color=#ffffff>自身</color>獲得6層[ChargeNoirAlly](<color=#7C5738>每回合</color>最多2次)",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]<style=\"highlight\">2</style>を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加<style=\"highlight\">2</style>級[Vibration]強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [ThreadDyeAlly]1を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[ThreadDyeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 自分の[Agility]を4消耗し、このコインを再使用 (スキルごとに1回)"
+                  "desc": "[OnSucceedAttack] 消耗<color=#ffffff>自身</color>4層[Agility]并<color=#ffffff>重復使用</color>本硬幣(每个技能最多1次)"
                 }
               ]
             }
@@ -3145,20 +3145,20 @@
         },
         {
           "level": 4,
-          "name": "糸掛け",
-          "desc": "自分の速度が対象より高ければ、マッチ威力 +<style=\"highlight\">(速度差)</style> (最大3)\n\n[WhenUse] 自分の[ChargeNoirAlly]回数を3消耗し、最終威力 +1\n<style=\"highlight\">[WhenUse] 自分の[ChargeNoirAlly]威力が3以上なら、最終威力 +1、ダメージ量 +20%</style>\n[WhenUse] 自分の[ChargeNoirAlly]回数が6増加 (1ターンにつき2回)",
+          "name": "引綫",
+          "desc": "若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>，則使本技能的<color=#ffffff>拼点威力</color>+<style=\"highlight\">(<color=#7C5737>速度値</color>之差)</style>(最多+3)\n\n[WhenUse] 消耗<color=#ffffff>自身</color>3層[ChargeNoirAlly]并使本技能的<color=#ffffff>最終威力</color>+1\n<style=\"highlight\">[WhenUse] 若<color=#ffffff>自身</color>的[ChargeNoirAlly]強度不低于3級，則使本技能的<color=#ffffff>最終威力</color>+1，造成的<color=#ffffff>傷害</color>+20%</style>\n[WhenUse] 使<color=#ffffff>自身</color>獲得6層[ChargeNoirAlly](<color=#7C5738>每回合</color>最多2次)",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]2を付与<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Vibration]強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [ThreadDyeAlly]1を付与"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[ThreadDyeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 自分の[Agility]を4消耗し、このコインを再使用 (スキルごとに1回)"
+                  "desc": "[OnSucceedAttack] 消耗<color=#ffffff>自身</color>4層[Agility]并<color=#ffffff>重復使用</color>本硬幣(每个技能最多1次)"
                 }
               ]
             }
@@ -3171,13 +3171,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "環縫いと本縫い",
-          "desc": "[WhenUse] 自分の[ChargeNoirAlly]回数を3消耗し、最終威力 +1\n\n[WinDuel] 次のターンに[Agility]1を得る",
+          "name": "環縫与平縫",
+          "desc": "[WhenUse] 消耗<color=#ffffff>自身</color>3層[ChargeNoirAlly]并使本技能的<color=#ffffff>最終威力</color>+1\n\n[WinDuel] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[ChargeNoirAlly]回数が8増加"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得8層[ChargeNoirAlly]"
                 }
               ]
             },
@@ -3185,7 +3185,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[Agility]が2以上なら、[VibrationExplosion]。対象の[Vibration]回数が1減少"
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的[Agility]層数不低于2層，則使<color=#ffffff>目標</color>[VibrationExplosion]，并使<color=#ffffff>目標</color>的[Vibration]層数減少1層"
                 }
               ]
             }
@@ -3193,27 +3193,27 @@
         },
         {
           "level": 2,
-          "name": "環縫いと本縫い",
-          "desc": "<style=\"highlight\">自分の速度が対象より2以上高ければ、コイン威力 +1</style>\n\n[WhenUse] 自分の[ChargeNoirAlly]回数を3消耗し、最終威力 +1\n\n[WinDuel] 次のターンに[Agility]1を得る",
+          "name": "環縫与平縫",
+          "desc": "<style=\"highlight\">若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>至少2点，則使本技能的<color=#ffffff>硬幣威力</color>+1</style>\n\n[WhenUse] 消耗<color=#ffffff>自身</color>3層[ChargeNoirAlly]并使本技能的<color=#ffffff>最終威力</color>+1\n\n[WinDuel] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[ChargeNoirAlly]回数が8増加"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得8層[ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] [Vibration]回数が1増加</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Vibration]</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[Agility]が2以上なら、[VibrationExplosion]。対象の[Vibration]回数が1減少"
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的[Agility]層数不低于2層，則使<color=#ffffff>目標</color>[VibrationExplosion]，并使<color=#ffffff>目標</color>的[Vibration]層数減少1層"
                 }
               ]
             }
@@ -3221,27 +3221,27 @@
         },
         {
           "level": 4,
-          "name": "環縫いと本縫い",
-          "desc": "自分の速度が対象より2以上高ければ、コイン威力 +1\n\n[WhenUse] 自分の[ChargeNoirAlly]回数を3消耗し、最終威力 +1\n<style=\"highlight\">[WhenUse] 自分の[ChargeNoirAlly]威力が3以上なら、コイン威力 +1、ダメージ量 +40%</style>\n\n[WinDuel] 次のターンに[Agility]1を得る",
+          "name": "環縫与平縫",
+          "desc": "若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>至少2点，則使本技能的<color=#ffffff>硬幣威力</color>+1\n\n[WhenUse] 消耗<color=#ffffff>自身</color>3層[ChargeNoirAlly]并使本技能的<color=#ffffff>最終威力</color>+1\n<style=\"highlight\">[WhenUse] 若<color=#ffffff>自身</color>的[ChargeNoirAlly]強度不低于3級，則使本技能的<color=#ffffff>硬幣威力</color>+1，造成的<color=#ffffff>傷害</color>+40%</style>\n\n[WinDuel] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[ChargeNoirAlly]回数が8増加"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得8層[ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]回数が<style=\"highlight\">2</style>増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加<style=\"highlight\">2</style>層[Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[Agility]が2以上なら、[VibrationExplosion]。対象の[Vibration]回数が1減少"
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的[Agility]層数不低于2層，則使<color=#ffffff>目標</color>[VibrationExplosion]，并使<color=#ffffff>目標</color>的[Vibration]層数減少1層"
                 }
               ]
             }
@@ -3254,40 +3254,40 @@
       "levelList": [
         {
           "level": 3,
-          "name": "三本針レインボーオーバーロック",
-          "desc": "[WideAreaRampage]\n\n[StartBattle] [SpreadingDyeAlly]3を得る (1ターンにつき1回)\n\n[WhenUse] 自分の[ChargeNoirAlly]回数を5消耗し、コイン威力 +1\n[WhenUse] 自分の[ChargeNoirAlly]威力が2以上なら、コイン威力 +1、ダメージ量 +10%\n[WhenUse] 次のターンに[Agility]1を得る (1ターンにつき1回)\n[WhenUse] 自分の[CompressedCylinderIgnition]が12以上なら、以下の効果を適用 (1ターンにつき1回)\n- このスキルの攻撃加重値に対して攻撃対象数が1少ないごとに、ダメージ量 +30% (集中戦闘の場合は部位で判定)\n- 最終威力 +1\n- 全コインが[SuperCoin]になる\n- 最後のコインの最終威力 +4\n- 最後のコインが全ての攻撃対象を攻撃する\n- [EndSkill] [CompressedCylinderIgnition]を12消耗",
+          "name": "三針底面邦縫彩虹色鎖辺",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] 使<color=#ffffff>自身</color>獲得3層[SpreadingDyeAlly](<color=#7C5738>每回合</color>最多1次)\n\n[WhenUse] 消耗<color=#ffffff>自身</color>5層[ChargeNoirAlly]并使本技能的<color=#ffffff>硬幣威力</color>+1\n[WhenUse] 若<color=#ffffff>自身</color>的[ChargeNoirAlly]強度不低于2級，則使本技能的<color=#ffffff>硬幣威力</color>+1，造成的<color=#ffffff>傷害</color>+10%\n[WhenUse] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility](<color=#7C5738>每回合</color>最多1次)\n[WhenUse] 若<color=#ffffff>自身</color>的[CompressedCylinderIgnition]層数不低于12層，則触発以下效果(<color=#7C5738>每回合</color>最多1次)\n- 本技能的<color=#ffffff>攻撃容量</color>高于攻撃<color=#ffffff>目標</color>数時，每高于1点，使本技能造成的<color=#ffffff>傷害</color>+30%(若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n- 使本技能的<color=#ffffff>最終威力</color>+1\n- 使本技能的所有硬幣轉化為[SuperCoin]\n- 使本技能最后一枚硬幣的<color=#ffffff>最終威力</color>+4\n- 本技能的最后一枚硬幣会攻撃<color=#ffffff>全体</color>攻撃<color=#ffffff>目標</color>\n- [EndSkill] 消耗12層[CompressedCylinderIgnition]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[ChargeNoirAlly]回数が4増加"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得4層[ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Vibration]強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Vibration]強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]回数が1増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [VibrationExplosion]。対象の[Vibration]回数が1減少"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>[VibrationExplosion]，并使其[Vibration]層数減少1層"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 自分の[Agility]が2以上なら、[VibrationExplosion]。対象の[Vibration]回数が1減少"
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的[Agility]層数不低于2層，則使<color=#ffffff>目標</color>[VibrationExplosion]，并使<color=#ffffff>目標</color>的[Vibration]層数減少1層"
                 }
               ]
             }
@@ -3295,40 +3295,40 @@
         },
         {
           "level": 4,
-          "name": "三本針レインボーオーバーロック",
-          "desc": "[WideAreaRampage]\n\n[StartBattle] [SpreadingDyeAlly]3を得る (1ターンにつき1回)\n\n[WhenUse] 自分の[ChargeNoirAlly]回数を5消耗し、コイン威力 +1\n[WhenUse] 自分の[ChargeNoirAlly]威力<style=\"highlight\">2につき</style>、コイン威力 +1、ダメージ量 +10% <style=\"highlight\">(それぞれ最大2、最大20%)</style>\n[WhenUse] 次のターンに[Agility]1を得る (1ターンにつき1回)\n[WhenUse] 自分の[CompressedCylinderIgnition]が12以上なら、以下の効果を適用 (1ターンにつき1回)\n- このスキルの攻撃加重値に対して攻撃対象数が1少ないごとに、ダメージ量 +30% (集中戦闘の場合は部位で判定)\n- 最終威力 +1\n- 全コインが[SuperCoin]になる\n- 最後のコインの最終威力 +4\n- 最後のコインが全ての攻撃対象を攻撃する\n- [EndSkill] [CompressedCylinderIgnition]を12消耗",
+          "name": "三針底面邦縫彩虹色鎖辺",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] 使<color=#ffffff>自身</color>獲得3層[SpreadingDyeAlly](<color=#7C5738>每回合</color>最多1次)\n\n[WhenUse] 消耗<color=#ffffff>自身</color>5層[ChargeNoirAlly]并使本技能的<color=#ffffff>硬幣威力</color>+1\n[WhenUse] <color=#ffffff>自身</color><style=\"highlight\">每帯有2級</style>[ChargeNoirAlly]強度，則使本技能的<color=#ffffff>硬幣威力</color>+1，造成的<color=#ffffff>傷害</color>+10%<style=\"highlight\">(分別最多+2，+20%)</style>\n[WhenUse] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility](<color=#7C5738>每回合</color>最多1次)\n[WhenUse] 若<color=#ffffff>自身</color>的[CompressedCylinderIgnition]層数不低于12層，則触発以下效果(<color=#7C5738>每回合</color>最多1次)\n- 本技能的<color=#ffffff>攻撃容量</color>高于攻撃<color=#ffffff>目標</color>数時，每高于1点，使本技能造成的<color=#ffffff>傷害</color>+30%(若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)\n- 使本技能的<color=#ffffff>最終威力</color>+1\n- 使本技能的所有硬幣轉化為[SuperCoin]\n- 使本技能最后一枚硬幣的<color=#ffffff>最終威力</color>+4\n- 本技能的最后一枚硬幣会攻撃<color=#ffffff>全体</color>攻撃<color=#ffffff>目標</color>\n- [EndSkill] 消耗12層[CompressedCylinderIgnition]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[ChargeNoirAlly]回数が4増加"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得4層[ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Vibration]強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]2を付与"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>増加2級[Vibration]強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Vibration]回数が<style=\"highlight\">2</style>増加"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加<style=\"highlight\">2</style>層[Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [VibrationExplosion]。対象の[Vibration]回数が1減少"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>目標</color>[VibrationExplosion]，并使其[Vibration]層数減少1層"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 自分の[Agility]が2以上なら、[VibrationExplosion]。対象の[Vibration]回数が1減少"
+                  "desc": "[OnSucceedAttack] 若<color=#ffffff>自身</color>的[Agility]層数不低于2層，則使<color=#ffffff>目標</color>[VibrationExplosion]，并使<color=#ffffff>目標</color>的[Vibration]層数減少1層"
                 }
               ]
             }
@@ -3341,13 +3341,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "始動",
-          "desc": "[DuelCounter]\n\n[StartBattle] [SpreadingDyeAlly]3を得る (1ターンにつき1回)\n[StartBattle] 自分の[ChargeNoirAlly]回数が4増加 (1ターンにつき1回)\n[StartBattle] 次のターンに[Agility]1を得る (1ターンにつき1回)",
+          "name": "啓動",
+          "desc": "[DuelCounter]\n\n[StartBattle] 使<color=#ffffff>自身</color>獲得3層[SpreadingDyeAlly](<color=#7C5738>每回合</color>最多1次)\n[StartBattle] 使<color=#ffffff>自身</color>獲得4層[ChargeNoirAlly](<color=#7C5738>每回合</color>最多1次)\n[StartBattle] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility](<color=#7C5738>每回合</color>最多1次)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[ChargeNoirAlly]回数が2増加"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得2層[ChargeNoirAlly]"
                 }
               ]
             },
@@ -3356,13 +3356,13 @@
         },
         {
           "level": 3,
-          "name": "始動",
-          "desc": "[DuelCounter]\n<style=\"highlight\">自分の速度が対象より2以上高ければ、コイン威力 +1</style>\n\n[StartBattle] [SpreadingDyeAlly]3を得る (1ターンにつき1回)\n[StartBattle] 自分の[ChargeNoirAlly]回数が4増加 (1ターンにつき1回)\n[StartBattle] 次のターンに[Agility]1を得る (1ターンにつき1回)\n<style=\"highlight\">[BeforeUse] 自分の[CompressedCylinderIgnition]が12以上なら、代わりに「三本針レインボーオーバーロック」が発動する (1ターンにつき1回)</style>",
+          "name": "啓動",
+          "desc": "[DuelCounter]\n<style=\"highlight\">若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>至少2点，則使本技能的<color=#ffffff>硬幣威力</color>+1</style>\n\n[StartBattle] 使<color=#ffffff>自身</color>獲得3層[SpreadingDyeAlly](<color=#7C5738>每回合</color>最多1次)\n[StartBattle] 使<color=#ffffff>自身</color>獲得4層[ChargeNoirAlly](<color=#7C5738>每回合</color>最多1次)\n[StartBattle] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility](<color=#7C5738>每回合</color>最多1次)\n<style=\"highlight\">[BeforeUse] 若<color=#ffffff>自身</color>的[CompressedCylinderIgnition]層数不低于12層，則改為使用“三針底面邦縫彩虹色鎖辺”(<color=#7C5738>每回合</color>最多1次)</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[ChargeNoirAlly]回数が2増加"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得2層[ChargeNoirAlly]"
                 }
               ]
             },
@@ -3371,20 +3371,20 @@
         },
         {
           "level": 4,
-          "name": "始動",
-          "desc": "[DuelCounter]\n自分の速度が対象より2以上高ければ、コイン威力 +1\n\n[StartBattle] [SpreadingDyeAlly]3を得る (1ターンにつき1回)\n[StartBattle] 自分の[ChargeNoirAlly]回数が4増加 (1ターンにつき1回)\n[StartBattle] 次のターンに[Agility]1を得る (1ターンにつき1回)\n[BeforeUse] 自分の[CompressedCylinderIgnition]が12以上なら、代わりに「三本針レインボーオーバーロック」が発動する (1ターンにつき1回)\n\n<style=\"highlight\">[WhenUse] 自分の[ChargeNoirAlly]威力が3以上なら、コイン威力 +1</style>",
+          "name": "啓動",
+          "desc": "[DuelCounter]\n若<color=#ffffff>自身</color>的<color=#7C5737>速度値</color>高于<color=#ffffff>目標</color>至少2点，則使本技能的<color=#ffffff>硬幣威力</color>+1\n\n[StartBattle] 使<color=#ffffff>自身</color>獲得3層[SpreadingDyeAlly](<color=#7C5738>每回合</color>最多1次)\n[StartBattle] 使<color=#ffffff>自身</color>獲得4層[ChargeNoirAlly](<color=#7C5738>每回合</color>最多1次)\n[StartBattle] <color=#7C5738>下回合</color>使<color=#ffffff>自身</color>獲得1層[Agility](<color=#7C5738>每回合</color>最多1次)\n[BeforeUse] 若<color=#ffffff>自身</color>的[CompressedCylinderIgnition]層数不低于12層，則改為使用“三針底面邦縫彩虹色鎖辺”(<color=#7C5738>每回合</color>最多1次)\n\n<style=\"highlight\">[WhenUse] 若<color=#ffffff>自身</color>的[ChargeNoirAlly]強度不低于3級，則使本技能的<color=#ffffff>硬幣威力</color>+1</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 自分の[ChargeNoirAlly]回数が2増加"
+                  "desc": "[OnSucceedAttack] 使<color=#ffffff>自身</color>獲得2層[ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] [Vibration]回数が1増加</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[Vibration]</style>"
                 }
               ]
             }

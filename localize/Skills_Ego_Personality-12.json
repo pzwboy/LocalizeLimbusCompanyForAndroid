@@ -7,7 +7,7 @@
           "level": 1,
           "name": "荊棘花园",
           "abName": "玫瑰告示牌",
-          "desc": "[BeforeAttack] 若最大<color=#7C5738>共鳴</color>数不低于3，則使本技能的<color=#ffffff>攻撃容量</color>+1\n[WhenUse] 使(1+最大<color=#7C5738>共鳴</color>数)名<color=#ffffff>友方単位</color>獲得1層該罪孼属性的傷害強化与1層該罪孼属性的威力提升\n- 若該<color=#7C5738>共鳴</color>数不低于4，則使其額外獲得1層該罪孼属性的傷害強化",
+          "desc": "[BeforeAttack] 若最大<color=#7C5738>共鳴</color>数不低于3，則使本技能的<color=#ffffff>攻撃容量</color>+1\n[WhenUse] 使(1+最大<color=#7C5738>共鳴</color>数)名<color=#ffffff>友方単位</color>獲得1層該罪孼属性的傷害強化与1層該罪孼属性的<noparse>威力提升</noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于4，則使其額外獲得1層該罪孼属性的<noparse>傷害強化</noparse>",
           "coinlist": [
             {
               "coindescs": [
@@ -22,7 +22,7 @@
           "level": 3,
           "name": "荊棘花园",
           "abName": "玫瑰告示牌",
-          "desc": "[BeforeAttack] 使本技能的<color=#ffffff>攻撃容量</color>+(最大<color=#7C5738>共鳴</color>数-2)(最多+2)\n[WhenUse] 使(2+最大<color=#7C5738>共鳴</color>数)名<color=#ffffff>友方単位</color>獲得1層該罪孼属性的傷害強化与1層該罪孼属性的威力提升\n- 若該<color=#7C5738>共鳴</color>数不低于4，則使其額外獲得1層該罪孼属性的傷害強化\n- 若該<color=#7C5738>共鳴</color>数不低于5，則使其額外獲得1層該罪孼属性的威力提升",
+          "desc": "[BeforeAttack] 使本技能的<color=#ffffff>攻撃容量</color>+(最大<color=#7C5738>共鳴</color>数-2)(最多+2)\n[WhenUse] 使(2+最大<color=#7C5738>共鳴</color>数)名<color=#ffffff>友方単位</color>獲得1層該罪孼属性的傷害強化与1層該罪孼属性的<noparse>威力提升</noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于4，則使其額外獲得1層該罪孼属性的<noparse>傷害強化</noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于5，則使其額外獲得1層該罪孼属性的<noparse>威力提升</noparse>",
           "coinlist": [
             {
               "coindescs": [
@@ -37,7 +37,7 @@
           "level": 4,
           "name": "荊棘花园",
           "abName": "玫瑰告示牌",
-          "desc": "[BeforeAttack] 使本技能的<color=#ffffff>攻撃容量</color>+(最大<color=#7C5738>共鳴</color>数-2)(最多+3)\n[WhenUse] 使(4+最大<color=#7C5738>共鳴</color>数)名<color=#ffffff>友方単位</color>獲得1層該罪孼属性的傷害強化与1層該罪孼属性的威力提升\n- 若該<color=#7C5738>共鳴</color>数不低于4，則使其額外獲得1層該罪孼属性的傷害強化\n- 若該<color=#7C5738>共鳴</color>数不低于5，則使其額外獲得1層該罪孼属性的威力提升\n- 若該<color=#7C5738>完全</color><color=#7C5738>共鳴</color>数不低于6，則<color=#7C5738>下回合</color>使其再次獲得以上状態",
+          "desc": "[BeforeAttack] 使本技能的<color=#ffffff>攻撃容量</color>+(最大<color=#7C5738>共鳴</color>数-2)(最多+3)\n[WhenUse] 使(4+最大<color=#7C5738>共鳴</color>数)名<color=#ffffff>友方単位</color>獲得1層該罪孼属性的傷害強化与1層該罪孼属性的<noparse>威力提升</noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于4，則使其額外獲得1層該罪孼属性的<noparse>傷害強化</noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于5，則使其額外獲得1層該罪孼属性的<noparse>威力提升</noparse>\n- 若該<color=#7C5738>完全</color><color=#7C5738>共鳴</color>数不低于6，則<color=#7C5738>下回合</color>使其再次獲得以上状態",
           "coinlist": [
             {
               "coindescs": [
@@ -65,7 +65,7 @@
                   "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[AttackDmgDown]，<color=#7C5738>下回合</color>対其施加2層[Binding]。"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層最大<color=#7C5738>共鳴</color>罪孼属性的<color=#ffffff>易損</color>与1層該罪孼属性的威力降低\n- 若該<color=#7C5738>共鳴</color>数不低于4，則対其額外施加1層該罪孼属性的<color=#ffffff>易損</color>"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層最大<color=#7C5738>共鳴</color>罪孼属性的<color=#ffffff>易損</color>与1層該罪孼属性的<noparse>威力降低</noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于4，則対其額外施加1層該罪孼属性的<noparse><color=#ffffff>易損</color></noparse>"
                 }
               ]
             }
@@ -83,7 +83,7 @@
                   "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[AttackDmgDown]，<color=#7C5738>下回合</color>対其施加2層[Binding]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層最大<color=#7C5738>共鳴</color>罪孼属性的<color=#ffffff>易損</color>与1層該罪孼属性的威力降低\n- 若該<color=#7C5738>共鳴</color>数不低于4，則対其額外施加1層該罪孼属性的<color=#ffffff>易損</color>\n- 若該<color=#7C5738>共鳴</color>数不低于5，則対其額外施加1層該罪孼属性的威力降低"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層最大<color=#7C5738>共鳴</color>罪孼属性的<color=#ffffff>易損</color>与1層該罪孼属性的<noparse>威力降低</noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于4，則対其額外施加1層該罪孼属性的<noparse><color=#ffffff>易損</color></noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于5，則対其額外施加1層該罪孼属性的<noparse>威力降低</noparse>"
                 }
               ]
             }
@@ -101,7 +101,7 @@
                   "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層[AttackDmgDown]，<color=#7C5738>下回合</color>対其施加2層[Binding]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層最大<color=#7C5738>共鳴</color>罪孼属性的<color=#ffffff>易損</color>与1層該罪孼属性的威力降低\n- 若該<color=#7C5738>共鳴</color>数不低于4，則対其額外施加1層該罪孼属性的<color=#ffffff>易損</color>\n- 若該<color=#7C5738>共鳴</color>数不低于5，則対其額外施加1層該罪孼属性的威力降低\n- 若該<color=#7C5738>完全</color><color=#7C5738>共鳴</color>数不低于6，則<color=#7C5738>下回合</color>対其再次施加以上状態"
+                  "desc": "[OnSucceedAttack] 対<color=#ffffff>目標</color>施加1層最大<color=#7C5738>共鳴</color>罪孼属性的<color=#ffffff>易損</color>与1層該罪孼属性的<noparse>威力降低</noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于4，則対其額外施加1層該罪孼属性的<noparse><color=#ffffff>易損</color></noparse>\n- 若該<color=#7C5738>共鳴</color>数不低于5，則対其額外施加1層該罪孼属性的<noparse>威力降低</noparse>\n- 若該<color=#7C5738>完全</color><color=#7C5738>共鳴</color>数不低于6，則<color=#7C5738>下回合</color>対其再次施加以上状態"
                 }
               ]
             }
@@ -228,7 +228,7 @@
           "level": 1,
           "name": "庄厳哀悼",
           "abName": "亡蝶葬儀",
-          "desc": "本技能擲出硬幣時，随机対其<color=#ffffff>目標</color>之一的1名<color=#ffffff>敵方単位</color>進行攻撃\n- 第一枚硬幣必定指定主要<color=#ffffff>目標</color>\n- 每枚硬幣的所有“命中時”效果与所有造成的<color=#ffffff>傷害</color>僅対以上效果中選擇的<color=#ffffff>敵方単位</color>生效\n通過本技能效果施加[SinkingWhite]時，以(硬幣朝向正面的概率)施加亡蝶層数。若<color=#ffffff>自身</color>未施加亡蝶層数，則改為増加生蝶強度(每点[SinkingWhite]分別判定)",
+          "desc": "本技能擲出硬幣時，随机対其<color=#ffffff>目標</color>之一的1名<color=#ffffff>敵方単位</color>進行攻撃\n- 第一枚硬幣必定攻撃主要<color=#ffffff>目標</color>\n- 每枚硬幣的所有“命中時”效果与所有造成的<color=#ffffff>傷害</color>僅対以上效果中選擇的<color=#ffffff>敵方単位</color>生效\n通過本技能效果施加[SinkingWhite]時，以(硬幣朝向正面的概率)施加亡蝶層数。若<color=#ffffff>自身</color>未施加亡蝶層数，則改為増加生蝶強度(每点[SinkingWhite]分別判定)",
           "coinlist": [
             {
               "coindescs": [
@@ -263,7 +263,7 @@
           "level": 3,
           "name": "庄厳哀悼",
           "abName": "亡蝶葬儀",
-          "desc": "本技能擲出硬幣時，随机対其<color=#ffffff>目標</color>之一的1名<color=#ffffff>敵方単位</color>進行攻撃\n- 第一枚硬幣必定指定主要<color=#ffffff>目標</color>\n- 每枚硬幣的所有“命中時”效果与所有造成的<color=#ffffff>傷害</color>僅対以上效果中選擇的<color=#ffffff>敵方単位</color>生效\n通過本技能效果施加[SinkingWhite]時，以(硬幣朝向正面的概率)施加亡蝶層数。若<color=#ffffff>自身</color>未施加亡蝶層数，則改為増加生蝶強度(每点[SinkingWhite]分別判定)\n<style=\"highlight\">[EndSkill] 使<color=#ffffff>自身</color>恢復(第3枚硬幣命中次数×2)点<color=#81BBE8>理智値</color></style>",
+          "desc": "本技能擲出硬幣時，随机対其<color=#ffffff>目標</color>之一的1名<color=#ffffff>敵方単位</color>進行攻撃\n- 第一枚硬幣必定攻撃主要<color=#ffffff>目標</color>\n- 每枚硬幣的所有“命中時”效果与所有造成的<color=#ffffff>傷害</color>僅対以上效果中選擇的<color=#ffffff>敵方単位</color>生效\n通過本技能效果施加[SinkingWhite]時，以(硬幣朝向正面的概率)施加亡蝶層数。若<color=#ffffff>自身</color>未施加亡蝶層数，則改為増加生蝶強度(每点[SinkingWhite]分別判定)\n<style=\"highlight\">[EndSkill] 使<color=#ffffff>自身</color>恢復(第3枚硬幣命中次数×2)点<color=#81BBE8>理智値</color></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -298,7 +298,7 @@
           "level": 4,
           "name": "庄厳哀悼",
           "abName": "亡蝶葬儀",
-          "desc": "本技能擲出硬幣時，随机対其<color=#ffffff>目標</color>之一的1名<color=#ffffff>敵方単位</color>進行攻撃\n- 第一枚硬幣必定指定主要<color=#ffffff>目標</color>\n- 每枚硬幣的所有“命中時”效果与所有造成的<color=#ffffff>傷害</color>僅対以上效果中選擇的<color=#ffffff>敵方単位</color>生效\n通過本技能效果施加[SinkingWhite]時，以(硬幣朝向正面的概率)施加亡蝶層数。若<color=#ffffff>自身</color>未施加亡蝶層数，則改為増加生蝶強度(每点[SinkingWhite]分別判定)\n[EndSkill] 使<color=#ffffff>自身</color>恢復<style=\"highlight\">(第3枚硬幣命中次数×3)</style>点<color=#81BBE8>理智値</color>",
+          "desc": "本技能擲出硬幣時，随机対其<color=#ffffff>目標</color>之一的1名<color=#ffffff>敵方単位</color>進行攻撃\n- 第一枚硬幣必定攻撃主要<color=#ffffff>目標</color>\n- 每枚硬幣的所有“命中時”效果与所有造成的<color=#ffffff>傷害</color>僅対以上效果中選擇的<color=#ffffff>敵方単位</color>生效\n通過本技能效果施加[SinkingWhite]時，以(硬幣朝向正面的概率)施加亡蝶層数。若<color=#ffffff>自身</color>未施加亡蝶層数，則改為増加生蝶強度(每点[SinkingWhite]分別判定)\n[EndSkill] 使<color=#ffffff>自身</color>恢復<style=\"highlight\">(第3枚硬幣命中次数×3)</style>点<color=#81BBE8>理智値</color>",
           "coinlist": [
             {
               "coindescs": [

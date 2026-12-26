@@ -244,113 +244,113 @@
     },
     {
       "id": 164101,
-      "name": "戦闘続行",
-      "desc": "ステージ開始時、精神力が45の状態で開<noparse>始</noparse>"
+      "name": "戦斗継續",
+      "desc": "<color=#7C5737>関峠開始</color>時，以45点<color=#81BBE8>理智値</color>開始戦斗"
     },
     {
       "id": 164102,
-      "name": "原罪的原皮調達",
-      "desc": "ターン開始時、戦場に存在するなめされた罪人が2体以下なら、追加スロットを生成\nターン終了時、<color=#ff6000><mark=#ff000040><b><u>戦場に存在するなめされた罪人</u></b></mark></color>1体につき、次のターンに[AttackDmgUp]1を得る",
-      "flavor": "罪人の皮を剥ぎ取り、こびりついた罪を削ぎ落として、皮を調達する。"
+      "name": "原罪性生皮批発",
+      "desc": "回合開始時，若有不低于2名鞣制罪犯在場，則使自身獲得額外行動槽\n回合結束時，<color=#ff6000><mark=#ff000040><b><u>每有1名鞣制罪犯在場</u></b></mark></color>，下回合使自身獲得1層[AttackDmgUp]",
+      "flavor": "剥下罪犯的皮，把附着在上面的罪削去，只批発他們的皮。"
     },
     {
       "id": 164610,
-      "name": "威圧的な身体",
-      "desc": "自分の[UnresolvedFeelings]1につき、最終被ダメージ量 -2% (最大-60%)"
+      "name": "充満圧迫感的身躯",
+      "desc": "<color=#ffffff>自身</color>每帯有1層[UnresolvedFeelings]，使<color=#ffffff>自身</color>受到的最終<color=#ffffff>傷害</color>-2%(最多-60%)"
     },
     {
       "id": 164302,
-      "name": "レクスティミテ(l'extimité)",
-      "desc": "ステージ開始時、全ての敵に[BuffetScruple]を付与 (待機人員を含む)\n\nスキル使用時、対象が<color=#ff6000><mark=#ff000040><b><u>[BuffetScruple]を保有</u></b></mark></color>していれば、精神力が10減少",
-      "flavor": "…あなたたちは私の身体の一番外側にいながら、私の一番内側に居場所を占めている。",
-      "summary": "精神力が減少"
+      "name": "外密性(l'extimité)",
+      "desc": "関峠開始時，使全体敵方単位獲得[BuffetScruple](包括待命人員)\n\n使用技能時，<color=#ff6000><mark=#ff000040><b><u>若目標帯有[BuffetScruple]</u></b></mark></color>，則使自身失去10点理智値",
+      "flavor": "……袮們在我身体的最外側，却又在我身体的最内部。",
+      "summary": "失去<color=#81BBE8>理智値</color>"
     },
     {
       "id": 164303,
-      "name": "ル・モワ(le moi)",
-      "desc": "[BuffetScruple]を保有する囚人が特定スキルとのマッチに勝利すると\n<color=#ff6000><mark=#ff000040><b><u>赤き神が[BuffetDream]1を得る</u></b></mark></color>\n[BuffetDream]が5になると行動パターンが変わり、変更された行動パターンのスキルとのマッチに勝利すると戦闘に勝利\n\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]の威力が最大50まで累積し、回数は最大15まで累積する\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による体力・精神力への被ダメージ量 -50%\nパニック変更不可\nターン終了時にパニック状態なら精神力が0になる\n\n最終被ダメージ量 -70%。[BuffetDream]1につき、軽減率が8%ずつ低下",
-      "flavor": "私。水に映った私の姿を見た。私は完全な身体を持っている…。"
+      "name": "自我(le moi)",
+      "desc": "帯有[BuffetScruple]的罪人与特定技能拼点勝利時，\n<color=#ff6000><mark=#ff000040><b><u>対赤紅之神施加1層[BuffetDream]</u></b></mark></color>\n若赤紅之神的[BuffetDream]層数達到5層，則改変自身模式;与該模式下的技能拼点勝利時，戦斗勝利\n\n[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]強度最多累計到50級，層数最多累計到15層\n受到来自[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]的体力与理智傷害-50%\n固定恐慌\n回合結束時，若自身陷入恐慌，則使自身的理智値変為0点\n\n使自身受到的最終傷害-70%。自身每帯有1層[BuffetDream]，使傷害減少量-8%",
+      "flavor": "我。我看到了水中倒映的我的模様。我已擁有完整的身体……"
     },
     {
       "id": 164305,
-      "name": "ラ・ジュイサンス・ファリック(la jouissance phallique)",
-      "desc": "ターン開始時、[BuffetRouge]状態ではないとき、\n自分の[ChargeRouge]回数が15以上なら、\n[ChargeRouge]回数を全て消耗して[BuffetRouge]を最大まで得る。\n消耗した[ChargeRouge]回数1につき精神力を2回復\n\nスキル使用時、[BuffetRouge]状態ではなく、\n自分の[ChargeRouge]回数が10以上なら、\n[ChargeRouge]回数を10消耗してコイン威力 +2",
-      "flavor": "生の享楽を享受することには、条件が付く。条件が付く以上、この肉体的な快楽は必ず失敗する。限界と終わりがあるからだ。",
-      "summary": "[ChargeRouge]回数を消耗して、コイン威力が増加"
+      "name": "陽具享樂(la jouissance phallique)",
+      "desc": "<color=#7C5738>回合開始</color>時，若<color=#ffffff>自身</color>未帯有[BuffetRouge]且[ChargeRouge]層数不低于15層，則消耗所有[ChargeRouge]層数并使<color=#ffffff>自身</color>獲得[BuffetRouge]層数至最大値;每消耗1層[ChargeRouge]，使<color=#ffffff>自身</color>恢復2点<color=#81BBE8>理智値</color>\n\n若使用技能時<color=#ffffff>自身</color>未帯有[BuffetRouge]且[ChargeRouge]層数不低于10層，則消耗10層[ChargeRouge]并使該技能的<color=#ffffff>硬幣威力</color>+2",
+      "flavor": "享受生之樂趣是有条件的。只要存在条件，那么這種肉体上的快樂便必然走向失敗。因為其擁有極限与終点。",
+      "summary": "消耗搏動 層数，<color=#ffffff>硬幣威力</color>増加"
     },
     {
       "id": 164701,
-      "name": "神の代理人",
-      "desc": "[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量 -50%\n\n[PanicChangeLock]の効果が適用され、\nターン終了時にパニック状態なら、精神力が30に変更される\n\nステージ開始時、\n- 精神力が30に変更される\n- [UnstableConnection]2を得る\n\n3ターンごとに強力なスキルを使用\n- そのターンの間、囚人から被撃するたびに[ParryingResultDown]1を得る (囚人ごとに1回)\n\n体力が1以下になると、フェーズを変更",
-      "flavor": "道を外れた者たちを断罪する、黒き神の代理人。",
-      "summary": "3ターンごとに強力なスキルを使用\n体力が1以下になるとフェーズを変更\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量が減少"
+      "name": "神之代理人",
+      "desc": "受到来自[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]的<color=#ffffff>傷害</color>-50%\n\n适用于[PanicChangeLock]效果，\n<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為30点\n\n<color=#7C5737>関峠開始</color>時，\n- 使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為30点\n- 対<color=#ffffff>自身</color>施加2層[UnstableConnection]\n\n每3回合使用強力技能\n- 該回合受到罪人攻撃時，対<color=#ffffff>自身</color>施加1層[ParryingResultDown](每名罪人最多1次)\n\n<color=#ffffff>自身</color><color=#61DA61>体力</color>不高于1点時，改変階段",
+      "flavor": "為偏离道路者們定罪的，漆黑之神的代理人。",
+      "summary": "每3回合使用強力技能\n<color=#ffffff>自身</color><color=#61DA61>体力</color>不高于1点時，改変階段\n受到来自[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]的<color=#ffffff>傷害</color>減少"
     },
     {
       "id": 164702,
-      "name": "神聖刑罰燭台",
-      "desc": "ターン開始時、<color=#ff6000><mark=#ff000040><b><u>刑罰の燭台を2つ召喚する</u></b></mark></color>\n- ターンが経過するたびに、ターン開始時に召喚する<color=#ff6000><mark=#ff000040><b><u>刑罰の燭台の数 +1</u></b></mark></color>\n- 刑罰の燭台は戦場に最大4つまで存在できる\n\n戦場の刑罰の燭台が破壊されるたびに、看守が[Vulnerable]1を得る\n\nスキル使用時\n- メインターゲットの<color=#ff6000><mark=#ff000040><b><u>速度が1</u></b></mark></color>なら、そのスキルの<color=#ff6000><mark=#ff000040><b><u>全コインが[SuperCoin]に変更され、最終威力 +2、ダメージ量 +100%</u></b></mark></color>\n- 戦場に刑罰の燭台がなければ、マッチ威力 -1",
-      "flavor": "百貨店の運命に逆らう罪人たちの頭上へと落ちる燭台。",
-      "summary": "毎ターン、刑罰の燭台を召喚。破壊時に[Vulnerable]を得る\nメインターゲットの速度が1なら、スキルが強化"
+      "name": "神圣刑罰蝕台",
+      "desc": "回合開始時，<color=#ff6000><mark=#ff000040><b><u>召喚2支刑罰之蝕台</u></b></mark></color>\n- 每經過1回合， <color=#ff6000><mark=#ff000040><b><u>召喚的刑罰之蝕台数+1</u></b></mark></color>\n- 場上最多存在4支刑罰之蝕台\n\n刑罰之蝕台被摧毀時，対看守施加1層[Vulnerable]\n\n使用技能時\n- 若主要目標的<color=#ff6000><mark=#ff000040><b><u>速度値為1</u></b></mark></color>，則使該技能的<color=#ff6000><mark=#ff000040><b><u>所有硬幣轉化為[SuperCoin]并使該技能的最終威力+2，造成的傷害+100%</u></b></mark></color>\n- 若場上没有刑罰之蝕台，則使自身的拼点威力-1",
+      "flavor": "从企圖忤逆百貨店命運的有罪之人頭頂落下的蝕台。",
+      "summary": "<color=#7C5738>每回合</color>召喚刑罰之蝕台，被破坏時対<color=#ffffff>自身</color>施加[Vulnerable]\n若主要<color=#ffffff>目標</color>的<color=#7C5737>速度値</color>為1，則使<color=#ffffff>自身</color>的技能獲得強化"
     },
     {
       "id": 164704,
-      "name": "完璧保存",
-      "desc": "ステージ開始時、自分の<color=#ff6000><mark=#ff000040><b><u>[ChargeNoir]威力が3増加</u></b></mark></color>\n\n戦闘中、自分の[ChargeNoir]回数を\n累計10消耗するたびに[ChargeNoir]威力1を得る\n\nターン開始時、自分の[ChargeNoir]回数が10未満なら、\n自分の[ChargeNoir]回数が5増加\n\n[ChargeNoir]のターン終了時に回数が1減少する効果が発動しない",
-      "flavor": "シーシュポスシステム上、この保存は完璧に保存される。",
-      "summary": "[ChargeNoir]回数を累計で消耗すると[ChargeNoir]威力を得る\n[ChargeNoir]回数がターン終了時に減少しない\nステージ開始時に[ChargeNoir]威力が増加"
+      "name": "完美保存",
+      "desc": "関峠開始時，使自身<color=#ff6000><mark=#ff000040><b><u>増加3級[ChargeNoir]強度</u></b></mark></color>\n\n本場戦斗中，每当自身累計消耗10層[ChargeNoir]時，\n使自身増加1級[ChargeNoir]強度\n\n回合開始時，若自身的[ChargeNoir]層数低于10層，\n則使自身獲得5層[ChargeNoir]\n\n[ChargeNoir]的回合結束時本效果層数減少1層效果不会触発",
+      "flavor": "在西西弗系統中，這種保存被完美地保存下来。",
+      "summary": "累計消耗[ChargeNoir]層数時，増加[ChargeNoir]強度\n[ChargeNoir]層数不会在<color=#7C5738>回合結束</color>時減少\n<color=#7C5737>関峠開始</color>時，使<color=#ffffff>自身</color>増加[ChargeNoir]強度"
     },
     {
       "id": 164711,
-      "name": "…不可能だ！",
-      "desc": "ターン開始時、[GoldenHideWarderFirstPhase]と[GoldenFabricWarderFirstPhase]がランダムな囚人に付与される",
-      "flavor": "「その停止と変化の表象は…神の権能であるはず…！」",
-      "summary": "毎ターン、ランダムな囚人に[GoldenHideWarderFirstPhase]、[GoldenFabricWarderFirstPhase]を付与"
+      "name": "…不可能！",
+      "desc": "<color=#7C5738>回合開始</color>時，随机使罪人分別獲得[GoldenHideWarderFirstPhase]与[GoldenFabricWarderFirstPhase]",
+      "flavor": "“那停止与変化的表象……一定是神的権能……！”",
+      "summary": "<color=#7C5738>每回合</color>随机使罪人分別獲得[GoldenHideWarderFirstPhase]与[GoldenFabricWarderFirstPhase]"
     },
     {
       "id": 164804,
-      "name": "完璧保存",
-      "desc": "戦闘中、自分の[ChargeNoir]回数を\n累計10消耗するたびに[ChargeNoir]威力1を得る\n\nフェーズ変更後、最初のターン開始時に自分の[ChargeNoir]威力が5未満なら、\n<color=#ff6000><mark=#ff000040><b><u>[ChargeNoir]威力が5まで増加</u></b></mark></color>し、このフェーズの間、増加した数値だけ<color=#ff6000><mark=#ff000040><b><u>[Vulnerable]を得る</u></b></mark></color>\n\nターン開始時、自分の[ChargeNoir]回数が10未満なら、\n自分の[ChargeNoir]回数が5増加\n\n[ChargeNoir]のターン終了時に回数が1減少する効果が発動しない\n\n自分の[ChargeNoir]回数の最大値 +5\n- 自分の[ChargeNoir]威力が10以上なら、代わりに自分の[ChargeNoir]回数の最大値 +10",
-      "flavor": "シーシュポスシステム上、この保存は完璧に保存される。",
-      "summary": "[ChargeNoir]回数を累計で消耗すると[ChargeNoir]威力を得る\n[ChargeNoir]回数がターン終了時に減少しない\nフェーズ変更後の最初のターンに[ChargeNoir]威力を最低5まで引き上げ、増加量だけ[Vulnerable]を得る"
+      "name": "完美保存",
+      "desc": "本場戦斗中，每当自身累計消耗10層[ChargeNoir]時，\n使自身増加1級[ChargeNoir]強度\n\n改変階段后的首个回合開始時，若自身的[ChargeNoir]強度低于5級，\n<color=#ff6000><mark=#ff000040><b><u>則使自身的[ChargeNoir]強度増加至5級</u></b></mark></color>，并在本階段対自身施加層数相当于増加的[ChargeNoir]強度的<color=#ff6000><mark=#ff000040><b><u>[Vulnerable]</u></b></mark></color>\n\n回合開始時，若自身的[ChargeNoir]層数低于10層，\n則使自身獲得5層[ChargeNoir]\n\n[ChargeNoir]的回合結束時本效果層数減少1層效果不会触発\n\n自身的[ChargeNoir]最大層数+5\n- 若自身的[ChargeNoir]強度不低于10，則改為[ChargeNoir]最大層数+10",
+      "flavor": "在西西弗系統中，這種保存被完美地保存下来。",
+      "summary": "累計消耗[ChargeNoir]層数時，増加[ChargeNoir]強度\n[ChargeNoir]層数不会在<color=#7C5738>回合結束</color>時減少\n改変階段后的首个<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>的[ChargeNoir]強度増加至5級，并対<color=#ffffff>自身</color>施加層数相当于増加的[ChargeNoir]強度的[Vulnerable]"
     },
     {
       "id": 164904,
-      "name": "完璧保存",
-      "desc": "戦闘中、自分の[ChargeNoir]回数を\n累計10消耗するたびに[ChargeNoir]威力1を得る\n\nフェーズ変更後、最初のターン開始時に自分の[ChargeNoir]威力が10未満なら、\n<color=#ff6000><mark=#ff000040><b><u>[ChargeNoir]威力が10まで増加</u></b></mark></color>し、このフェーズの間、増加した数値だけ<color=#ff6000><mark=#ff000040><b><u>[Vulnerable]を得る</u></b></mark></color> (戦闘につき1回)\n\nターン開始時、自分の[ChargeNoir]回数が10未満なら、\n自分の[ChargeNoir]回数が5増加\n\n[ChargeNoir]のターン終了時に回数が1減少する効果が発動しない\n\n自分の[ChargeNoir]回数の最大値 +10",
-      "flavor": "シーシュポスシステム上、この保存は完璧に保存される。",
-      "summary": "[ChargeNoir]回数を累計で消耗すると[ChargeNoir]威力を得る\n[ChargeNoir]回数がターン終了時に減少しない\nフェーズ変更後の最初のターンに[ChargeNoir]威力を最低10まで引き上げ、増加量だけ[Vulnerable]を得る (戦闘につき1回)"
+      "name": "完美保存",
+      "desc": "本場戦斗中，每当自身累計消耗10層[ChargeNoir]時，\n使自身増加1級[ChargeNoir]強度\n\n改変階段后的首个回合開始時，若自身的[ChargeNoir]強度低于10級，\n<color=#ff6000><mark=#ff000040><b><u>則使自身的[ChargeNoir]強度増加至10級</u></b></mark></color>，并在本階段対自身施加層数相当于増加的[ChargeNoir]強度的<color=#ff6000><mark=#ff000040><b><u>[Vulnerable]</u></b></mark></color>(每場戦斗最多1次)\n\n回合開始時，若自身的[ChargeNoir]層数低于10層，\n則使自身獲得5層[ChargeNoir]\n\n[ChargeNoir]的回合結束時本效果層数減少1層效果不会触発\n\n自身的[ChargeNoir]最大層数+10",
+      "flavor": "在西西弗系統中，這種保存被完美地保存下来。",
+      "summary": "累計消耗[ChargeNoir]層数時，増加[ChargeNoir]強度\n[ChargeNoir]層数不会在<color=#7C5738>回合結束</color>時減少\n改変階段后的首个<color=#7C5738>回合開始</color>時，使<color=#ffffff>自身</color>的[ChargeNoir]強度増加至10級，并対<color=#ffffff>自身</color>施加層数相当于増加的[ChargeNoir]強度的[Vulnerable](每場戦斗最多1次)"
     },
     {
       "id": 164801,
-      "name": "保存の規律どおりに",
-      "desc": "[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量 -50%\n\n[PanicChangeLock]の効果が適用され、\nターン終了時にパニック状態なら、精神力が30に変更される\n\n登場後、最初のターン開始時、\n- 精神力が45に変更される\n- [SpreadingVoiceSecondPhase]100、[LeaderVoiceSecondPhase]3を得る\n- 直前のフェーズの[ChargeNoir]威力と回数がそのまま維持される",
-      "summary": "[PanicChangeLock]\n直前のフェーズの[ChargeNoir]威力・回数を維持\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量が減少"
+      "name": "依保存之規律所示",
+      "desc": "受到的[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]<color=#ffffff>傷害</color>-50%\n\n适用于[PanicChangeLock]效果，\n<color=#7C5738>回合結束</color>時，若<color=#ffffff>自身</color>陷入恐慌，則使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為30点\n\n登場后的首个<color=#7C5738>回合開始</color>時\n- 使<color=#ffffff>自身</color>的<color=#81BBE8>理智値</color>変為45点\n- 使<color=#ffffff>自身</color>獲得100層[SpreadingVoiceSecondPhase]与3層[LeaderVoiceSecondPhase]\n- 保留上一階段的[ChargeNoir]強度与層数",
+      "summary": "[PanicChangeLock]\n保留上一階段的[ChargeNoir]強度与層数\n受到的[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]<color=#ffffff>傷害</color>減少"
     },
     {
       "id": 164802,
-      "name": "審判の日",
-      "desc": "ターン開始時に[SpreadingVoiceSecondPhase]があれば、\n行動パターンが変更され、<color=#ff6000><mark=#ff000040><b><u>強力なスキル「審判…！宣告…！断罪…！」</u></b></mark></color>を使用\n- そのターンの速度の最小・最大値 +20\n- <color=#ff6000><mark=#ff000040><b><u>このパターンで看守がマッチに敗北</u></b></mark></color>すると、\n次のターンにパターンがさらに変更され、<color=#ff6000><mark=#ff000040><b><u>強力なスキル「死刑執行」</u></b></mark></color>を使用\n\n[SpreadingVoiceSecondPhase]/[EncompassingVoiceSecondPhase]が変更されるたびに、\n<color=#ff6000><mark=#ff000040><b><u>精神力が45回復</u></b></mark></color>し、<color=#ff6000><mark=#ff000040><b><u>[LeaderVoiceSecondPhase]1を得る</u></b></mark></color>\n\n体力が1以下になると、フェーズを変更",
-      "flavor": "刑罰によっても贖罪せぬ者たちは…審判の日に死すべし。",
-      "summary": "[SpreadingVoiceSecondPhase]があれば強力なスキルを使用\nこのときマッチに敗北すると、次のターンに「死刑執行」を使用"
+      "name": "審判之日",
+      "desc": "回合開始時，若自身帯有[SpreadingVoiceSecondPhase]\n則改変自身模式并使用<color=#ff6000><mark=#ff000040><b><u>強力技能“審判…！宣告…！定罪…！”</u></b></mark></color>\n- 該回合使自身最小与最大速度値+20\n- <color=#ff6000><mark=#ff000040><b><u>若看守在該模式拼点失敗</u></b></mark></color>，\n則下回合改変自身模式并使用<color=#ff6000><mark=#ff000040><b><u>強力技能“死刑執行”</u></b></mark></color>\n\n[SpreadingVoiceSecondPhase]与[EncompassingVoiceSecondPhase]轉化時，\n使<color=#ff6000><mark=#ff000040><b><u>自身恢復45点理智値</u></b></mark></color>并<color=#ff6000><mark=#ff000040><b><u>獲得1層[LeaderVoiceSecondPhase]</u></b></mark></color>\n\n若体力不高于1点，則改変自身階段",
+      "flavor": "即便暦經刑罰也无法贖罪之人……将在審判之日死去。",
+      "summary": "帯有[SpreadingVoiceSecondPhase]時使用強力技能\n該模式拼点失敗時，<color=#7C5738>下回合</color>使用“死刑執行”"
     },
     {
       "id": 164901,
-      "name": "「保存の規律どおりに」",
-      "desc": "<color=#ff6000><mark=#ff000040><b><u>マッチが10発以上</u></b></mark></color>になると、そのスキルの<color=#ff6000><mark=#ff000040><b><u>マッチ威力 +(マッチ発数)</u></b></mark></color>\n\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]の<color=#ff6000><mark=#ff000040><b><u>威力が最大50まで累積</u></b></mark></color>し、<color=#ff6000><mark=#ff000040><b><u>回数は最大15まで累積</u></b></mark></color>する\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量 -75%\n\n[PanicChangeLock]の効果が適用され、\n<color=#ff6000><mark=#ff000040><b><u>精神力が0未満に下がらない</u></b></mark></color>\n\n登場後、最初のターン開始時、\n- 精神力が45に変更される\n- [SpreadingVoiceThirdPhase]100、[LeaderVoiceThirdPhase]3を得る (戦闘につき1回)\n- 直前のフェーズの[ChargeNoir]威力と回数がそのまま維持される",
-      "summary": "マッチが10発以上なら、マッチ威力が増加\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量が減少"
+      "name": "“依保存之規律所示”",
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>若自身的拼点次数不低于10次</u></b></mark></color>，則使該技能的<color=#ff6000><mark=#ff000040><b><u>拼点威力+(拼点次数)</u></b></mark></color>\n\n[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]的<color=#ff6000><mark=#ff000040><b><u>強度最多累積到50級</u></b></mark></color>，<color=#ff6000><mark=#ff000040><b><u>層数最多累積到15層</u></b></mark></color>\n受到的[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]傷害-75%\n\n适用于[PanicChangeLock]效果，\n<color=#ff6000><mark=#ff000040><b><u>自身的理智値不会低于0点</u></b></mark></color>\n\n登場后的首个回合開始時\n- 使自身的理智値変為45点\n- 使自身獲得100層[SpreadingVoiceThirdPhase]与3層[LeaderVoiceThirdPhase](每場戦斗最多1次)\n- 保留上一階段的[ChargeNoir]強度与層数",
+      "summary": "拼点次数不低于10次時，<color=#ffffff>拼点威力</color>増加\n受到的[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]<color=#ffffff>傷害</color>減少"
     },
     {
       "id": 164902,
-      "name": "「審判の日」",
-      "desc": "ターン開始時に[SpreadingVoiceThirdPhase]があれば、\n行動パターンが変更され、<color=#ff6000><mark=#ff000040><b><u>強力なスキル「シーシュポスシステムを本当に壊す気か？」</u></b></mark></color>を使用\n- そのターンの速度の最小・最大値 +20\n- <color=#ff6000><mark=#ff000040><b><u>このパターンで司祭がマッチに敗北</u></b></mark></color>すると、\n次のターンにパターンがさらに変更され、<color=#ff6000><mark=#ff000040><b><u>強力なスキル「強制退場」</u></b></mark></color>を使用\n\n[SpreadingVoiceThirdPhase]/[EncompassingVoiceThirdPhase]が変更されるたびに、\n<color=#ff6000><mark=#ff000040><b><u>精神力が45回復</u></b></mark></color>し、<color=#ff6000><mark=#ff000040><b><u>[LeaderVoiceThirdPhase]1を得る</u></b></mark></color>",
-      "flavor": "罰を受けても反省しなかったのなら、審判されなきゃ。死ぬほどにな。",
-      "summary": "[SpreadingVoiceThirdPhase]があれば強力なスキルを使用\nこのときマッチに敗北すると、次のターンに「強制退場」を使用"
+      "name": "“審判之日”",
+      "desc": "回合開始時，若自身帯有[SpreadingVoiceThirdPhase]，則改変自身模式并使用<color=#ff6000><mark=#ff000040><b><u>強力技能“袮真打算破坏掉西西弗系統麼？”</u></b></mark></color>\n- 該回合使自身最小与最大速度値+20\n- <color=#ff6000><mark=#ff000040><b><u>若牧師在該模式拼点失敗</u></b></mark></color>，\n則下回合改変自身模式并使用<color=#ff6000><mark=#ff000040><b><u>強力技能“強制退場”</u></b></mark></color>\n\n[SpreadingVoiceThirdPhase]与[EncompassingVoiceThirdPhase]轉化時，\n使<color=#ff6000><mark=#ff000040><b><u>自身恢復45点理智値</u></b></mark></color>并<color=#ff6000><mark=#ff000040><b><u>獲得1層[LeaderVoiceThirdPhase]</u></b></mark></color>",
+      "flavor": "若已受刑罰而仍不反省，則應受到審判。審判到死為止。",
+      "summary": "帯有[SpreadingVoiceThirdPhase]時使用強力技能\n該模式拼点失敗時，<color=#7C5738>下回合</color>使用“強制退場”"
     },
     {
       "id": 165002,
-      "name": "沸き上がる罪悪",
-      "desc": "体力最大値が看守の体力最大値の1%だけ増加\n\n囚人のスキルによってサブターゲットに指定されたとき、そのスキルによる被ダメージ量 -50%\n\n死亡時、\n- 全属性のE.G.O資源 +1\n- 自分を最後に攻撃した囚人の精神力を5回復\n・その囚人に[Binding]があれば、代わりに10回復\n・効果の適用対象を判別できなければ、代わりに精神力が最も低い囚人に効果が発動",
-      "summary": "サブターゲットのとき、被ダメージ量が減少\n死亡時、E.G.O資源を獲得し、攻撃者の精神力を回復\n体力最大値が看守の体力最大値に比例して増加"
+      "name": "燃焼的罪惡",
+      "desc": "使<color=#61DA61>体力</color>上限増加相当于看守的<color=#61DA61>体力</color>上限的1%\n\n罪人的技能指定<color=#ffffff>自身</color>為次要<color=#ffffff>目標</color>時，\n使<color=#ffffff>自身</color>受到来自該技能的<color=#ffffff>傷害</color>-50%\n\n陣亡時\n- 獲得所有属性的E.G.O資源各1个\n- 使最后攻撃<color=#ffffff>自身</color>的罪人恢復5点<color=#81BBE8>理智値</color>\n· 若該罪人帯有[Binding]，則改為恢復10点<color=#81BBE8>理智値</color>\n· 若无法判定生效<color=#ffffff>目標</color>，則改為使<color=#81BBE8>理智値</color>最低的罪人恢復",
+      "summary": "被指定為次要<color=#ffffff>目標</color>時，受到的<color=#ffffff>傷害</color>減少\n陣亡時，獲得E.G.O資源，使攻撃者恢復<color=#81BBE8>理智値</color>\n根据看守的<color=#61DA61>体力</color>上限増加<color=#61DA61>体力</color>上限"
     }
   ]
 }

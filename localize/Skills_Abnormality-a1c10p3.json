@@ -105,7 +105,7 @@
           "level": 1,
           "name": "罪惡感将束縛着袮",
           "desc": "可无視速度値与本技能拼点\n[BeforeAttack] 場上每有1支刑罰之蝕台，使本技能的攻撃容量+1(最多+4)\n[WhenUse]\n- 若主要目標的<color=#ff6000><mark=#ff000040><b><u>速度値為1</u></b></mark></color>，則使本技能造成的傷害+100%\n- 場上<color=#ff6000><mark=#ff000040><b><u>每有1支刑罰之蝕台，使本技能的最終威力+2(最多+8)</u></b></mark></color>\n- 若場上没有刑罰之蝕台，則使本技能的拼点威力-3\n- 若自身的[ChargeNoir]層数不低于15層，則消耗10層[ChargeNoir]并使本技能的最終威力+1，硬幣威力+1\n[DefeatDuel] 対自身施加4層[Paralysis]，使本技能造成的傷害-50%，且本技能造成的傷害不会使目標陷入混乱",
-          "flavor": "“人台們正在歌唱……”",
+          "flavor": "“人台在歌唱……”",
           "coinlist": [
             {
               "coindescs": [
@@ -113,7 +113,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 下回合対目標<color=#ff6000><mark=#ff000040><b><u>施加11層[Binding]</u></b></mark></color>\n- 対主要目標改為<color=#ff6000><mark=#ff000040><b><u>施加3層[Binding]</u></b></mark></color>",
+                  "desc": "[OnSucceedAttack] 下回合対目標<color=#ff6000><mark=#ff000040><b><u>施加1層[Binding]</u></b></mark></color>\n- 対主要目標改為<color=#ff6000><mark=#ff000040><b><u>施加3層[Binding]</u></b></mark></color>",
                   "summary": "<color=#7C5738>下回合</color>施加1層[Binding]，主要<color=#ffffff>目標</color>改為施加3層[Binding]"
                 },
                 {
@@ -127,7 +127,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 下回合対目標<color=#ff6000><mark=#ff000040><b><u>施加11層[Binding]</u></b></mark></color>\n- 対主要目標改為<color=#ff6000><mark=#ff000040><b><u>施加3層[Binding]</u></b></mark></color>",
+                  "desc": "[OnSucceedAttack] 下回合対目標<color=#ff6000><mark=#ff000040><b><u>施加1層[Binding]</u></b></mark></color>\n- 対主要目標改為<color=#ff6000><mark=#ff000040><b><u>施加3層[Binding]</u></b></mark></color>",
                   "summary": "<color=#7C5738>下回合</color>施加1層[Binding]，主要<color=#ffffff>目標</color>改為施加3層[Binding]"
                 },
                 {
@@ -304,7 +304,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本硬幣<color=#ff6000><mark=#ff000040><b><u>僅命中主要目標</u></b></mark></color>"
+                  "desc": "本硬幣<color=#ff6000><mark=#ff000040><b><u>僅攻撃主要目標</u></b></mark></color>"
                 },
                 {
                   "desc": "使本硬幣造成的<color=#ffffff>傷害</color>+(<color=#ffffff>自身</color>已失去<color=#61DA61>体力</color>比例)%(最多+100%)"
@@ -378,7 +378,7 @@
         {
           "level": 1,
           "name": "受刑叭",
-          "desc": "若目標的<color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]層数不低于6/9層</u></b></mark></color>，則使本技能的<color=#ff6000><mark=#ff000040><b><u>最終威力+2+3</u></b></mark></color>\n[WhenUse] 消耗最多15層[SpreadingVoiceSecondPhase]\n- 使本技能的最終威力+2，造成的傷害+30%\n[WhenUse] 使自身獲得4層[ChargeNoir]\n[DefeatDuel] 使本技能造成的傷害不会使目標陷入混乱",
+          "desc": "若目標的<color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]層数不低于6/9層</u></b></mark></color>，則使本技能的<color=#ff6000><mark=#ff000040><b><u>最終威力+2/+3</u></b></mark></color>\n[WhenUse] 消耗最多15層[SpreadingVoiceSecondPhase]\n- 使本技能的最終威力+2，造成的傷害+30%\n[WhenUse] 使自身獲得4層[ChargeNoir]\n[DefeatDuel] 使本技能造成的傷害不会使目標陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -438,7 +438,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>拼点失敗時</u></b></mark></color>，本硬幣<color=#ff6000><mark=#ff000040><b><u>僅命中主要目標</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] 対目標施加9層[RestrainingNailSecondPhase]</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>拼点失敗時</u></b></mark></color>，本硬幣<color=#ff6000><mark=#ff000040><b><u>僅攻撃主要目標</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] 対目標施加9層[RestrainingNailSecondPhase]</u></b></mark></color>"
                 },
                 {
                   "desc": "[OnSucceedAttack] 若<color=#ffffff>目標</color>為主要<color=#ffffff>目標</color>，則対其施加3層[BlackStigmata]"
@@ -612,7 +612,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本硬幣<color=#ff6000><mark=#ff000040><b><u>僅命中主要目標</u></b></mark></color>"
+                  "desc": "本硬幣<color=#ff6000><mark=#ff000040><b><u>僅攻撃主要目標</u></b></mark></color>"
                 },
                 {
                   "desc": "使本硬幣造成的<color=#ffffff>傷害</color>+(<color=#ffffff>自身</color>已失去<color=#61DA61>体力</color>比例)%(最多+100%)"
@@ -756,7 +756,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>拼点失敗時</u></b></mark></color>，本硬幣<color=#ff6000><mark=#ff000040><b><u>僅命中主要目標</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] 対目標施加9層[RestrainingNailThirdPhase]</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>拼点失敗時</u></b></mark></color>，本硬幣<color=#ff6000><mark=#ff000040><b><u>僅攻撃主要目標</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] 対目標施加9層[RestrainingNailThirdPhase]</u></b></mark></color>"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] 使<color=#ffffff>目標</color>[VibrationExplosion]2次，并使其[Vibration]層数減少2層"

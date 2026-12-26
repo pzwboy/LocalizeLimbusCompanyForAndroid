@@ -438,7 +438,7 @@
     {
       "id": 9256,
       "name": "不完善的預知眼",
-      "desc": "<color=#ffffff>全体</color><color=#ffffff>友方単位</color>的加算硬幣技能的<color=#ffffff>硬幣威力</color>+(8/硬幣数)，減算硬幣技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，包括E.G.O技能，向下取整)\n\n[第1順位人格専属]\n- 進行拼点時，每次拼点使<color=#ffffff>自身</color>獲得1層[LookingFutureMirror]，使<color=#ffffff>目標</color>増加2級[Vibration]強度与[Combustion]強度(每个技能最多10次)\n- 拼点勝利時，使主要<color=#ffffff>目標</color>[Switch_Vibration]為[VibrationIgnition]，使其[VibrationExplosion]并使其[Vibration]層数減少1層\n- 技能命中時，若<color=#ffffff>目標</color>陷入混乱，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+30%\n- <color=#ffffff>暴撃</color>命中時，使<color=#ffffff>目標</color>[VibrationExplosion]并使其[Vibration]層数減少1層(每个技能最多2次)",
+      "desc": "[第1順位人格専属]\n- 進行拼点時，每次拼点使<color=#ffffff>自身</color>獲得1層[LookingFutureMirror]，使<color=#ffffff>目標</color>増加2級[Vibration]強度与[Combustion]強度(每个技能最多10次)\n- 拼点勝利時，使主要<color=#ffffff>目標</color>[Switch_Vibration]為[VibrationIgnition]，使其[VibrationExplosion]并使其[Vibration]層数減少1層\n- 技能命中時，若<color=#ffffff>目標</color>陷入混乱，則使<color=#ffffff>自身</color>造成的<color=#ffffff>傷害</color>+30%\n- <color=#ffffff>暴撃</color>命中時，使<color=#ffffff>目標</color>[VibrationExplosion]并使其[Vibration]層数減少1層(每个技能最多2次)",
       "simpleDesc": [
         {}
       ]
@@ -446,15 +446,11 @@
     {
       "id": 9257,
       "name": "遺落的神諭",
-      "desc": "<color=#ffffff>全体</color><color=#ffffff>友方単位</color>的加算硬幣技能的<color=#ffffff>硬幣威力</color>+(8/硬幣数)，減算硬幣技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，包括E.G.O技能，向下取整)\n\n進行拼点時，<color=#ffffff>目標</color>的[Sinking]強度与<color=#ffffff>自身</color>的[Breath]強度之和每有30級，使<color=#ffffff>自身</color>的<color=#ffffff>拼点威力</color>+1(最多+5)\n\n[SuperCoin]造成的<color=#ffffff>傷害</color>+25%\n受到[SuperCoin]的<color=#ffffff>傷害</color>-25%\n\n[属于食指的人格専属]\n- 戦斗中首次登場時，使<color=#ffffff>自身</color>獲得6層[BlessingOfIndexPrescriptAlly]\n· 若該人格可獲得[UnlockBuff_Base]，則使其額外獲得[UnlockBuffAlly_2]\n- 対帯有[IndexPrescriptTargetToEnemy]的<color=#ffffff>敵方単位</color>造成的<color=#ffffff>傷害</color>+50%",
+      "desc": "進行拼点時，<color=#ffffff>目標</color>的[Sinking]強度与<color=#ffffff>自身</color>的[Breath]強度之和每有30級，使<color=#ffffff>自身</color>的<color=#ffffff>拼点威力</color>+1(最多+5)\n\n[SuperCoin]造成的<color=#ffffff>傷害</color>+25%\n受到[SuperCoin]的<color=#ffffff>傷害</color>-25%\n\n[属于食指的人格専属]\n- 戦斗中首次登場時，使<color=#ffffff>自身</color>獲得6層[BlessingOfIndexPrescriptAlly]\n· 若該人格可獲得[UnlockBuff_Base]，則使其額外獲得[UnlockBuffAlly_2]\n- 対帯有[IndexPrescriptTargetToEnemy]的<color=#ffffff>敵方単位</color>造成的<color=#ffffff>傷害</color>+50%",
       "simpleDesc": [
         {
-          "abilityID": 98270,
-          "simpleDesc": "<color=#ffffff>友方単位</color>的<color=#ffffff>硬幣威力</color>或<color=#ffffff>最終威力</color>大幅増加"
-        },
-        {
           "abilityID": 9257,
-          "simpleDesc": "根据<color=#ffffff>目標</color>的沈淪 強度与<color=#ffffff>自身</color>的呼吸法 強度之和相應増加<color=#ffffff>拼点威力</color>"
+          "simpleDesc": "根据<color=#ffffff>目標</color>的[Sinking]強度与<color=#ffffff>自身</color>的[Breath]強度之和相應増加<color=#ffffff>拼点威力</color>"
         },
         {
           "abilityID": 92571,
@@ -462,14 +458,14 @@
         },
         {
           "abilityID": 92572,
-          "simpleDesc": "- 使<color=#ffffff>自身</color>対指令対象 造成的<color=#ffffff>傷害</color>+50%"
+          "simpleDesc": "対帯有[IndexPrescriptTargetToEnemy]的<color=#ffffff>敵方単位</color>造成的<color=#ffffff>傷害</color>+50%"
         }
       ]
     },
     {
       "id": 9258,
       "name": "復仇帳簿：附録",
-      "desc": "<color=#ffffff>全体</color><color=#ffffff>友方単位</color>的加算硬幣技能的<color=#ffffff>硬幣威力</color>+(8/硬幣数)，減算硬幣技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，包括E.G.O技能，向下取整)\n\n<color=#7C5737>関峠開始</color>時，每有1名属于中指的<color=#ffffff>友方単位</color>，使<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得50点<color=#81BBE8>護盾</color>(不包括待命人員，通過該效果獲得的<color=#81BBE8>護盾</color>不会在<color=#7C5738>回合結束</color>時解除)\n\n属于中指的<color=#ffffff>友方単位</color>的<color=#9702DE>嫉炉</color>或<color=#ffffff>打撃</color>基礎技能攻撃后，使其恢復造成<color=#61DA61>体力</color><color=#ffffff>傷害</color>量10%的<color=#61DA61>体力</color>\n- 若該技能為反撃技能，則改為恢復造成<color=#61DA61>体力</color><color=#ffffff>傷害</color>量20%的<color=#61DA61>体力</color>\n- 超過<color=#61DA61>体力</color>上限的溢出恢復量改為獲得相應的<color=#81BBE8>護盾</color>(通過該效果獲得的<color=#81BBE8>護盾</color>不会在<color=#7C5738>回合結束</color>時解除)\n\n<color=#ffffff>戦斗開始</color>時，根据装備的守備技能数，使属于中指的<color=#ffffff>友方単位</color>増加相應的攻撃等級(最多増加12級)\n- 若装備的守備技能数不低于6，則使<color=#9702DE>嫉炉</color>基礎技能造成的<color=#ffffff>傷害</color>+30%，每額外装備1个守備技能，使其造成的<color=#ffffff>傷害</color>額外+10%(最多額外+60%)",
+      "desc": "<color=#7C5737>関峠開始</color>時，每有1名属于中指的<color=#ffffff>友方単位</color>，使<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得50点<color=#81BBE8>護盾</color>(不包括待命人員，通過該效果獲得的<color=#81BBE8>護盾</color>不会在<color=#7C5738>回合結束</color>時解除)\n\n属于中指的<color=#ffffff>友方単位</color>的<color=#9702DE>嫉炉</color>或<color=#ffffff>打撃</color>基礎技能攻撃后，使其恢復造成<color=#61DA61>体力</color><color=#ffffff>傷害</color>量10%的<color=#61DA61>体力</color>\n- 若該技能為反撃技能，則改為恢復造成<color=#61DA61>体力</color><color=#ffffff>傷害</color>量20%的<color=#61DA61>体力</color>\n- 超過<color=#61DA61>体力</color>上限的溢出恢復量改為獲得相應的<color=#81BBE8>護盾</color>(通過該效果獲得的<color=#81BBE8>護盾</color>不会在<color=#7C5738>回合結束</color>時解除)\n\n<color=#ffffff>戦斗開始</color>時，根据装備的守備技能数，使属于中指的<color=#ffffff>友方単位</color>増加相應的攻撃等級(最多増加12級)\n- 若装備的守備技能数不低于6，則使<color=#9702DE>嫉炉</color>基礎技能造成的<color=#ffffff>傷害</color>+30%，每額外装備1个守備技能，使其造成的<color=#ffffff>傷害</color>額外+10%(最多額外+60%)",
       "simpleDesc": [
         {}
       ]
@@ -477,7 +473,7 @@
     {
       "id": 9259,
       "name": "化為作品的大師指環",
-      "desc": "<color=#ffffff>全体</color><color=#ffffff>友方単位</color>的加算硬幣技能的<color=#ffffff>硬幣威力</color>+(8/硬幣数)，減算硬幣技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，包括E.G.O技能，向下取整)\n\n属于環指的人格使用基礎攻撃技能時，根据<color=#ffffff>目標</color>帯有的負面状態数獲得以下效果\n- 不少于2種：<color=#ffffff>拼点威力</color>+2\n- 不少于4種：造成的<color=#ffffff>傷害</color>+15%\n- 不少于6種：<color=#ffffff>硬幣效果</color>増加的負面状態強度与施加的負面状態層数額外+1\n- 不少于7種：<color=#ffffff>基礎威力</color>+2\n- 不少于8種：造成的<color=#ffffff>傷害</color>+35%",
+      "desc": "属于環指的人格使用基礎攻撃技能時，根据<color=#ffffff>目標</color>帯有的負面状態数獲得以下效果\n- 不少于2種：<color=#ffffff>拼点威力</color>+2\n- 不少于4種：造成的<color=#ffffff>傷害</color>+15%\n- 不少于6種：<color=#ffffff>硬幣效果</color>増加的負面状態強度与施加的負面状態層数額外+1\n- 不少于7種：<color=#ffffff>基礎威力</color>+2\n- 不少于8種：造成的<color=#ffffff>傷害</color>+35%",
       "simpleDesc": [
         {}
       ]

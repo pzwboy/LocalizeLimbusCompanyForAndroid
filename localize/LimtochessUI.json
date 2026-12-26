@@ -1490,7 +1490,7 @@
     },
     {
       "id": "limtochess_gauge_clash",
-      "content": "拼点中"
+      "content": "進行拼点"
     },
     {
       "id": "limtochess_gauge_onesided",
@@ -3754,7 +3754,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10817",
-      "content": "グロスメディウムがなく、スキル1またはスキル2を使用する順番のとき、または攻撃を受ける際に縫い目調節装置の加速が12以上なら守備を使用"
+      "content": "未帯有亮光媒介剤且将要使用1技能或2技能時，或加速針数調節装置不低于12層時受到攻撃時使用守備技能"
     },
     {
       "id": "limtochess_defense_identity_retreat_support",
@@ -4734,231 +4734,43 @@
     },
     {
       "id": "mission_ui_condition_tags_401005016",
-      "content": "スキーマ構築の1回のプレイで、パック更新を1度も行わずに第5スキーマのボス戦闘をクリア"
+      "content": "于1次圖式構筑中，不刷新峠包，并通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005021",
-      "content": "誘惑を1回以上受けた状態で第5スキーマのボス戦闘をクリア"
+      "content": "以獲得不低于1次誘惑的状態通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005022",
-      "content": "誘惑を2回以上受けた状態で第5スキーマのボス戦闘をクリア"
+      "content": "以獲得不低于2次誘惑的状態通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401005023",
-      "content": "ボス部屋を変更する選択肢を除き、一般選択肢のある部屋を2回以上訪れた状態で第5スキーマのボス戦闘をクリア"
+      "content": "以進入普通選項事件房間不低于2次的状態通関第5圖式頭目遭遇戦（変更頭目房間的選項事件除外）"
     },
     {
       "id": "mission_ui_condition_tags_401006005",
-      "content": "第5スキーマでスキーマ歪曲が2回以上適用された状態で第5スキーマのボス戦闘をクリア"
+      "content": "以獲得第5圖式的圖式歪曲不低于2次的状態通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401006006",
-      "content": "スキーマ歪曲を1度も受けずに第5スキーマのボス戦闘をクリア"
+      "content": "以全程未獲得圖式歪曲的状態通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401007001",
-      "content": "1回の戦闘で人格1名が敵を5名以上討伐"
+      "content": "単次戦斗中由1名人格撃殺不低于5名敵方単位"
     },
     {
       "id": "mission_ui_condition_tags_401007006",
-      "content": "味方が1名も死亡せずにスキーマのボス戦闘をクリア"
+      "content": "以友方単位未陣亡的状態通関圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401007007",
-      "content": "スキーマ構築の1回のプレイで、味方の死亡人数が合計2名以下の状態で第5スキーマのボス戦闘までクリア"
+      "content": "于1次圖式構筑中，以友方単位陣亡人数累計不高于2的状態通関第5圖式頭目遭遇戦"
     },
     {
       "id": "mission_ui_condition_tags_401007008",
-      "content": "黒雲会第3組長 ミネの「抜刀姿勢」を2回以上キャンセルさせてボス戦闘をクリア"
-    },
-    {
-      "id": "limtochess_briefing_enemy_status",
-      "content": "敵方単位数据"
-    },
-    {
-      "id": "limtochess_briefing_speed",
-      "content": "速度値"
-    },
-    {
-      "id": "limtochess_briefing_ally",
-      "content": "友方単位"
-    },
-    {
-      "id": "limtochess_briefing_enemy",
-      "content": "敵方単位"
-    },
-    {
-      "id": "limtochess_briefing_headcount",
-      "content": "単位数量"
-    },
-    {
-      "id": "limtochess_briefing_threat_0",
-      "content": "輕松"
-    },
-    {
-      "id": "limtochess_briefing_threat_1",
-      "content": "一般"
-    },
-    {
-      "id": "limtochess_briefing_threat_2",
-      "content": "危険"
-    },
-    {
-      "id": "limtochess_briefing_threat_3",
-      "content": "絶望"
-    },
-    {
-      "id": "limtochess_briefing_script_0",
-      "content": "普通"
-    },
-    {
-      "id": "limtochess_briefing_script_1",
-      "content": "精鋭"
-    },
-    {
-      "id": "limtochess_briefing_script_2",
-      "content": "頭目"
-    },
-    {
-      "id": "limtochess_briefing_wave_tag",
-      "content": "波次 x{0}"
-    },
-    {
-      "id": "limtochess_briefing_refill",
-      "content": "戦斗中将出現{0}个敵方単位増援。"
-    },
-    {
-      "id": "limtochess_briefing_no_refill",
-      "content": "无敵方増援。"
-    },
-    {
-      "id": "limtochess_briefing_speed_faster",
-      "content": "有友方単位優先行動的傾向。"
-    },
-    {
-      "id": "limtochess_briefing_speed_slower",
-      "content": "有敵方単位優先行動的傾向。"
-    },
-    {
-      "id": "limtochess_briefing_speed_similar",
-      "content": "友方単位与敵方単位的速度値相近。"
-    },
-    {
-      "id": "limtochess_elite_swap_head",
-      "content": "替換人格"
-    },
-    {
-      "id": "limtochess_elite_recruit_title",
-      "content": "編入：{0}"
-    },
-    {
-      "id": "limtochess_elite_replace_title",
-      "content": "替換：{0}"
-    },
-    {
-      "id": "limtochess_elite_keyword_head",
-      "content": "同步{0}階段人格"
-    },
-    {
-      "id": "limtochess_elite_base_ego",
-      "content": "罪人基礎E.G.O"
-    },
-    {
-      "id": "limtochess_elite_growth_head",
-      "content": "使戦斗編隊内的1名罪人獲得残片"
-    },
-    {
-      "id": "limtochess_elite_skip_head",
-      "content": "維持現在的戦斗編隊"
-    },
-    {
-      "id": "limtochess_elite_sync",
-      "content": "同步{0}階段"
-    },
-    {
-      "id": "limtochess_start_clear_all",
-      "content": "解除全部編隊"
-    },
-    {
-      "id": "limtochess_start_locked_band",
-      "content": "无法編隊"
-    },
-    {
-      "id": "limtochess_start_locked_list",
-      "content": "※ 无法変更随机編隊中的列表。"
-    },
-    {
-      "id": "limtochess_start_block_budget",
-      "content": "經費不足"
-    },
-    {
-      "id": "limtochess_start_block_topcost",
-      "content": "{0}經費限制"
-    },
-    {
-      "id": "limtochess_start_block_full",
-      "content": "人数已満"
-    },
-    {
-      "id": "limtochess_start_block_auto",
-      "content": "随机編隊中"
-    },
-    {
-      "id": "limtochess_start_reroll_help",
-      "content": "（dummy）刷新随机編隊。\n\n・每日補充<color=#5f77fa>{0}次</color>，于日期変更時進行補充。\n・游玩結束時（不論通関、失敗、或放弃），根据通関的圖式数，使下次游玩時獲得<color=#f8c200>額外刷新次数</color>。不与前一次畳加，僅計算上一次。\n{1}\n・額外次数将優先于每日補充次数進行消耗，日期変更時将会消失。\n・每日補充与額外次数相加，最多可使用{2}次。\n\n現在的額外次数：<color=#f8c200>{3}</color>"
-    },
-    {
-      "id": "limtochess_start_reroll_help_tier",
-      "content": "    - 圖式頭目撃殺数{0}：<color=#f8c200>+{1}</color>"
-    },
-    {
-      "id": "limtochess_start_reroll_help_single",
-      "content": "{0}次"
-    },
-    {
-      "id": "limtochess_start_reroll_help_range",
-      "content": "{0}~{1}次"
-    },
-    {
-      "id": "limtochess_start_reroll_help_open",
-      "content": "不低于{0}次"
-    },
-    {
-      "id": "limtochess_packselect_deck_tag_more",
-      "content": "…"
-    },
-    {
-      "id": "limtochess_current_deck_sync",
-      "content": "同步{0}階段"
-    },
-    {
-      "id": "limtochess_battleprep_level_label",
-      "content": "現在的人格等級"
-    },
-    {
-      "id": "limtochess_briefing_threat_title",
-      "content": "威脅等級"
-    },
-    {
-      "id": "limtochess_briefing_threat_reason",
-      "content": "等級差 {0}"
-    },
-    {
-      "id": "limtochess_briefing_threat_reason_script",
-      "content": "等級差 {0} · {2}"
-    },
-    {
-      "id": "limtochess_briefing_threat_script_1",
-      "content": "精鋭 +1"
-    },
-    {
-      "id": "limtochess_briefing_threat_script_2",
-      "content": "頭目 +2"
-    },
-    {
-      "id": "limtochess_battle_distortion_row",
-      "content": "圖式歪曲"
+      "content": "取消黑云会 第3組長 峰的“拔刀姿態”不低于2次并通関頭目遭遇戦"
     }
   ]
 }

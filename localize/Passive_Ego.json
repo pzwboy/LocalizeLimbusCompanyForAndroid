@@ -688,26 +688,26 @@
     },
     {
       "id": 2031111,
-      "name": "残業に必要な反芻の習慣",
-      "desc": "戦闘開始時、自分と同じ所属で編成順が最も早い味方人格3名が以下の効果を得る\n- [Breath]威力2、[Breath]回数1、各自の体力最大値の10%分のバリアを得る\n- 最大共鳴数が3以上なら、[OvertimePayDonQuixote]1、[IndigoResultUp]1を得る\n- この戦闘で初めて混乱したとき、自分の体力最大値の40%だけバリアを得る (強制混乱を除く)"
+      "name": "加班必備的習慣性反芻",
+      "desc": "<color=#ffffff>戦斗開始</color>時，使最先編入的3名属于同一陣営的友方人格獲得以下效果\n- 使<color=#ffffff>自身</color>増加2級[Breath]強度并獲得1層[Breath]与<color=#ffffff>自身</color><color=#61DA61>体力</color>上限10%的<color=#81BBE8>護盾</color>\n- 若最大<color=#7C5738>共鳴</color>数不低于3，則使<color=#ffffff>自身</color>獲得1層[OvertimePayDonQuixote]与1層[IndigoResultUp]\n- <color=#ffffff>自身</color>在本場戦斗中首次陷入混乱時，使<color=#ffffff>自身</color>獲得<color=#61DA61>体力</color>上限40%的<color=#81BBE8>護盾</color>(不包括強制混乱)"
     },
     {
       "id": 50011,
-      "name": "クリスマスプレゼントとクリスマスツリーと泣く子供",
-      "desc": "[SynergyActivationConditions]\n[SynergyActivationConditions_OvertimeReindeer]を満たした「ホリデイ」E.G.O、「クリスマスの悪夢」E.G.O、「特別編成：クリスマスの労働」E.G.Oの編成数に応じて以下の効果が発動 (戦闘に参加していない人格を含む)\n\n[SynergyActivationEffect]\n(2)\n[SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.Oスキルの編成数1につき、該当E.G.Oスキルによるメインターゲットへの与ダメージ量 +(40÷コイン数)% (最大(200÷コイン数)%、小数点切り捨て)",
-      "summary": "(2) [SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.Oスキルのダメージ量が増加[TabExplain]"
+      "name": "圣誕節礼物、圣誕樹与哭泣的孩子",
+      "desc": "[SynergyActivationConditions]\n根据編入且満足[SynergyActivationConditions_OvertimeReindeer]的悲惨假日E.G.O，圣誕梦魘E.G.O，与特別篇：圣誕之労作E.G.O数，相應触発以下效果(包括未参戦的人格)\n\n[SynergyActivationEffect]\n(2)\n每有1个編入且満足[SynergyActivationConditions_OvertimeReindeer]的E.G.O，使該E.G.O技能対主要<color=#ffffff>目標</color>造成的<color=#ffffff>傷害</color>+(40/硬幣数)%(最多+(200/硬幣数)%，向下取整)",
+      "summary": "(2)満足[SynergyActivationConditions_OvertimeReindeer]的E.G.O技能造成的<color=#ffffff>傷害</color>増加[TabExplain]"
     },
     {
       "id": 50012,
-      "name": "クリスマスプレゼントとクリスマスツリーと泣く子供",
-      "desc": "(3)\n[SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.Oスキルの攻撃終了時、そのスキルを使用した味方人格が次のターン開始時に[ChristmasGiftBox]1を得る (人格ごとに1ターンにつき1回)\n\nターン開始時、味方に[ChristmasGiftBox]があれば、対象に指定できる敵のうち体力最大値が最も高い1名に[ChristmasCryingChild]を付与 (1ターンにつき1回、集中戦闘の場合は部位で判定)",
-      "summary": "(3) [SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.Oスキルの攻撃終了時、そのスキルを使用した味方人格に次のターン開始時に[ChristmasGiftBox]を付与。ターン開始時、味方に[ChristmasGiftBox]があれば、体力最大値が最も高い敵1名に[ChristmasCryingChild]を付与"
+      "name": "圣誕節礼物、圣誕樹与哭泣的孩子",
+      "desc": "(3)\n在満足[SynergyActivationConditions_OvertimeReindeer]的E.G.O技能攻撃后，<color=#7C5738>下回合</color>開始時使使用該技能的友方人格獲得[ChristmasGiftBox](<color=#7C5738>每回合</color>每名人格最多1次)\n\n<color=#7C5738>回合開始</color>時，若有<color=#ffffff>友方単位</color>帯有[ChristmasGiftBox]，則対可指定為<color=#ffffff>目標</color>的<color=#ffffff>敵方単位</color>中<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>敵方単位</color>施加[ChristmasCryingChild](<color=#7C5738>每回合</color>最多1次，若是<color=#ffffff>集中遭遇戦</color>，則改為以<color=#ffffff>部位</color>判定)",
+      "summary": "(3)満足[SynergyActivationConditions_OvertimeReindeer]的E.G.O技能攻撃后，在<color=#7C5738>下回合</color>開始時使使用該技能的<color=#ffffff>友方単位</color>獲得[ChristmasGiftBox]。<color=#7C5738>回合開始</color>時，若有<color=#ffffff>友方単位</color>帯有[ChristmasGiftBox]，則対<color=#61DA61>体力</color>上限最高的1名<color=#ffffff>敵方単位</color>施加[ChristmasCryingChild]"
     },
     {
       "id": 50013,
-      "name": "クリスマスプレゼントとクリスマスツリーと泣く子供",
-      "desc": "(5)\nシナジー(3)の効果で得る[ChristmasGiftBox]が1から2に増加\n\n[ChristmasGiftBox]を保有する味方人格の、[ChristmasCryingChild]がある対象へのスキル3(E.G.Oスキルを含む)による与ダメージ量 +(60÷コイン数)% (小数点切り捨て)\n- その味方が[PersonalityVibration]、[PersonalitySinking]、[PersonalityBreath]のいずれかに該当するなら、代わりにダメージ量 +(120÷コイン数)% (小数点切り捨て)\n\n[SynergyActivationConditions_OvertimeReindeer]を満たしたE.G.O覚醒スキルを戦闘で初めて使用時、精神力消耗量と必要なE.G.O資源が半分に減少 (小数点切り捨て)",
-      "summary": "(5) [ChristmasCryingChild]がある対象へのスキル3(E.G.Oスキルを含む)による与ダメージ量が増加[TabExplain]、初めて使用するE.G.O覚醒スキルの精神力消耗量と必要なE.G.O資源が半分に減少"
+      "name": "圣誕節礼物、圣誕樹与哭泣的孩子",
+      "desc": "(5)\n使協同(3)效果改為獲得2層[ChristmasGiftBox]而非1層\n\n帯有[ChristmasGiftBox]的友方人格対帯有[ChristmasCryingChild]的<color=#ffffff>目標</color>使用3技能(包括E.G.O.技能)時，使該技能造成的<color=#ffffff>傷害</color>+(60/硬幣数)%(向下取整)\n- 若該人格為[PersonalityVibration]，[PersonalitySinking]，或[PersonalityBreath]，則改為造成的<color=#ffffff>傷害</color>+(120/硬幣数)%(向下取整)\n\n使戦斗中首次使用満足[SynergyActivationConditions_OvertimeReindeer]的E.G.O覚醒技能時消耗的<color=#81BBE8>理智値</color>与E.G.O資源減半(向下取整)",
+      "summary": "(5)対帯有[ChristmasCryingChild]的<color=#ffffff>目標</color>使用的3技能(包括E.G.O.技能)造成的<color=#ffffff>傷害</color>増加[TabExplain]，使戦斗中首次使用E.G.O覚醒技能時消耗的<color=#81BBE8>理智値</color>与E.G.O資源減半"
     }
   ]
 }

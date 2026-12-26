@@ -289,85 +289,85 @@
     },
     {
       "id": 9314,
-      "name": "統制に従ってください",
-      "desc": "味方が使用するスキルのコイン威力 +(8 ÷ コイン数) (加算コインの場合), 最終威力 +(8 ÷ コイン数) (減算コインの場合) (最小増加値1, 小数点切り捨て、E.G.Oスキルを含む)\n\n打撃スキル的中時、[DefenseDown]1を付与\n打撃スキルが敵のバリアに与えるダメージ量 +50%\n\n戦闘終了時、ランダムな敵1名になめされた罪人を発射し、30～120の打撃ダメージ\n- この効果は現在のターン数だけ繰り返される (最大6回)\n\n戦闘終了時、味方に最も多くのダメージを与えた敵1名に[RestrictDeniedExtreme]1を付与\n戦闘終了時、全ての敵の[RestrictDeniedExtreme]の合計が3以上なら、統制者が出現して全ての敵に360～1080の打撃ダメージを与え、次のターンに[Vulnerable]2を付与。全ての対象の[RestrictDeniedExtreme]が消滅 (戦闘につき2回)",
+      "name": "請遵从管制",
+      "desc": "<color=#ffffff>全体</color><color=#ffffff>友方単位</color>的加算硬幣技能的<color=#ffffff>硬幣威力</color>+(8/硬幣数)，減算硬幣技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，包括E.G.O技能，向下取整)\n\n<color=#ffffff>打撃</color>技能命中時，対<color=#ffffff>目標</color>施加1層[DefenseDown]\n<color=#ffffff>打撃</color>技能対<color=#ffffff>敵方単位</color>的<color=#81BBE8>護盾</color>造成的<color=#ffffff>傷害</color>+50%\n\n<color=#7C5738>戦斗結束</color>時，随机対1名<color=#ffffff>敵方単位</color>発射鞣制罪犯，造成30~120点<color=#ffffff>打撃</color><color=#ffffff>傷害</color>\n- 重復該效果(当前回合数)次(最多6次)\n\n<color=#7C5738>戦斗結束</color>時，対対<color=#ffffff>友方単位</color>最高<color=#ffffff>傷害</color>的1名<color=#ffffff>敵方単位</color>施加1層[RestrictDeniedExtreme]\n<color=#7C5738>戦斗結束</color>時，若<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>的[RestrictDeniedExtreme]層数之和不低于3層，則管制員登場，対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>造成360~1080点<color=#ffffff>打撃</color><color=#ffffff>傷害</color>，<color=#7C5738>下回合</color>対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>施加2層[Vulnerable]，并解除<color=#ffffff>全体</color><color=#ffffff>目標</color>的[RestrictDeniedExtreme](每場戦斗最多2次)",
       "simpleDesc": [
         {
           "abilityID": 9314,
-          "simpleDesc": "[DefenseDown]を付与"
+          "simpleDesc": "施加[DefenseDown]"
         },
         {
           "abilityID": 93141,
-          "simpleDesc": "バリアに与えるダメージ量が増加"
+          "simpleDesc": "対<color=#81BBE8>護盾</color>造成的<color=#ffffff>傷害</color>増加"
         },
         {
           "abilityID": 93142,
-          "simpleDesc": "なめされた罪人を発射"
+          "simpleDesc": "発射鞣制罪犯"
         },
         {
           "abilityID": 93143,
-          "simpleDesc": "[RestrictDeniedExtreme]を付与"
+          "simpleDesc": "施加[RestrictDeniedExtreme]"
         },
         {
           "abilityID": 93144,
-          "simpleDesc": "統制者が出現"
+          "simpleDesc": "管制員登場"
         }
       ]
     },
     {
       "id": 9315,
-      "name": "赤き神の蛇腹剣",
-      "desc": "味方が使用するスキルのコイン威力 +(8 ÷ コイン数) (加算コインの場合), 最終威力 +(8 ÷ コイン数) (減算コインの場合) (最小増加値1, 小数点切り捨て、E.G.Oスキルを含む)\n\n<ル・ルージュ>所属の味方が以下の効果を得る\n- 減少した体力1%につき、被ダメージ量 -1% (最大-80%)、基本攻撃スキルによる与ダメージ量 +1%\n- [BuffetSinclair]があるなら、基本スキルの最終威力 +1\n- 色欲完全共鳴を発動すると、体力が10%減少し、最終威力 +2\n\n編成順が最も早い人格が以下の効果を得る\n- [Charge]回数または特殊充電を獲得または消耗する貫通基本攻撃スキル的中時、[BuffetSwordMirror]1を付与\n・[Laceration]威力、[Laceration]回数または特殊出血を付与するスキルなら、代わりに2を付与\n- このスキルの最後のコイン的中時、メインターゲットの[BuffetSwordMirror]が最大値なら、最終ダメージ量の(10 + [Laceration]威力 ÷ 2)%分の色欲ダメージを与えた後、[BuffetSwordMirror]が消滅 (小数点切り上げ)\n\n[オートクチュール::ル・ルージュ 赤き神 シンクレア専用効果]\n- ステージに初めて登場時、[BuffetSinclair]3を得る",
+      "name": "赤紅之神的蛇腹剣",
+      "desc": "<color=#ffffff>全体</color><color=#ffffff>友方単位</color>的加算硬幣技能的<color=#ffffff>硬幣威力</color>+(8/硬幣数)，減算硬幣技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，包括E.G.O技能，向下取整)\n\n属于<紅派>的<color=#ffffff>友方単位</color>獲得以下效果\n- <color=#ffffff>自身</color>每失去1%的<color=#61DA61>体力</color>，使<color=#ffffff>自身</color>受到的<color=#ffffff>傷害</color>-1%(最多-80%)，基礎攻撃技能造成的<color=#ffffff>傷害</color>+1%\n- 帯有[BuffetSinclair]的単位基礎技能的<color=#ffffff>最終威力</color>+1\n- 激活<color=#FE6E00>色欲</color><color=#7C5738>完全</color><color=#7C5738>共鳴</color>時，使<color=#ffffff>自身</color>失去10%的<color=#61DA61>体力</color>并使<color=#ffffff>自身</color>的<color=#ffffff>最終威力</color>+2\n\n最先編入的人格獲得以下效果\n- 獲得或消耗[Charge]層数或<color=#FCC700>特殊充能</color>的<color=#ffffff>突刺</color>基礎攻撃技能命中時対<color=#ffffff>目標</color>施加1層[BuffetSwordMirror]\n· 増加[Laceration]強度，施加[Laceration]層数或施加<color=#E40302>特殊流血</color>的技能改為施加2層[BuffetSwordMirror]\n- 該技能的最后一枚硬幣命中時，若主要<color=#ffffff>目標</color>的[BuffetSwordMirror]層数為最大値，則対其造成相当于該硬幣最終<color=#ffffff>傷害</color>量(10+<color=#ffffff>目標</color>的[Laceration]強度/2)%的<color=#FE6E00>色欲</color><color=#ffffff>傷害</color>，并解除<color=#ffffff>目標</color>的[BuffetSwordMirror](向上取整)\n\n[高級定制::紅派 赤紅之神 辛克莱専属]\n- <color=#ffffff>自身</color>在本場戦斗中首次登場時，使<color=#ffffff>自身</color>獲得3層[BuffetSinclair]",
       "simpleDesc": [
         {
           "abilityID": 9315,
-          "simpleDesc": "被ダメージ量が減少、与ダメージ量が増加"
+          "simpleDesc": "受到的<color=#ffffff>傷害</color>減少，造成的<color=#ffffff>傷害</color>増加"
         },
         {
           "abilityID": 93151,
-          "simpleDesc": "体力が減少、最終威力が増加"
+          "simpleDesc": "失去<color=#61DA61>体力</color>，<color=#ffffff>最終威力</color>増加"
         },
         {
           "abilityID": 93152,
-          "simpleDesc": "[BuffetSwordMirror]を付与"
+          "simpleDesc": "施加[BuffetSwordMirror]"
         },
         {
           "abilityID": 93153,
-          "simpleDesc": "メインターゲットに色欲ダメージ"
+          "simpleDesc": "対主要<color=#ffffff>目標</color>造成<color=#FE6E00>色欲</color><color=#ffffff>傷害</color>"
         },
         {
           "abilityID": 93154,
-          "simpleDesc": "[BuffetSinclair]を得る"
+          "simpleDesc": "獲得[BuffetSinclair]"
         }
       ]
     },
     {
       "id": 9316,
-      "name": "解放された声",
-      "desc": "味方が使用するスキルのコイン威力 +(8 ÷ コイン数) (加算コインの場合), 最終威力 +(8 ÷ コイン数) (減算コインの場合) (最小増加値1, 小数点切り捨て、E.G.Oスキルを含む)\n\nステージ開始時、味方全体に[UnresolvedFeelingsMirror]30を付与 (待機人員を含む)\n\n戦場にいるランダムな味方1名に[BirdFree]1を付与\n\n全ての敵に[WarinessMirror]6を付与",
+      "name": "被解放的声音",
+      "desc": "<color=#ffffff>全体</color><color=#ffffff>友方単位</color>的加算硬幣技能的<color=#ffffff>硬幣威力</color>+(8/硬幣数)，減算硬幣技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，包括E.G.O技能，向下取整)\n\n<color=#7C5737>関峠開始</color>時，使<color=#ffffff>全体</color><color=#ffffff>友方単位</color>獲得30層[UnresolvedFeelingsMirror](包括待命人員)\n\n随机使場上的1名<color=#ffffff>友方単位</color>獲得1層[BirdFree]\n\n対<color=#ffffff>全体</color><color=#ffffff>敵方単位</color>施加6層[WarinessMirror]",
       "simpleDesc": [
         {
           "abilityID": 9316,
-          "simpleDesc": "[UnresolvedFeelingsMirror]を付与"
+          "simpleDesc": "獲得[UnresolvedFeelingsMirror]"
         },
         {
           "abilityID": 93161,
-          "simpleDesc": "[BirdFree]を付与"
+          "simpleDesc": "獲得[BirdFree]"
         },
         {
           "abilityID": 93162,
-          "simpleDesc": "[WarinessMirror]を付与"
+          "simpleDesc": "施加[WarinessMirror]"
         }
       ]
     },
     {
       "id": 9317,
-      "name": "シーシュポスバイブル",
-      "desc": "味方が使用するスキルのコイン威力 +(8 ÷ コイン数) (加算コインの場合), 最終威力 +(8 ÷ コイン数) (減算コインの場合) (最小増加値1, 小数点切り捨て、E.G.Oスキルを含む)\n\n敵に[Vibration]威力、[Vibration]回数または特殊振動を付与する基本スキルでマッチ勝利時、メインターゲットの振動を[VibrationFocusing]へ[Switch_Vibration]し、[VibrationExplosion]。対象の[Vibration]回数が1減少 (対象ごとに1ターンにつき最大1回)\n- 対象に[VibrationFocusing]以外の特殊振動がある場合、この効果は発動しない (ただし、[FusionVibration]の場合は発動する)\n\n[Charge]回数または特殊充電を消耗または獲得する基本スキルでマッチ勝利時、[VibrationExplosion]が1回発動 (スキルごとに1回、1ターンにつき最大3回)\n\n<シーシュポス>所属の味方が以下の効果を得る\n- 完全共鳴したスキルによる与ダメージ量 +(完全共鳴したスキル数 × 4)% (最大28%)\n・<ル・ノワール>所属の味方なら、代わりに与ダメージ量 +(完全共鳴したスキル数 × 7)% (最大49%)\n\n<ル・ノワール>所属の味方が以下の効果を得る\n- スキル使用時、自分の[ChargeNoirAlly]威力2につき最終威力 +1、ダメージ量 +8% (最大5、40%)\n- この戦闘で初めて体力が33%以下になるダメージを受けると、体力が33%以下に下がらず、即座に自分の体力最大値の25%だけバリアを得る (人格ごとに戦闘につき1回)",
+      "name": "西西弗圣經",
+      "desc": "<color=#ffffff>全体</color><color=#ffffff>友方単位</color>的加算硬幣技能的<color=#ffffff>硬幣威力</color>+(8/硬幣数)，減算硬幣技能的<color=#ffffff>最終威力</color>+(8/硬幣数)(最少+1，包括E.G.O技能，向下取整)\n\n増加[Vibration]強度，施加[Vibration]層数或施加<color=#E40302>特殊震顫</color>的基礎技能拼点勝利時，使主要<color=#ffffff>目標</color>[Switch_Vibration]為[VibrationFocusing]，使其[VibrationExplosion]，并使其[Vibration]層数減少1層(<color=#7C5738>每回合</color>每名<color=#ffffff>目標</color>最多1次)\n- 若<color=#ffffff>目標</color>帯有除[VibrationFocusing]以外的其他<color=#E40302>特殊震顫</color>，則該效果不会触発(若帯有[FusionVibration]，則該效果仍会触発)\n\n消耗或獲得[Charge]層数或<color=#FCC700>特殊充能</color>的基礎技能拼点勝利時，使<color=#ffffff>目標</color>[VibrationExplosion]1次(每个技能最多1次，<color=#7C5738>每回合</color>最多3次)\n\n属于<西西弗>的<color=#ffffff>友方単位</color>獲得以下效果\n- 参与<color=#7C5738>完全</color><color=#7C5738>共鳴</color>的技能造成的<color=#ffffff>傷害</color>+(参与<color=#7C5738>完全</color><color=#7C5738>共鳴</color>的技能数×4)%(最多+28%)\n· 属于<黑派>的<color=#ffffff>友方単位</color>改為造成的<color=#ffffff>傷害</color>+(参与<color=#7C5738>完全</color><color=#7C5738>共鳴</color>的技能数×7)%(最多+49%)\n\n属于<黑派>的<color=#ffffff>友方単位</color>獲得以下效果\n- 使用技能時，<color=#ffffff>自身</color>每帯有2級[ChargeNoirAlly]強度，使<color=#ffffff>自身</color>的<color=#ffffff>最終威力</color>+1，造成的<color=#ffffff>傷害</color>+8%(分別最多+5，+40%)\n- 本場戦斗中<color=#ffffff>自身</color>首次受到使<color=#ffffff>自身</color><color=#61DA61>体力</color>低于33%的<color=#ffffff>傷害</color>時，<color=#ffffff>自身</color>的<color=#61DA61>体力</color>不会低于33%，并使<color=#ffffff>自身</color>立即獲得<color=#ffffff>自身</color><color=#61DA61>体力</color>上限25%的<color=#81BBE8>護盾</color>(每名人格每場戦斗最多1次)",
       "simpleDesc": [
         {
           "abilityID": 9317,
-          "simpleDesc": "[VibrationFocusing]へ[Switch_Vibration]し、[VibrationExplosion]"
+          "simpleDesc": "使<color=#ffffff>目標</color>[Switch_Vibration]為[VibrationFocusing]，并使其[VibrationExplosion]"
         },
         {
           "abilityID": 93171,
@@ -375,11 +375,11 @@
         },
         {
           "abilityID": 93172,
-          "simpleDesc": "ダメージ量が増加"
+          "simpleDesc": "造成的<color=#ffffff>傷害</color>増加"
         },
         {
           "abilityID": 93173,
-          "simpleDesc": "最終威力、ダメージ量が増加、バリアを得る"
+          "simpleDesc": "<color=#ffffff>最終威力</color>与造成的<color=#ffffff>傷害</color>増加，獲得<color=#81BBE8>護盾</color>"
         }
       ]
     }
